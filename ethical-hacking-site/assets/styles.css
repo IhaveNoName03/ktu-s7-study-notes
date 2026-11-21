@@ -620,3 +620,7 @@ pre{max-height:420px;overflow:auto}
 
 /* Marker for claims that need textbook verification */
 .verify{display:inline-block;font:700 10px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink,var(--accent));border:1px solid var(--line);padding:1px 4px;border-radius:2px;margin-left:4px;vertical-align:baseline}
+
+/* Keyboard skip link */
+.skip{position:absolute;left:-9999px;top:0;z-index:9999;padding:10px 14px;background:var(--ink);color:var(--paper);font:700 13px var(--sans);text-decoration:none}
+.skip:focus{left:12px;top:12px}

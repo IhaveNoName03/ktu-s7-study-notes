@@ -26,8 +26,15 @@
   .formula{display:block;background:color-mix(in srgb,var(--ink) 6%,var(--paper));border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:14px 20px;margin:18px 0;overflow-x:auto;color:var(--ink);font-size:15.5px;line-height:1.9;text-align:center;white-space:pre-wrap;-webkit-overflow-scrolling:touch}
 </style>
 <link rel="stylesheet" href="../assets/editorial.css?v=49">
+  <meta name="description" content="The complete Module 1: the four learning paradigms, semi-supervised and reinforcement learning, Bayes' theorem with worked diagnostic examples, and…">
+  <link rel="canonical" href="https://ihavenoname03.github.io/ktu-s7-study-notes/machine-learning-site/module-1.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Module 1 · ML Paradigms, Bayesian Formulation &amp; Estimation">
+  <meta property="og:description" content="The complete Module 1: the four learning paradigms, semi-supervised and reinforcement learning, Bayes' theorem with worked diagnostic examples, and…">
+  <meta property="og:url" content="https://ihavenoname03.github.io/ktu-s7-study-notes/machine-learning-site/module-1.html">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">
   <div class="topbar-inner">
@@ -47,6 +54,7 @@
     </nav>
   </div>
 </header>
+<main id="main">
 
 <section class="hero">
   <div class="inner">
@@ -278,7 +286,7 @@
     <div class="card full">
       <p><b>MLE</b> finds the parameter values that maximise the probability of the observed data. <b>MAP</b> additionally multiplies by a prior and maximises the posterior.</p>
       <div class="qbox">
-        <h4>Posterior (Bayes)</h4>
+        <h3>Posterior (Bayes)</h3>
         <p class="eq">\[P(\theta \mid D) = \frac{P(D \mid \theta)\,P(\theta)}{P(D)}\]</p>
         <h4>Estimators</h4>
         <p class="eq">\[\hat{\theta}_{\text{MLE}}=\arg\max_{\theta}P(D\mid\theta)\cdot\hat{\theta}_{\text{MAP}}=\arg\max_{\theta}P(\theta\mid D)=\arg\max_{\theta}P(D\mid\theta)\,P(\theta)\]</p>
@@ -578,6 +586,7 @@ return h</code></pre>
 
 <a class="backtop" id="backtop" href="#top" aria-label="Back to top">↑</a>
 
+</main>
 <footer class="site">
   <div class="inner">
     <div class="ai-note"><span class="ai-badge">AI</span>Written by an AI agent from the student's notes — verify anything exam-critical against the syllabus or your lecturer.</div>

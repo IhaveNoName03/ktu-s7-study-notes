@@ -15,8 +15,15 @@
 <script src="assets/theme-config.js"></script>
 <script src="assets/theme-handler.js"></script>
 <link rel="stylesheet" href="../assets/editorial.css?v=49">
+  <meta name="description" content="The infrastructure and application layer of the course: routers, firewalls, honeypots, IDS and IPS, web filtering and web servers, SQL injection and…">
+  <link rel="canonical" href="https://ihavenoname03.github.io/ktu-s7-study-notes/ethical-hacking-site/module-4.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Module 4 · Network &amp; System Defense">
+  <meta property="og:description" content="The infrastructure and application layer of the course: routers, firewalls, honeypots, IDS and IPS, web filtering and web servers, SQL injection and…">
+  <meta property="og:url" content="https://ihavenoname03.github.io/ktu-s7-study-notes/ethical-hacking-site/module-4.html">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar"><div class="topbar-inner"><div class="brand">Study Notes <span>/</span> Ethical Hacking Notes</div><button class="navtoggle" aria-label="Menu">Menu</button><nav class="topnav">
       <a href="index.html">Home</a>
@@ -30,6 +37,7 @@
       <a href="question-bank.html">Question Bank</a>
       <a href="solved-papers.html">Solved Papers</a>
     </nav></div></header>
+<main id="main">
 
 <section class="hero">
   <span class="kicker">Module 4 · Module 4 · Defence & Web</span>
@@ -83,7 +91,7 @@
     <div class="head"><span class="num">2</span><h2 id="sec-1">Firewall</h2><span class="tag">Perimeter</span></div>
     <div class="def">A <b>firewall</b> is a network security system that <b>monitors and filters incoming/outgoing traffic according to a security policy</b> — acting as a <b>barrier between an internal (trusted) network and an untrusted network</b> such as the internet.</div>
 
-    <h4 style="margin:6px 0 10px;font-weight:800">Firewall Generations</h4>
+    <h3 style="margin:6px 0 10px;font-weight:800">Firewall Generations</h3>
     <div class="stack">
       <div class="card"><h3><span class="idx">1</span> Gen 1 — Virus</h3><p>1980s. Threat was the <b>computer virus</b>; the response was <b>antivirus</b> software scanning files/signatures.</p></div>
       <div class="card"><h3><span class="idx">2</span> Gen 2 — Network</h3><p>Mid-1990s. Threat moved to the <b>network</b>; the <b>firewall</b> was born to filter traffic at the perimeter.</p></div>
@@ -203,7 +211,7 @@
       </table>
     </div>
 
-    <h4 style="margin:18px 0 10px;font-weight:800">IDS Classifications</h4>
+    <h3 style="margin:18px 0 10px;font-weight:800">IDS Classifications</h3>
     <div class="stack">
       <div class="card"><h3>By placement / scope</h3>
         <ul>
@@ -385,7 +393,7 @@
     <div class="def">A <b>buffer overflow</b> occurs when a program writes <b>data that exceeds the allocated buffer's capacity</b>, causing it to <b>overflow into adjacent memory</b> and overwrite other data or control structures.</div>
 
     <div class="stack">
-      <div class="card"><h4>System crash</h4><p>Overwritten data corrupts execution → the process (or OS) crashes / becomes unstable.</p></div>
+      <div class="card"><h3>System crash</h3><p>Overwritten data corrupts execution → the process (or OS) crashes / becomes unstable.</p></div>
       <div class="card"><h4>Access-control loss</h4><p>Overwriting permission/control data can defeat the program's intended security checks.</p></div>
       <div class="card"><h4>Further exploits</h4><p>The overflow becomes the foothold for injecting and running attacker <b>shellcode</b>.</p></div>
     </div>
@@ -446,7 +454,7 @@
     <div class="def"><b>Email hacking</b> is the <b>unauthorized access to, or manipulation of, someone's email account or messages</b> — to read, send, or alter mail without permission.</div>
 
     <div class="stack">
-      <div class="card"><h4>Phishing</h4><p>Fake messages trick users into revealing credentials or clicking malicious links.</p></div>
+      <div class="card"><h3>Phishing</h3><p>Fake messages trick users into revealing credentials or clicking malicious links.</p></div>
       <div class="card"><h4>Password guessing</h4><p>Tries likely passwords (common/known) against the account.</p></div>
       <div class="card"><h4>Brute force</h4><p>Systematically tries many password combinations until one works.</p></div>
       <div class="card"><h4>Malware</h4><p>Keyloggers / trojans capture credentials or sessions on the victim's device.</p></div>
@@ -552,7 +560,7 @@
     <div class="head"><span class="num">19</span><h2 id="sec-17">Secure Web-Server Hardening</h2>
       <span class="tag">Checklist</span></div>
     <div class="stack">
-      <div class="card"><h4>Config</h4><ul>
+      <div class="card"><h3>Config</h3><ul>
         <li>Disable directory listing &amp; default pages</li>
         <li>Remove unused modules; least privilege</li>
         <li>Custom error pages (no version leaks)</li>
@@ -849,7 +857,7 @@
       </table>
     </div>
     <div class="card full">
-      <h4>Worked timeline</h4>
+      <h3>Worked timeline</h3>
       <pre><code>09:12  SIEM alerts on impossible travel for a finance account
 09:20  Analyst confirms a second successful login from an unknown IP
 09:25  Incident declared; lead assigned; legal informed
@@ -905,7 +913,7 @@ Next day  Review records three actions: better alerting, faster isolation
       </table>
     </div>
     <div class="card full">
-      <h4>What to write for 3 marks and for 14 marks</h4>
+      <h3>What to write for 3 marks and for 14 marks</h3>
       <p><b>Three marks:</b> give three labelled points. For "three differences between IDS and IPS", write placement, action, and failure mode. <b>Fourteen marks:</b> define, tabulate, explain a mechanism, give a worked example, give defences at several layers, and evaluate. A question on web attacks can cover SQLi and XSS with a type table, a payload or query example, the root cause, the definitive fix, and the supporting controls. A question on incident response can use the six phases with a timeline and an order-of-volatility point.</p>
     </div>
     <div class="card full">
@@ -922,6 +930,7 @@ Next day  Review records three actions: better alerting, faster isolation
 
 </div>
 
+</main>
 <footer class="site">
   <div class="inner">
     <div class="ai-note"><span class="ai-badge">AI</span>Written by an AI agent from the student's notes — verify anything exam-critical against the syllabus or your lecturer.</div>

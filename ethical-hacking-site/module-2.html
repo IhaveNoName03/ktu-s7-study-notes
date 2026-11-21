@@ -15,8 +15,15 @@
 <script src="assets/theme-config.js"></script>
 <script src="assets/theme-handler.js"></script>
 <link rel="stylesheet" href="../assets/editorial.css?v=49">
+  <meta name="description" content="How an engagement starts and how attackers get a foothold: passive and active footprinting, scanning and enumeration with Nmap, malware families,…">
+  <link rel="canonical" href="https://ihavenoname03.github.io/ktu-s7-study-notes/ethical-hacking-site/module-2.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Module 2 · Reconnaissance, Malware &amp; Social Engineering">
+  <meta property="og:description" content="How an engagement starts and how attackers get a foothold: passive and active footprinting, scanning and enumeration with Nmap, malware families,…">
+  <meta property="og:url" content="https://ihavenoname03.github.io/ktu-s7-study-notes/ethical-hacking-site/module-2.html">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar"><div class="topbar-inner"><div class="brand">Study Notes <span>/</span> Ethical Hacking Notes</div><button class="navtoggle" aria-label="Menu">Menu</button><nav class="topnav">
       <a href="index.html">Home</a>
@@ -30,6 +37,7 @@
       <a href="question-bank.html">Question Bank</a>
       <a href="solved-papers.html">Solved Papers</a>
     </nav></div></header>
+<main id="main">
 
 <section class="hero">
   <span class="kicker">Module 2 · Module 2 · Recon & Malware</span>
@@ -254,7 +262,7 @@
       <span class="tag">Recon detail</span></div>
     <div class="card full">
       <div class="stack">
-        <div class="card"><h4>WHOIS / DNS</h4><p>Registrar, name servers, admin contacts; <code>dig</code>/<code>nslookup</code> reveal mail &amp; subdomains.</p></div>
+        <div class="card"><h3>WHOIS / DNS</h3><p>Registrar, name servers, admin contacts; <code>dig</code>/<code>nslookup</code> reveal mail &amp; subdomains.</p></div>
         <div class="card"><h4>OSINT</h4><p>Job posts hint at tech ("we use Palo Alto, AWS"); LinkedIn maps the IT team; GitHub leaks configs.</p></div>
         <div class="card"><h4>Archives</h4><p>Wayback Machine + paste sites expose old pages, endpoints, keys.</p></div>
       </div>
@@ -279,7 +287,7 @@
           </tbody>
         </table>
       </div>
-      <h4 style="margin:12px 0 6px;font-size:14.5px">Minimal Nmap sweep</h4>
+      <h3 style="margin:12px 0 6px;font-size:14.5px">Minimal Nmap sweep</h3>
       <p><code>nmap -sV -sC -oA scan 10.0.0.0/24</code> — service/version detection + default scripts across a subnet.</p>
       <div class="def">A clean methodology: <b>discover hosts &rarr; port scan &rarr; fingerprint OS/version &rarr; enumerate services &rarr; note the attack surface</b>.</div>
     </div>
@@ -290,7 +298,7 @@
       <span class="tag">Recon detail</span></div>
     <div class="card full">
       <div class="stack">
-        <div class="card"><h4>WHOIS / DNS</h4><p>Registrar, name servers, admin contacts; <code>dig</code>/<code>nslookup</code> reveal mail &amp; subdomains.</p></div>
+        <div class="card"><h3>WHOIS / DNS</h3><p>Registrar, name servers, admin contacts; <code>dig</code>/<code>nslookup</code> reveal mail &amp; subdomains.</p></div>
         <div class="card"><h4>OSINT</h4><p>Job posts hint at tech ("we use Palo Alto, AWS"); LinkedIn maps the IT team; GitHub leaks configs.</p></div>
         <div class="card"><h4>Archives</h4><p>Wayback Machine + paste sites expose old pages, endpoints, keys.</p></div>
       </div>
@@ -456,7 +464,7 @@
       <span class="tag">Delivery &amp; payload</span></div>
     <div class="card full">
       <p>Most malware follows: <b>delivery</b> (phish, drive-by, USB) &rarr; <b>execution</b> (macro, exploit) &rarr; <b>establish</b> (persistence) &rarr; <b>action</b> (encrypt, steal, spy) &rarr; <b>command &amp; control</b> (call home).</p>
-      <h4 style="margin:12px 0 6px;font-size:14.5px">Ransomware kill chain</h4>
+      <h3 style="margin:12px 0 6px;font-size:14.5px">Ransomware kill chain</h3>
       <ol>
         <li>Entry via phishing or RDP</li>
         <li>Disable defenses / spread via SMB</li>
@@ -470,7 +478,7 @@
     <div class="head"><span class="num">04</span><h2 id="sec-16">Defending the Endpoint &amp; Network</h2>
       <span class="tag">Controls</span></div>
     <div class="stack">
-      <div class="card"><h4>Endpoint</h4><ul>
+      <div class="card"><h3>Endpoint</h3><ul>
         <li>EDR / next-gen antivirus with behavior analysis</li>
         <li>Patch management, app allow-listing</li>
         <li>Restrict macros &amp; admin rights</li>
@@ -487,7 +495,7 @@
     <div class="head"><span class="num">05</span><h2 id="sec-17">Proxy &amp; Packet Filtering</h2>
       <span class="tag">Network controls</span></div>
     <div class="stack">
-      <div class="card"><h4>Packet filtering</h4><p>A firewall function that permits or blocks packets by
+      <div class="card"><h3>Packet filtering</h3><p>A firewall function that permits or blocks packets by
       source/destination IP, port, and protocol (stateless = per-packet rules; stateful = tracks connections).
       This is the basic "allow/deny" wall between networks.</p></div>
       <div class="card"><h4>Proxy server</h4><p>Intermediary that fetches resources on a client's behalf. It hides the
@@ -541,7 +549,7 @@
     <div class="head"><span class="num">03</span><h2 id="sec-20">Defenses</h2>
       <span class="tag">Human firewall</span></div>
     <div class="stack">
-      <div class="card"><h4>Training &amp; awareness</h4><p>Teach users to recognize lures and verify requests out-of-band.</p></div>
+      <div class="card"><h3>Training &amp; awareness</h3><p>Teach users to recognize lures and verify requests out-of-band.</p></div>
       <div class="card"><h4>Verification policies</h4><p>Confirm high-risk requests (wire transfers, password resets) by phone.</p></div>
       <div class="card"><h4>Clear procedures</h4><p>Document how legit requests look; ban sharing creds.</p></div>
       <div class="card"><h4>Multi-factor auth</h4><p>MFA blunts stolen-password attacks (avoid SMS-only — SIM swap).</p></div>
@@ -565,7 +573,7 @@
     <div class="head"><span class="num">04</span><h2 id="sec-21">Why It Works — Psychology</h2>
       <span class="tag">The lever</span></div>
     <div class="stack">
-      <div class="card"><h4>Authority</h4><p>"I'm from IT, reset your password now" — people obey perceived superiors.</p></div>
+      <div class="card"><h3>Authority</h3><p>"I'm from IT, reset your password now" — people obey perceived superiors.</p></div>
       <div class="card"><h4>Urgency</h4><p>"Your account closes in 10 minutes" kills careful thinking.</p></div>
       <div class="card"><h4>Familiarity / trust</h4><p>Known brand or colleague name lowers guard.</p></div>
       <div class="card"><h4>Scarcity / reward</h4><p>"Free gift / limited offer" triggers impulse.</p></div>
@@ -578,7 +586,7 @@
     <div class="card full">
       <p>A phishing email has four parts: <b>sender</b> (spoofed/lookalike domain), <b>lure</b> (urgent ask),
       <b>payload</b> (malicious link/attachment), and <b>goal</b> (creds/C2). Spotting any weak link breaks the chain.</p>
-      <h4 style="margin:14px 0 6px;font-size:14.5px">Worked example — a credential phish</h4>
+      <h3 style="margin:14px 0 6px;font-size:14.5px">Worked example — a credential phish</h3>
       <ol>
         <li><b>Sender:</b> <code>security@micros0ft-support.com</code> — a lookalike domain (zero vs o) impersonating Microsoft.</li>
         <li><b>Lure:</b> "Unusual sign-in detected — secure your account in 10 minutes or it is locked." (authority + urgency).</li>
@@ -655,7 +663,7 @@
       </table>
     </div>
     <div class="card full">
-      <h4>Worked command, decoded</h4>
+      <h3>Worked command, decoded</h3>
       <pre><code>nmap -sS -sV -sC -O -p 1-65535 --open -oA scan1 10.0.0.0/24
 
   -sS        SYN scan (half-open, reasonably quiet)
@@ -692,7 +700,7 @@
       </table>
     </div>
     <div class="card full">
-      <h4>Worked enumeration chain</h4>
+      <h3>Worked enumeration chain</h3>
       <pre><code>Step 1  SMTP VRFY on mail.example.com accepts "a.sharma" -> valid user
 Step 2  LinkedIn shows the same person works in finance
 Step 3  SMB null session lists a share named "Finance_Shared"
@@ -796,7 +804,7 @@ Defender breaks: disable VRFY, block null sessions, change SNMP string,
       </table>
     </div>
     <div class="card full">
-      <h4>A small ruleset, read top to bottom</h4>
+      <h3>A small ruleset, read top to bottom</h3>
       <pre><code>10 PERMIT  tcp  any         -&gt;  web-dmz   80,443   # public web
 20 PERMIT  tcp  web-dmz     -&gt;  db-lan    1433     # app to DB only
 30 DENY    any  web-dmz     -&gt;  internal-lan  any # no DMZ to LAN
@@ -828,7 +836,7 @@ Defender breaks: disable VRFY, block null sessions, change SNMP string,
       </table>
     </div>
     <div class="card full">
-      <h4>Anatomy of a phishing message</h4>
+      <h3>Anatomy of a phishing message</h3>
       <pre><code>SENDER   security@micros0ft-support.com   - lookalike, zero for "o"
 SUBJECT  "Action needed: your mailbox closes in 10 minutes" - urgency
 LURE     Claims unusual sign-in; asks you to "verify" now
@@ -877,7 +885,7 @@ Break any one link and the attack fails:
   <div class="section">
     <div class="head"><span class="num">E11</span><h2 id="sec-33">What to Write for 3 Marks and for 14 Marks</h2><span class="tag">Exam technique</span></div>
     <div class="card full">
-      <h4>Three-mark questions</h4>
+      <h3>Three-mark questions</h3>
       <p>Give three precise statements. For "three differences between passive and active footprinting", write: passive makes no contact and leaves no logs; active sends packets and can be detected; passive comes first to map the surface while active confirms and fills gaps. Each statement is a mark, so avoid combining them into one vague sentence.</p>
       <h4>Fourteen-mark questions</h4>
       <p>Structure your answer as a mini report. Define the terms in the first paragraph, use a table for the taxonomy, add a worked tool command or scenario, discuss detection and defences, and conclude with the trade-off between thoroughness and risk of detection. For example, a question on reconnaissance can cover passive sources, active probing, scanning, enumeration, tool categories, the passive-versus-active comparison, defensive use of the same techniques, and an evaluation of which phase is most valuable.</p>
@@ -907,6 +915,7 @@ Break any one link and the attack fails:
 
 </div>
 
+</main>
 <footer class="site">
   <div class="inner">
     <div class="ai-note"><span class="ai-badge">AI</span>Written by an AI agent from the student's notes — verify anything exam-critical against the syllabus or your lecturer.</div>

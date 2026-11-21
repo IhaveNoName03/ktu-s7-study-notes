@@ -19,8 +19,15 @@
 
 
 <link rel="stylesheet" href="../assets/editorial.css?v=49">
+  <meta name="description" content="The foundation of the whole course: the properties every control protects (CIA, AAA, non-repudiation), the people who attack systems and why, the…">
+  <link rel="canonical" href="https://ihavenoname03.github.io/ktu-s7-study-notes/ethical-hacking-site/module-1.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Module 1 · Information Security Foundations, Hackers &amp; Penetration Testing">
+  <meta property="og:description" content="The foundation of the whole course: the properties every control protects (CIA, AAA, non-repudiation), the people who attack systems and why, the…">
+  <meta property="og:url" content="https://ihavenoname03.github.io/ktu-s7-study-notes/ethical-hacking-site/module-1.html">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">
   <div class="topbar-inner">
@@ -40,6 +47,7 @@
     </nav>
   </div>
 </header>
+<main id="main">
 
 <section class="hero">
   <span class="kicker">Module 1 · Module 1 · Foundations</span>
@@ -103,7 +111,7 @@
   <div class="section">
     <div class="head"><span class="num">03</span><h2 id="sec-3">Security Challenges &amp; Attacks</h2><span class="tag">The reality</span></div>
     <div class="stack">
-      <div class="card"><h4>Challenges</h4><ul>
+      <div class="card"><h3>Challenges</h3><ul>
         <li><b>Complexity</b> — large attack surface, interdependencies.</li>
         <li><b>People</b> — the weakest link; social engineering.</li>
         <li><b>Legacy systems</b> — unpatched, unsupported.</li>
@@ -137,7 +145,7 @@
     <div class="head"><span class="num">04</span><h2 id="sec-4">Threat Modeling &amp; Risk</h2><span class="tag">Thinking like a defender</span></div>
     <div class="stack">
       <div class="card"><p>Security work is about managing <b>risk</b>, not eliminating it. <b>Risk = Likelihood &times; Impact</b>: how probable an attack is, times how bad it would be. You spend effort where the product is highest.</p></div>
-      <div class="card"><h4>Spoofing</h4><p>Impersonating a user/system (fake identity).</p></div>
+      <div class="card"><h3>Spoofing</h3><p>Impersonating a user/system (fake identity).</p></div>
       <div class="card"><h4>Tampering</h4><p>Altering data/code (breaks Integrity).</p></div>
       <div class="card"><h4>Repudiation</h4><p>Denying an action was taken.</p></div>
       <div class="card"><h4>Info disclosure</h4><p>Leaking data (breaks Confidentiality).</p></div>
@@ -150,7 +158,7 @@
   <div class="section">
     <div class="head"><span class="num">05</span><h2 id="sec-5">Effects of Hacking</h2><span class="tag">Why it matters</span></div>
     <div class="stack">
-      <div class="card"><h4>Individuals</h4><ul>
+      <div class="card"><h3>Individuals</h3><ul>
         <li>Identity theft, drained bank accounts, ruined credit</li>
         <li>Loss of private photos/messages, blackmail</li>
         <li>Device hijacked into a botnet (slow, used for attacks)</li>
@@ -242,7 +250,7 @@
     <div class="card full">
       <p>Before any exploit, an attacker maps the target. Two styles:</p>
       <div class="stack">
-        <div class="card"><h4>Passive (low risk of detection)</h4><ul>
+        <div class="card"><h3>Passive (low risk of detection)</h3><ul>
           <li><b>OSINT</b> — WHOIS, DNS records, certificate transparency logs</li>
           <li>Social media, job postings (tech stack leaks), LinkedIn</li>
           <li>Search-engine dorking, archived sites (Wayback)</li>
@@ -262,7 +270,7 @@
     <div class="head"><span class="num">04</span><h2 id="sec-10">Gaining &amp; Keeping a Foothold</h2>
       <span class="tag">Phases 3–5</span></div>
     <div class="stack">
-      <div class="card"><h4>Initial access</h4><p>Phishing link, a public exploit (e.g. unpatched web app), or stolen creds. The weakest link decides.</p></div>
+      <div class="card"><h3>Initial access</h3><p>Phishing link, a public exploit (e.g. unpatched web app), or stolen creds. The weakest link decides.</p></div>
       <div class="card"><h4>Privilege &amp; persistence</h4><p>Escalate to admin/root, then plant a backdoor / scheduled task so re-entry survives a reboot.</p></div>
     </div>
   </div>
@@ -276,7 +284,7 @@
       <p>A <b>penetration test (pen test)</b> is an authorized, simulated attack on a system to evaluate
       its security. Testers use the same tools/techniques as attackers to find and demonstrate the
       business impact of weaknesses.</p>
-      <h4 style="margin:12px 0 6px;font-size:14.5px">Types by knowledge of the target</h4>
+      <h3 style="margin:12px 0 6px;font-size:14.5px">Types by knowledge of the target</h3>
       <div class="stack">
         <div class="card"><h4>Black-box</h4><p>No internal knowledge — simulates an external attacker. Most realistic, slowest.</p></div>
         <div class="card"><h4>White-box</h4><p>Full knowledge (source, arch, creds) — deepest coverage, fastest, highest assurance.</p></div>
@@ -318,7 +326,7 @@
       </table>
     </div>
     <div class="card full">
-      <h4 style="margin:0 0 6px;font-size:14.5px">Worked mapping — kill chain to OWASP</h4>
+      <h3 style="margin:0 0 6px;font-size:14.5px">Worked mapping — kill chain to OWASP</h3>
       <p>A pen test walks the same path an attacker would, and each step tends to trip specific OWASP risks:</p>
       <div class="tablewrap">
         <table>
@@ -340,7 +348,7 @@
     <div class="head"><span class="num">04</span><h2 id="sec-14">Phases &amp; Tools</h2>
       <span class="tag">Execution</span></div>
     <div class="stack">
-      <div class="card"><h4>Typical phases</h4><ol>
+      <div class="card"><h3>Typical phases</h3><ol>
         <li>Planning &amp; scoping (rules of engagement)</li>
         <li>Reconnaissance (passive/active)</li>
         <li>Scanning &amp; enumeration</li>
@@ -440,7 +448,7 @@
       </table>
     </div>
     <div class="card full">
-      <h4>Attack and defence pair</h4>
+      <h3>Attack and defence pair</h3>
       <p><b>Attack:</b> an attacker on the same wireless network runs a packet capture and reads a login form submitted over plain HTTP, recovering the password. <b>Defence:</b> force HTTPS with HSTS, encrypt the radio link with WPA3, and teach users to check the padlock. If the attacker still obtains the password, MFA means the stolen secret alone cannot open the account. Notice how the defences stack: encryption removes the easy win, MFA removes the payoff, and monitoring catches the attempt.</p>
       <p><b>Worked example.</b> A hospital laptop is stolen from a car. Because full-disk encryption is enabled, the thief sees only a login prompt; the patient records remain confidential. Because the device was also enrolled in a mobile-device-management system, it can be remotely wiped. If either control had been absent, the same theft would have become a reportable breach. This is why exam answers should name the control <i>and</i> the state of the data it protects.</p>
     </div>
@@ -527,7 +535,7 @@
       <p>Once risks are ranked, there are four standard treatments. <b>Avoid</b> the risk by not doing the activity, <b>reduce</b> or mitigate it with controls, <b>transfer</b> it to someone else through insurance or outsourcing, or <b>accept</b> it formally because the cost of treatment exceeds the loss. Acceptance must be a decision by the business owner, recorded and reviewed, not a silent hope that nothing happens. Residual risk is what remains after controls are applied, and it is the number that management should be asked to accept.</p>
     </div>
     <div class="card full">
-      <h4>Worked calculation</h4>
+      <h3>Worked calculation</h3>
       <pre><code>Risk: warehouse server room floods
 SLE  = cost of hardware + rebuilding + lost orders = 40,000 currency units
 ARO  = one flood every 10 years = 0.1
@@ -688,7 +696,7 @@ Cost    = 900 per year  -> benefit exceeds cost, so the control is justified</co
       </table>
     </div>
     <div class="card full">
-      <h4>A finding, written properly</h4>
+      <h3>A finding, written properly</h3>
       <pre><code>Title:     Broken object-level authorisation on /api/invoice/{id}
 Severity:  High (CVSS 8.1) - A01 Broken Access Control
 Evidence:  GET /api/invoice/1042 as user A returns user B's invoice
@@ -725,7 +733,7 @@ Retest:    Cross-account request now returns HTTP 403; closed 2026-02-14</code><
   <div class="section">
     <div class="head"><span class="num">E12</span><h2 id="sec-29">What to Write for 3 Marks and for 14 Marks</h2><span class="tag">Exam technique</span></div>
     <div class="card full">
-      <h4>Three-mark questions</h4>
+      <h3>Three-mark questions</h3>
       <p>Three marks usually means three distinct points, so write three short labelled sentences. "The CIA triad is confidentiality, integrity, and availability" earns at most one mark; add the definition and one control for each component. Use the structure <i>term — meaning — control or failure mode</i>. Never spend more than four or five lines; the marks are for breadth, not depth.</p>
       <h4>Fourteen-mark questions</h4>
       <p>A long question rewards structure. Spend the first two lines defining the key terms, then give a table or numbered list covering at least six points, then add one worked example with concrete numbers or a named technology, then a short discussion of limitations or the defender's view, and finish with a conclusion that answers the exact wording of the question. Include at least one diagram or preformatted sketch if the topic is architectural. Markers award marks for accurate terminology, so use the precise words: <i>least privilege</i>, <i>non-repudiation</i>, <i>residual risk</i>, <i>defence in depth</i>.</p>
@@ -754,6 +762,7 @@ Retest:    Cross-account request now returns HTTP 403; closed 2026-02-14</code><
 
 </div>
 
+</main>
 <footer class="site">
   <div class="inner">
     <div class="ai-note"><span class="ai-badge">AI</span>Written by an AI agent from the student's notes — verify anything exam-critical against the syllabus or your lecturer.</div>

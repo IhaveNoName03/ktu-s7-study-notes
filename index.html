@@ -115,6 +115,10 @@
 
 
 
+
+/* Keyboard skip link */
+.skip{position:absolute;left:-9999px;top:0;z-index:9999;padding:10px 14px;background:var(--ink);color:var(--paper);font:700 13px var(--sans);text-decoration:none}
+.skip:focus{left:12px;top:12px}
 </style>
 <style>html{background:#f4f5f7}
 /* ─── Theme dropdown: Appearance + Accent ─── */
@@ -232,14 +236,22 @@ html.theme-vt .theme-panel{display:none !important}
 
 
 
+  <meta name="description" content="A complete, offline textbook for your final-semester core subjects — every module, exam technique, and question paper in one place. No internet, no…">
+  <link rel="canonical" href="https://ihavenoname03.github.io/ktu-s7-study-notes/index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Study Notes · A KTU S7 Companion">
+  <meta property="og:description" content="A complete, offline textbook for your final-semester core subjects — every module, exam technique, and question paper in one place. No internet, no…">
+  <meta property="og:url" content="https://ihavenoname03.github.io/ktu-s7-study-notes/index.html">
 </head>
 <body class="landing">
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">
   <div class="topbar-inner">
     <div class="brand">Study Notes <span>/</span> Index</div>
   </div>
 </header>
+<main id="main">
 
 <section class="masthead">
   <div class="kicker">KTU · Semester VII</div>
@@ -272,7 +284,7 @@ html.theme-vt .theme-panel{display:none !important}
     <div class="idx">01</div>
     <div class="main">
       <div class="code">CCT 401 · KTU</div>
-      <h3>Ethical Hacking</h3>
+      <h2>Ethical Hacking</h2>
       <p class="desc">Foundations and pentesting, reconnaissance and malware, sniffing and MITM, network defence and web attacks, plus log tampering and privilege escalation.</p>
       <div class="mods"><span>M1 Foundations</span><span>M2 Recon &amp; Malware</span><span>M3 Sniffing &amp; MITM</span><span>M4 Defence &amp; Web</span><span>M5 Tracks &amp; PrivEsc</span></div>
     </div>
@@ -392,6 +404,7 @@ html.theme-vt .theme-panel{display:none !important}
 <div class="foot">
   <span><b>4 subjects</b> · 34 content pages · 20 modules</span> &nbsp;—&nbsp; <span>An editorial study companion, set in serif &amp; set to work fully offline.</span>
 </div>
+</main>
 
 <script>
   // Live search filter

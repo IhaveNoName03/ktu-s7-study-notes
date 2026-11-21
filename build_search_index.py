@@ -14,8 +14,8 @@ SUBJECTS = {
     "machine-learning-site":    ("Machine Learning",             "CST 413"),
 }
 QUESTION_PAGES = {"question-bank.html", "solved-papers.html"}
-MAX_SECTION = 5000
-MAX_QUESTION = 2500
+MAX_SECTION = 4800
+MAX_QUESTION = 2300
 
 def strip(markup: str) -> str:
     markup = re.sub(r'<(script|style)\b[^>]*>.*?</\1>', ' ', markup, flags=re.S | re.I)

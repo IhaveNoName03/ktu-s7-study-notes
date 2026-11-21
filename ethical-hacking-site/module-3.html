@@ -15,8 +15,15 @@
 <script src="assets/theme-config.js"></script>
 <script src="assets/theme-handler.js"></script>
 <link rel="stylesheet" href="../assets/editorial.css?v=49">
+  <meta name="description" content="Where vulnerabilities are catalogued and scored, what an exploit is and how a zero-day differs, how attackers listen on the wire and sit in the…">
+  <link rel="canonical" href="https://ihavenoname03.github.io/ktu-s7-study-notes/ethical-hacking-site/module-3.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Module 3 · Vulnerability Resources, Sniffing, MITM &amp; Network Attacks">
+  <meta property="og:description" content="Where vulnerabilities are catalogued and scored, what an exploit is and how a zero-day differs, how attackers listen on the wire and sit in the…">
+  <meta property="og:url" content="https://ihavenoname03.github.io/ktu-s7-study-notes/ethical-hacking-site/module-3.html">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">
   <div class="topbar-inner">
@@ -36,6 +43,7 @@
     </nav>
   </div>
 </header>
+<main id="main">
 
 <section class="hero">
   <span class="kicker">Module 3 · Module 3 · Sniffing & MITM</span>
@@ -91,7 +99,7 @@
       attackers use it to capture passwords and account info. A <b>packet sniffer</b> in
       <b>promiscuous mode</b> gathers all traffic. Can be <b>active</b> (spikes traffic into a switch
       LAN to monitor) or <b>passive</b> (no interaction; sits on a hub, needs only a LAN account).</p>
-      <h4 style="margin:14px 0 6px;font-size:14.5px">Types of network sniffers</h4>
+      <h3 style="margin:14px 0 6px;font-size:14.5px">Types of network sniffers</h3>
       <div class="stack">
         <div class="card"><h4>MAC sniffers</h4><p>Sniff data relevant to a MAC-address filter.</p></div>
         <div class="card"><h4>Protocol sniffers</h4><p>Sniff for specific network protocols.</p></div>
@@ -202,7 +210,7 @@
       <p>A <b>rogue DHCP server</b> on the network hands clients an attacker-chosen gateway and DNS, so the victim's
       traffic is routed through the attacker (classic MITM). Combined with <b>DNS spoofing</b>, the attacker can map
       legitimate names (e.g. <code>bank.com</code>) to a fake IP.</p>
-      <h4 style="margin:12px 0 6px;font-size:14.5px">Defense</h4>
+      <h3 style="margin:12px 0 6px;font-size:14.5px">Defense</h3>
       <ul>
         <li><b>DHCP Snooping</b> — switch marks trusted ports; only the real server may answer DHCP.</li>
         <li><b>Dynamic ARP Inspection</b> — validates ARP against the DHCP binding table.</li>
@@ -245,7 +253,7 @@
       <p>The bands are low (0.1–3.9), medium (4.0–6.9), high (7.0–8.9), and critical (9.0–10.0). Scores help, but they are not the whole risk. A critical remote-code-execution flaw in a lab tool with no network exposure may be a low organisational priority, while a medium flaw in the public authentication path may be urgent. Mature programmes add <b>exploit prediction</b> data, asset criticality, and exposure: is the system internet-facing, does it hold regulated data, and is a public exploit already in use?</p>
     </div>
     <div class="card full">
-      <h4>Worked vector, read piece by piece</h4>
+      <h3>Worked vector, read piece by piece</h3>
       <pre><code>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H  = 9.8 CRITICAL
 
   AV:N  exploitable over the network (no physical access needed)
@@ -326,7 +334,7 @@ full compromise. Patch first, then verify with a rescan.</code></pre>
       </table>
     </div>
     <div class="card full">
-      <h4>Useful filter examples</h4>
+      <h3>Useful filter examples</h3>
       <pre><code>Capture:  tcp port 23                 # Telnet logins only
           host 10.0.0.5 and udp       # all UDP to/from one host
 Display:  http.request.method == "POST"
@@ -356,7 +364,7 @@ Display:  http.request.method == "POST"
       </table>
     </div>
     <div class="card full">
-      <h4>Worked detection</h4>
+      <h3>Worked detection</h3>
       <pre><code>C:\&gt; arp -a
   Internet Address      Physical Address      Type
   192.168.1.1           aa:bb:cc:dd:ee:ff    dynamic   &lt;-- gateway IP, attacker's MAC!
@@ -459,7 +467,7 @@ the switch port where the rogue MAC is seen.</code></pre>
       </table>
     </div>
     <div class="card full">
-      <h4>Worked estimate</h4>
+      <h3>Worked estimate</h3>
       <pre><code>Assume a 4-character numeric PIN: 10,000 possibilities.
 At 100 guesses/second with no lockout: 10,000 / 100 = 100 seconds.
 At 1 guess/second with a 5-attempt lockout: hours per account.
@@ -537,7 +545,7 @@ MFA is still required because offline cracking and reuse remain.</code></pre>
       </table>
     </div>
     <div class="card full">
-      <h4>What to write for 3 marks and for 14 marks</h4>
+      <h3>What to write for 3 marks and for 14 marks</h3>
       <p><b>Three marks:</b> state three precise points. For "what is a zero-day?", write: it is a vulnerability unknown to the vendor; no patch exists; defenders must rely on behaviour-based detection and layered controls. <b>Fourteen marks:</b> define the terms, build a taxonomy in a table, give a worked example with a command or vector, show the attack mechanism, give detection indicators, give defences at more than one layer, and conclude with an evaluation. For instance, a question on man-in-the-middle attacks can cover ARP, DNS, DHCP, rogue access points, and SSL stripping, then compare detection and prevention for each.</p>
     </div>
     <div class="card full">
@@ -554,6 +562,7 @@ MFA is still required because offline cracking and reuse remain.</code></pre>
 
 </div>
 
+</main>
 <footer class="site">
   <div class="inner">
     <div class="ai-note"><span class="ai-badge">AI</span>Written by an AI agent from the student's notes — verify anything exam-critical against the syllabus or your lecturer.</div>
