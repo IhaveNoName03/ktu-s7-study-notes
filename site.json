@@ -1,0 +1,40 @@
+{
+  "version": "s7-v50",
+  "css_query": "49",
+  "subjects": {
+    "machine-learning-site": {
+      "name": "Machine Learning",
+      "code": "CST 413",
+      "home_file": "index.html",
+      "modules": [
+        {"file": "module-1.html", "short": "M1 · Paradigms", "title": "ML Paradigms, Bayesian Thinking & Parameter Estimation"},
+        {"file": "module-2.html", "short": "M2 · Supervised", "title": "Regression, Classification, Naive Bayes & Decision Trees"},
+        {"file": "module-3.html", "short": "M3 · NN & SVM", "title": "Perceptron, MLP, Backpropagation & Support Vector Machines"},
+        {"file": "module-4.html", "short": "M4 · Unsupervised", "title": "Clustering, EM & Dimensionality Reduction"},
+        {"file": "module-5.html", "short": "M5 · Classification", "title": "Performance Measures, Cross-Validation, Ensembles & Bias–Variance"}
+      ],
+      "resources": [
+        {"file": "exam-guide.html", "short": "Exam Guide"},
+        {"file": "question-bank.html", "short": "Question Bank"},
+        {"file": "solved-papers.html", "short": "Solved Papers"}
+      ]
+    },
+    "ethical-hacking-site": {
+      "name": "Ethical Hacking",
+      "code": "CCT 401",
+      "home_file": "index.html",
+      "modules": [
+        {"file": "module-1.html", "short": "M1 · Foundations", "title": "Information Security Foundations, Hackers & Penetration Testing"},
+        {"file": "module-2.html", "short": "M2 · Recon & Malware", "title": "Reconnaissance, Malware & Social Engineering"},
+        {"file": "module-3.html", "short": "M3 · Sniffing & MITM", "title": "Vulnerability Resources, Sniffing, MITM & Network Attacks"},
+        {"file": "module-4.html", "short": "M4 · Defence & Web", "title": "Network & System Defense"},
+        {"file": "module-5.html", "short": "M5 · Tracks & PrivEsc", "title": "Covering Tracks, Logging & Privilege Escalation"}
+      ],
+      "resources": [
+        {"file": "exam-guide.html", "short": "Exam Guide"},
+        {"file": "question-bank.html", "short": "Question Bank"},
+        {"file": "solved-papers.html", "short": "Solved Papers"}
+      ]
+    }
+  }
+}
