@@ -617,3 +617,6 @@ pre{max-height:420px;overflow:auto}
 /* Only overlong preformatted blocks wrap; aligned derivations stay intact */
 .formula.wraplong,pre.wraplong{white-space:pre-wrap!important;overflow-wrap:anywhere!important}
 .katex-display{max-width:100%}
+
+/* Marker for claims that need textbook verification */
+.verify{display:inline-block;font:700 10px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink,var(--accent));border:1px solid var(--line);padding:1px 4px;border-radius:2px;margin-left:4px;vertical-align:baseline}

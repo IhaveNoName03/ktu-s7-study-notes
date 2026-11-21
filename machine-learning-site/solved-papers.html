@@ -858,6 +858,7 @@ MAP: θ̂ = argmax_θ P(D | θ)·P(θ)     — maximises likelihood × prior
 <div class="q-head"><span class="q-no">Q2</span><h3 class="q-title">Geometric MLE</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Find the ML estimate of p in f(x) = (1−p)pˣ, x = 1,2,3,…</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
+<p><b>Note:</b> the pmf as printed does not normalise over x = 1,2,3,…; both readings are covered below. <span class="verify">verify</span></p>
 <p>The given pmf counts the number of <strong>failures before the first success</strong> (support 0,1,2,… normally; the question writes x = 1,2,…, so we follow its stated pmf and support). Use the pmf as written.</p>
 <div class="formula">P(X=x) = (1−p) pˣ
 L(p) = (1−p) pˣ                         (single observation; for n i.i.d. points raise to the product)
