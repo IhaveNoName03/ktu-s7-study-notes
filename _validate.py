@@ -69,7 +69,8 @@ for d, files in folders.items():
     with open(idx, encoding='utf-8') as f:
         data = f.read()
     links = re.findall(r'href="([^"#][^"]*)"', data)
-    links = [l for l in links if not l.startswith('http') and not l.startswith('mailto')]
+    links = [l for l in links if not l.startswith('http') and not l.startswith('mailto')
+             and "'+" not in l and "${" not in l]
     dead = []
     for l in links:
         target = os.path.normpath(os.path.join(d, l))
