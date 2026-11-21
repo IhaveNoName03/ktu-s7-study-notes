@@ -93,6 +93,10 @@ focus-visible skip-link styling added.
 ## 6. Maintainability — fixed
 
 `site.json` is the single source for nav/pager labels, SW version and CSS query.
+`fix_nav.py` writes identical static nav/pager links from it. Browser testing found
+that `app.js` rebuilds the nav at runtime, overriding the static markup: its per-subject
+`NAVS` table now uses the same canonical labels, groups `Exam Guide` under Exam
+resources (it had been under Topic notes), and marks the correct page active.
 `sync_shared.py --check` fails on shared-asset drift. GitHub Actions workflow runs
 the full rebuild + validation and fails on generated-file drift.
 

@@ -116,9 +116,11 @@
       var cls=(it[0]===activeHref?'active':'')+(featured?' featured':'');
       return '<a href="'+it[0]+'"'+(cls?' class="'+cls.trim()+'"':'')+'>'+it[1]+'</a>';
     }
-    var topicItems=items.slice(1,-2), examItems=items.slice(-2);
+    var isExam=function(href){return /exam-guide|question-bank|solved-papers|exam-hub|m-t1|papers\.html/.test(href);};
+    var topicItems=items.filter(function(it){return it[0]!=="index.html" && !isExam(it[0]);});
+    var examItems=items.filter(function(it){return it[0]!=="index.html" && isExam(it[0]);});
     var modLinks='<div class="moddd-label">Topic notes</div>'+topicItems.map(function(it){return navLink(it,false);}).join("")+
-      '<div class="moddd-label">Exam resources</div>'+examItems.map(function(it){return navLink(it,it[0]==="exam-hub.html");}).join("");
+      '<div class="moddd-label">Exam resources</div>'+examItems.map(function(it){return navLink(it,it[0]==="exam-guide.html");}).join("");
     nav.innerHTML='<span class="navhead">Browse</span>'+
       '<a href="index.html" class="home'+(activeHref==="index.html"?' active':'')+'">Home</a>'+
       '<a href="../index.html" class="allsubj">All subjects</a>'+

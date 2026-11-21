@@ -93,8 +93,8 @@
                path.indexOf("industrial-safety-site")>-1?"ise":null;
     if(!subj) return;
     var NAVS={
-      ml:[["index.html","Home"],["module-1.html","M1"],["module-2.html","M2"],["module-3.html","M3"],["module-4.html","M4"],["module-5.html","M5"],["exam-guide.html","Exam Guide"],["question-bank.html","Question Bank"],["solved-papers.html","Solved Papers"]],
-      eh:[["index.html","Home"],["module-1.html","M1"],["module-2.html","M2"],["module-3.html","M3"],["module-4.html","M4"],["module-5.html","M5"],["exam-guide.html","Exam Guide"],["question-bank.html","Question Bank"],["solved-papers.html","Solved Papers"]],
+      ml:[["index.html","Home"],["module-1.html","M1 · Paradigms"],["module-2.html","M2 · Supervised"],["module-3.html","M3 · NN & SVM"],["module-4.html","M4 · Unsupervised"],["module-5.html","M5 · Classification"],["exam-guide.html","Exam Guide"],["question-bank.html","Question Bank"],["solved-papers.html","Solved Papers"]],
+      eh:[["index.html","Home"],["module-1.html","M1 · Foundations"],["module-2.html","M2 · Recon & Malware"],["module-3.html","M3 · Sniffing & MITM"],["module-4.html","M4 · Defence & Web"],["module-5.html","M5 · Tracks & PrivEsc"],["exam-guide.html","Exam Guide"],["question-bank.html","Question Bank"],["solved-papers.html","Solved Papers"]],
       res:[["index.html","Home"],["m1-1.html","M1 · Resources"],["m1-2.html","M1 · Solar Thermal"],["m1-3.html","M1 · Solar PV"],["m2-1.html","M2 · OTEC"],["m2-2.html","M2 · Tidal"],["m3-1.html","M3 · Wind"],["m4-1.html","M4 · Biomass"],["m5-1.html","M5 · Hydro/Fuel"],["m-t1.html","Exam Techniques"],["papers.html","Papers"]],
       ise:[["index.html","Home"],["m1-1.html","M1 · Intro"],["m2-1.html","M2 · PPE"],["m3-1.html","M3 · Construction"],["m4-1.html","M4 · Machines"],["m5-1.html","M5 · Hazards"],["m-t1.html","Exam Techniques"],["papers.html","Papers"]]
     };
@@ -117,9 +117,11 @@
       var cls=(it[0]===activeHref?'active':'')+(featured?' featured':'');
       return '<a href="'+it[0]+'"'+(cls?' class="'+cls.trim()+'"':'')+'>'+it[1]+'</a>';
     }
-    var topicItems=items.slice(1,-2), examItems=items.slice(-2);
+    var isExam=function(href){return /exam-guide|question-bank|solved-papers|exam-hub|m-t1|papers\.html/.test(href);};
+    var topicItems=items.filter(function(it){return it[0]!=="index.html" && !isExam(it[0]);});
+    var examItems=items.filter(function(it){return it[0]!=="index.html" && isExam(it[0]);});
     var modLinks='<div class="moddd-label">Topic notes</div>'+topicItems.map(function(it){return navLink(it,false);}).join("")+
-      '<div class="moddd-label">Exam resources</div>'+examItems.map(function(it){return navLink(it,it[0]==="exam-hub.html");}).join("");
+      '<div class="moddd-label">Exam resources</div>'+examItems.map(function(it){return navLink(it,it[0]==="exam-guide.html");}).join("");
     nav.innerHTML='<span class="navhead">Browse</span>'+
       '<a href="index.html" class="home'+(activeHref==="index.html"?' active':'')+'">Home</a>'+
       '<a href="../index.html" class="allsubj">All subjects</a>'+

@@ -140,6 +140,12 @@ for sub, c in cfg["subjects"].items():
                     audit_fail(f"pager label {sub}/{name}: {href} labelled {txt!r}, expected {short[href]!r}")
     if len(navsets) > 1:
         audit_fail(f"top-nav link sets differ across {sub}: {len(navsets)} variants")
+    if sub in ("machine-learning-site", "ethical-hacking-site"):
+        app_js = os.path.join(ROOT, sub, "assets", "app.js")
+        runtime = open(app_js, encoding="utf-8").read() if os.path.exists(app_js) else ""
+        for item in c["modules"] + c["resources"]:
+            if item["short"] not in runtime:
+                audit_fail(f"{sub}/assets/app.js missing runtime nav label {item['short']!r}")
 
 # 4/5. document structure
 for f, s in src.items():
