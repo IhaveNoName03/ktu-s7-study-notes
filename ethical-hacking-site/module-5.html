@@ -38,7 +38,7 @@
 </header>
 
 <section class="hero">
-  <span class="kicker">Module 5 · Complete Module (1 topic expanded)</span>
+  <span class="kicker">Module 5 · Module 5 · Tracks & PrivEsc</span>
   <h1>Covering Tracks, Logging &amp; Privilege Escalation</h1>
   <p class="lede">The after-access layer: how intruders erase evidence and hide files, what event logs record and how to protect them, how passwords are cracked and privileges escalated, how persistence survives a reboot, and how a defender rebuilds the timeline and responds to the incident.</p>
   <div class="meta-row">
@@ -50,7 +50,7 @@
 
   <!-- COVERING TRACKS -->
   <div class="section">
-    <div class="head"><span class="num">01</span><h2>Covering Tracks &amp; Hiding</h2>
+    <div class="head"><span class="num">01</span><h2 id="sec-0">Covering Tracks &amp; Hiding</h2>
       <span class="tag">Anti-forensics</span></div>
     <div class="card full">
       <p>After gaining access, an attacker erases evidence — disables auditing, clears logs, modifies
@@ -64,7 +64,7 @@
 
   <!-- EVENT LOGGING -->
   <div class="section">
-    <div class="head"><span class="num">02</span><h2>Event Logging</h2>
+    <div class="head"><span class="num">02</span><h2 id="sec-1">Event Logging</h2>
       <span class="tag">What gets recorded</span></div>
     <div class="card full">
       <p>An <b>event log</b> is a file of OS/app/device usage. The six default Windows categories:</p>
@@ -88,7 +88,7 @@
 
   <!-- DEFENSES -->
   <div class="section">
-    <div class="head"><span class="num">03</span><h2>Defenses Against Log &amp; Accounting Attacks</h2>
+    <div class="head"><span class="num">03</span><h2 id="sec-2">Defenses Against Log &amp; Accounting Attacks</h2>
       <span class="tag">Hardening</span></div>
     <div class="stack">
       <div class="card"><h4>Activate logging</h4><p>Turn on auditing so events are actually captured.</p></div>
@@ -102,7 +102,7 @@
 
   <!-- HIDING EVIDENCE -->
   <div class="section">
-    <div class="head"><span class="num">04</span><h2>Hiding Evidence on Host &amp; Network</h2>
+    <div class="head"><span class="num">04</span><h2 id="sec-3">Hiding Evidence on Host &amp; Network</h2>
       <span class="tag">Data hiding</span></div>
     <div class="card full">
       <p>A <b>covert channel</b> hides data while it moves. <b>Data-hiding techniques:</b> hidden partitions,
@@ -120,7 +120,7 @@
 
   <!-- SYSTEM HACKING / PASSWORDS -->
   <div class="section">
-    <div class="head"><span class="num">05</span><h2>System Hacking: Password Cracking</h2>
+    <div class="head"><span class="num">05</span><h2 id="sec-4">System Hacking: Password Cracking</h2>
       <span class="tag">The kill-chain end</span></div>
     <div class="card full">
       <p><b>System hacking</b> = using technical skills to gain access, exploit vulns, and conceal activity.
@@ -159,7 +159,7 @@
 
   <!-- PRIVILEGE ESCALATION -->
   <div class="section">
-    <div class="head"><span class="num">06</span><h2>Privilege Escalation</h2>
+    <div class="head"><span class="num">06</span><h2 id="sec-5">Privilege Escalation</h2>
       <span class="tag">Footprint → root</span></div>
     <div class="card full">
       <p>Gaining elevated rights beyond what's assigned — via a bug, misconfiguration, or weak access
@@ -174,7 +174,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">07</span><h2>Hiding &amp; Anti-Forensics in Practice</h2>
+    <div class="head"><span class="num">07</span><h2 id="sec-6">Hiding &amp; Anti-Forensics in Practice</h2>
       <span class="tag">Techniques</span></div>
     <div class="card full">
       <div class="stack">
@@ -188,7 +188,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">08</span><h2>Privilege Escalation — Concrete Paths</h2>
+    <div class="head"><span class="num">08</span><h2 id="sec-7">Privilege Escalation — Concrete Paths</h2>
       <span class="tag">Linux / Windows</span></div>
     <div class="stack">
       <div class="card"><h4>Linux</h4><ul>
@@ -210,7 +210,7 @@
   
 
   <div class="section">
-    <div class="head"><span class="num">E1</span><h2>Anti-Forensics and the Attacker's Endgame</h2><span class="tag">Deep dive · anti-forensics</span></div>
+    <div class="head"><span class="num">E1</span><h2 id="sec-8">Anti-Forensics and the Attacker's Endgame</h2><span class="tag">Deep dive · anti-forensics</span></div>
     <div class="card full">
       <p>Once an attacker has a foothold, their priority changes from getting in to staying in and avoiding attribution. <b>Covering tracks</b> is the collection of techniques used to remove, obscure, or falsify evidence of the intrusion. It is the final phase of the classic kill chain and is mapped in MITRE ATT&amp;CK to the <b>defence evasion</b> tactic, with indicator removal and clearing of event logs as specific techniques. The motivation is practical: a defender who can reconstruct the attack can identify the entry point, close it, and attribute the activity; an attacker who hides the trail can return later through the same door.</p>
       <p>Anti-forensics attacks the <b>integrity and availability of evidence</b> rather than the confidentiality of data. The attacker disables auditing, clears or edits logs, alters timestamps, hides files in alternate streams or slack space, removes tools, and may tunnel communications through protocols that monitoring ignores. Each action leaves a second-order trace: disabling auditing produces its own event, a cleared log has a suspicious gap, and a file whose modification time predates the operating system's installation is anomalous and worth investigating (though copied, extracted or restored files can legitimately carry older timestamps). Perfect concealment is hard; the attacker is usually trying to delay discovery long enough to finish the objective.</p>
@@ -232,7 +232,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E2</span><h2>Windows Event Logging in Depth</h2><span class="tag">Deep dive · evidence</span></div>
+    <div class="head"><span class="num">E2</span><h2 id="sec-9">Windows Event Logging in Depth</h2><span class="tag">Deep dive · evidence</span></div>
     <div class="card full">
       <p>An <b>event log</b> is a structured record of activity produced by the operating system, an application, or a device. Windows organises logs into categories, and knowing which category records what is essential for an investigator. The <b>Application</b> log holds events written by programs; the <b>System</b> log holds operating-system and driver events; the <b>Security</b> log holds audited events such as logons and file access; and on domain controllers the <b>Directory Service</b>, <b>DNS Server</b>, and <b>File Replication Service</b> logs hold role-specific records. PowerShell and Windows Defender have their own operational logs that are frequently decisive in investigations.</p>
       <p>The Security log is subdivided into categories that map directly to attacker behaviour: account logon and account management, logon events, object access, policy change, privilege use, process tracking, directory service access, and system events. A failed logon burst appears here; so does the creation of a new user, a change to audit policy, and the clearing of the log itself. <b>Event Viewer</b> displays the time, source, event ID, and user, and can filter and export events. Event IDs are the shorthand investigators use: a 4624 records a successful logon, 4625 a failure, 4688 a process creation, and 1102 the clearing of the Security log.</p>
@@ -265,7 +265,7 @@ Because logs were forwarded, the first four events survive on the collector.</co
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E3</span><h2>Linux and Centralised Logging</h2><span class="tag">Deep dive · visibility</span></div>
+    <div class="head"><span class="num">E3</span><h2 id="sec-10">Linux and Centralised Logging</h2><span class="tag">Deep dive · visibility</span></div>
     <div class="card full">
       <p>Linux systems produce text logs under <code>/var/log</code>. <b>auth.log</b> or <b>secure</b> records authentication and sudo use, <b>syslog</b> or <b>messages</b> records general system events, and application daemons keep their own files. <b>journald</b> adds structured, indexed logging with metadata that survives reboots when configured to persist. The <b>audit daemon</b> (auditd) watches files, commands, and system calls against rules and produces high-fidelity records suitable for compliance. Web servers write access and error logs that reveal scanning and injection attempts.</p>
       <p>Centralised logging follows a simple architecture: agents or native forwarders on each host send events over a protected channel to a collector, which normalises and stores them in a <b>SIEM</b>. The SIEM correlates events across hosts — combining a failed logon, an impossible-travel alert, and a new process on one timeline — which is something no single host can do. It also enforces retention policies and restricts access so that investigators can trust the archive.</p>
@@ -287,7 +287,7 @@ Because logs were forwarded, the first four events survive on the collector.</co
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E4</span><h2>Defending Log and Accounting Integrity</h2><span class="tag">Deep dive · hardening</span></div>
+    <div class="head"><span class="num">E4</span><h2 id="sec-11">Defending Log and Accounting Integrity</h2><span class="tag">Deep dive · hardening</span></div>
     <div class="card full">
       <p>Logs are only useful if they are complete and trustworthy. Six controls protect them. <b>Activate logging</b> with an audit policy that covers logon, object access, policy change, and process creation; a log that is not enabled records nothing. <b>Restrict permissions</b> so ordinary users and service accounts cannot read or modify log files. <b>Separate the logging server</b> so a compromised host cannot reach the stored copy. <b>Encrypt log files</b> in transit and at rest to prevent casual reading and tampering. Use <b>append-only storage</b> so records cannot be edited or deleted without high privilege. For the strongest guarantee, use <b>write-once media</b> or object-lock storage where deletion is impossible until retention expires.</p>
       <p>These controls address different attacks. Permissions stop a user from clearing their own trail. Forwarding stops an administrator-level attacker who owns the local machine. Append-only storage stops an attacker who reaches the collector but lacks the privilege to change its policy. Encryption and signatures reveal modification. A programme that implements only one of the six leaves a clear path around it.</p>
@@ -309,7 +309,7 @@ Because logs were forwarded, the first four events survive on the collector.</co
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E5</span><h2>Hidden Processes and Covert Channels</h2><span class="tag">Deep dive · concealment</span></div>
+    <div class="head"><span class="num">E5</span><h2 id="sec-12">Hidden Processes and Covert Channels</h2><span class="tag">Deep dive · concealment</span></div>
     <div class="card full">
       <p>An attacker who has executed code wants it to keep running without appearing in the list of processes. Classic approaches run malicious code under the name of a genuine system process, inject it into a legitimate process's memory, or hide it with a <b>rootkit</b> that alters what the operating system reports. A rootkit at user level hooks API calls so a directory listing omits certain files; a kernel-level rootkit can hide processes, drivers, and network connections from every tool that relies on the same operating-system interfaces. The indicator is a mismatch: a CPU or network usage pattern that does not correspond to any visible process, or two tools that disagree about what is running.</p>
       <p>A <b>covert channel</b> carries data through a mechanism not intended for communication. DNS is a favourite because outbound DNS is rarely blocked: the attacker encodes commands in subdomain labels and receives answers from a server they control. ICMP tunnels place data in ping payloads. Timing channels vary the interval between otherwise normal packets. These channels are attractive because they blend into allowed traffic, but they have signatures — unusually long subdomain names, high query volumes to one domain, large ICMP payloads, or regular beaconing intervals.</p>
@@ -331,7 +331,7 @@ Because logs were forwarded, the first four events survive on the collector.</co
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E6</span><h2>Data-Hiding Techniques in Depth</h2><span class="tag">Deep dive · concealment</span></div>
+    <div class="head"><span class="num">E6</span><h2 id="sec-13">Data-Hiding Techniques in Depth</h2><span class="tag">Deep dive · concealment</span></div>
     <div class="card full">
       <p>Hiding data is different from encrypting it: the goal is that nobody thinks to look. <b>NTFS alternate data streams</b> let a file carry additional named streams invisible in a normal directory listing; a text file can hide a whole payload in a stream attached to an innocent image. <b>Timestomping</b> changes a file's modified, accessed, and created times so it blends into a folder of old files. <b>Slack space</b> is the unused remainder of a disk cluster, and data written there does not appear in the file's size. <b>Steganography</b> embeds information in the least significant bits of an image or the whitespace of a document, so the carrier looks unchanged to a human.</p>
       <p><b>Encryption</b> is the strongest protection because without the key the data is unreadable even when found, but it has a drawback: encrypted files look suspicious. <b>Key escrow</b> addresses recovery — a copy of the key is held by a trusted authority so data can be recovered if a passphrase is forgotten or a key is lost — but the escrow agent becomes a high-value target and a privacy concern. Cracking encrypted files generally requires either substantial computing power against a weak password or obtaining the passphrase from the owner.</p>
@@ -365,7 +365,7 @@ Because logs were forwarded, the first four events survive on the collector.</co
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E7</span><h2>Password Cracking in Depth</h2><span class="tag">Deep dive · credentials</span></div>
+    <div class="head"><span class="num">E7</span><h2 id="sec-14">Password Cracking in Depth</h2><span class="tag">Deep dive · credentials</span></div>
     <div class="card full">
       <p>Cracking is the recovery of a password from a stored hash or by repeated online attempts. <b>Online cracking</b> tries logins against the live service and is limited by rate limiting, lockout, and user behaviour. <b>Offline cracking</b> uses a stolen hash database and can run as fast as the hardware allows, because nobody can lock a file. The strength of the hash function determines the cost: fast general-purpose hashes allow billions of guesses on a GPU, while deliberate password hashes such as bcrypt, scrypt, and Argon2 are tuned to be slow and memory-hungry.</p>
       <p>A <b>salt</b> is a random value stored with each hash. Because every user gets a different salt, identical passwords produce different hashes, so a cracked password does not reveal everyone who chose the same value and precomputed <b>rainbow tables</b> become useless. Attackers compensate with wordlists, mutation rules that add common digits and symbols, and hardware acceleration. <b>Pass-the-hash</b> attacks skip cracking entirely by reusing a captured hash where the protocol accepts it, which is why credential guard and restricting local administrator reuse matter.</p>
@@ -387,7 +387,7 @@ Because logs were forwarded, the first four events survive on the collector.</co
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E8</span><h2>The System Hacking Cycle</h2><span class="tag">Deep dive · end to end</span></div>
+    <div class="head"><span class="num">E8</span><h2 id="sec-15">The System Hacking Cycle</h2><span class="tag">Deep dive · end to end</span></div>
     <div class="card full">
       <p>The system-hacking cycle ties together the whole course in six steps: <b>enumeration</b>, <b>password cracking</b>, <b>privilege escalation</b>, <b>executing applications</b>, <b>hiding files</b>, and <b>covering tracks</b>. Enumeration collects the names and shares; cracking turns a name into a session; escalation turns a session into administrative power; execution runs the attacker's tools; hiding preserves them; covering tracks removes the evidence. Each step maps to an earlier module and each produces indicators a defender can detect.</p>
       <p>Administrator password guessing is a classic version of the second step. If NetBIOS over TCP port 139 is open, an attacker can attempt logins against the administrative shares — <code>IPC$</code>, <code>C$</code>, <code>Admin$</code>, and the system drive — and a default or unchanged password gives immediate access. Manual guessing starts with a valid account such as Administrator or Guest, builds a prioritised list, and tries entries in order. Automated tools perform the same process with dictionaries. The defensive lessons are to rename or disable default accounts, enforce strong unique passwords, close unnecessary ports, and alert on repeated failures against administrative shares.</p>
@@ -423,7 +423,7 @@ Detections along the way:
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E9</span><h2>Privilege Escalation in Depth</h2><span class="tag">Deep dive · from user to admin</span></div>
+    <div class="head"><span class="num">E9</span><h2 id="sec-16">Privilege Escalation in Depth</h2><span class="tag">Deep dive · from user to admin</span></div>
     <div class="card full">
       <p>Privilege escalation is obtaining rights beyond those assigned to the account. <b>Vertical</b> escalation moves upward, from an ordinary user to administrator or root; <b>horizontal</b> escalation moves sideways into another account with similar rights, which is the basis of lateral movement. The five common causes are stolen or weak credentials, exploitable vulnerabilities, misconfigurations, malware, and social engineering. In almost every case the underlying problem is that the system trusts something it should verify — a token, a file permission, or a service configuration.</p>
       <p>On Linux, frequent paths include <code>sudo</code> rules that allow a shell without a password, SUID binaries that run with the owner's privileges and can be abused to spawn a root shell, world-writable cron or service files, and unpatched local kernel vulnerabilities. Enumerating with <code>find / -perm -4000</code> and reviewing <code>sudo -l</code> are standard first steps. On Windows, paths include token theft from another logged-on user, UAC bypass through auto-elevating binaries, weak service permissions such as an unquoted service path or a replaceable binary, DLL hijacking in a writable application directory, and excessive rights on domain accounts.</p>
@@ -446,7 +446,7 @@ Detections along the way:
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E10</span><h2>Persistence After Escalation</h2><span class="tag">Deep dive · maintaining access</span></div>
+    <div class="head"><span class="num">E10</span><h2 id="sec-17">Persistence After Escalation</h2><span class="tag">Deep dive · maintaining access</span></div>
     <div class="card full">
       <p>Escalation is useful only if the access survives a reboot or a password change, so attackers add <b>persistence</b> mechanisms. On Windows these include entries in the Run registry keys, scheduled tasks, new services, startup-folder shortcuts, WMI event subscriptions, and domain-level changes such as a new account or a golden ticket. On Linux they include cron jobs, systemd units, modified shell profiles, and authorised SSH keys. Each mechanism has a matching detection source: Sysmon and Security event ID 4698 for scheduled tasks, registry monitoring for Run keys, auditd rules for cron and profile changes, and identity reviews for new privileged accounts.</p>
       <p>Persistence is closely related to covering tracks but is not the same. Persistence ensures the attacker can return; covering tracks ensures nobody learns they were there. An attacker who achieves the first without the second is noisy but durable; one who achieves the second without the first is hidden but may lose access after a reboot. Skilled attackers do both, which is why incident response must search for persistence even when logs appear clean.</p>
@@ -468,7 +468,7 @@ Detections along the way:
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E11</span><h2>Covering Tracks, Step by Step</h2><span class="tag">Deep dive · anti-forensics</span></div>
+    <div class="head"><span class="num">E11</span><h2 id="sec-18">Covering Tracks, Step by Step</h2><span class="tag">Deep dive · anti-forensics</span></div>
     <div class="card full">
       <p>A typical track-covering sequence begins by disabling or reducing auditing, then clearing or editing the event logs that recorded the intrusion, then deleting or timestomping dropped files, then removing accounts and tools, and finally restoring any configuration that was changed. In Windows a log can be cleared with <code>wevtutil cl &lt;logname&gt;</code>; in Linux an attacker may truncate <code>/var/log/secure</code> or delete shell history. Each action is detectable: disabling auditing and clearing a log are themselves events, truncation creates an obvious gap, and deleted files leave artifacts in the filesystem.</p>
       <p>Attackers make predictable mistakes. They clear the Security log but forget the PowerShell or Defender operational log. They timestomp a payload but leave its creation time in the Master File Table inconsistent. They delete a tool but forget the scheduled task that launches it. They work quickly and generate anomalies that stand out against normal behaviour. The defender's advantage is that an intrusion touches many systems, and the attacker must hide all of the traces; the defender needs to find only one.</p>
@@ -490,7 +490,7 @@ Detections along the way:
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E12</span><h2>Detection, Response, and Exam Guidance</h2><span class="tag">Consolidation</span></div>
+    <div class="head"><span class="num">E12</span><h2 id="sec-19">Detection, Response, and Exam Guidance</h2><span class="tag">Consolidation</span></div>
     <div class="card full">
       <p>Module 5 is the defender's view of the attack endgame. The attacks are anti-forensics, hiding, credential theft, and escalation; the defences are trustworthy logging, integrity monitoring, least privilege, endpoint telemetry, and a rehearsed incident-response process. The connecting idea is that every attacker action changes something: a log is cleared, a timestamp moves, a token is used from a new location, a new service appears. Detection is the practice of noticing those changes, and response is the practice of acting before the attacker finishes the objective.</p>
       <p><b>What to write for three marks:</b> give three labelled points. For "three ways attackers hide evidence", write alternate data streams, timestomping, and steganography, each with a six-word description. <b>What to write for fourteen marks:</b> define the terms, use the six-step system-hacking cycle as a structure, give a worked command or timeline, provide a table of techniques and indicators, explain both preventive and detective controls, and close with the incident-response phases.</p>
@@ -514,7 +514,7 @@ Detections along the way:
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E13</span><h2>Investigation Scenarios</h2><span class="tag">Worked practice</span></div>
+    <div class="head"><span class="num">E13</span><h2 id="sec-20">Investigation Scenarios</h2><span class="tag">Worked practice</span></div>
     <div class="card full">
       <h4>Scenario A — the cleared log that did not disappear</h4>
       <p>An administrator notices that the Security log on a file server ends abruptly at 02:14. The local log shows no events after that time, and the maximum size has not been reached. Rather than assuming the server simply stopped logging, the analyst checks the collector. It holds hundreds of events from the same host after 02:14, including a 4688 process creation for a script interpreter and a 4624 logon with an unusual account. The timeline from the collector shows that someone ran <code>wevtutil cl Security</code> moments after the suspicious process started. Because forwarding was configured, the attacker wiped only the local copy. The investigation proceeds from the surviving central records, the host is isolated, and the account is disabled. <b>Lesson:</b> a gap in a local log is an indicator, not the end of the evidence.</p>
@@ -525,7 +525,7 @@ Detections along the way:
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E14</span><h2>Revision Checklist and Common Mistakes</h2><span class="tag">Exam technique</span></div>
+    <div class="head"><span class="num">E14</span><h2 id="sec-21">Revision Checklist and Common Mistakes</h2><span class="tag">Exam technique</span></div>
     <div class="card full">
       <p>Before the exam, be able to do the following without notes: name the six default Windows event-log categories and three Security-log subcategories; explain the difference between horizontal and vertical privilege escalation with one example each; describe at least four data-hiding techniques and one detection method for each; explain why salting and slow hashes defeat offline cracking; recite the six steps of the system-hacking cycle; and state the six incident-response phases in order. For each item, attach one indicator and one control so that every definition is usable in an application question.</p>
       <p>Common mistakes are predictable. Students often say "encryption" when the question is about hiding existence, confuse clearing a log with preventing logging, describe a rootkit as a password-cracking tool, forget that covering tracks generates its own events, and answer a privilege-escalation question with generic antivirus advice. Another frequent error is to treat event logs as a single undifferentiated file; naming the category and subcategory shows that you understand where evidence lives. Finally, many answers omit the defender's architectural control — off-box, append-only logging with synchronised time — which is the strongest closing point available in this module.</p>

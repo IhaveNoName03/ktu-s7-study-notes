@@ -51,10 +51,10 @@
 <p>This page merges the four fully worked KTU papers — December 2023, May 2024, November 2024 and April 2025 — into a single searchable answer key. All 112 answers are preserved verbatim and remain collapsed by default; the shortest have been given an additional topic-matched exam angle. A paper-comparison section shows which themes repeat across A–D, and a module-wise index links directly to every question.</p>
 <p><a href="question-bank.html">Practice with the Question Bank →</a> · <a href="exam-guide.html">Check the 60-topic coverage map →</a></p>
 </div>
-<section class="card" id="overview"><h2>Before you start</h2><p>Every answer below is a model answer, not an abbreviated note. Each question is a <code>&lt;details&gt;</code> block that stays closed until you click it, so the page works as a self-test: read the question, write your answer, then open it and compare. Use the browser search box to find a term across all four papers. Module 1 questions are numbered 1/2 and 11/12, Module 2 questions 3/4 and 13/14, and so on.</p></section>
+<section class="card" id="overview"><h2 id="sec-0">Before you start</h2><p>Every answer below is a model answer, not an abbreviated note. Each question is a <code>&lt;details&gt;</code> block that stays closed until you click it, so the page works as a self-test: read the question, write your answer, then open it and compare. Use the browser search box to find a term across all four papers. Module 1 questions are numbered 1/2 and 11/12, Module 2 questions 3/4 and 13/14, and so on.</p></section>
 
 <section class="card" id="comparison">
-<h2>Paper comparison — what repeats across A–D</h2>
+<h2 id="sec-1">Paper comparison — what repeats across A–D</h2>
 <p>These four papers are December 2023 (A), May 2024 (B), November 2024 (C) and April 2025 (D). They are not random samples: the end-semester paper takes two questions from each of the five modules, so the same small set of topics necessarily reappears under different wording. The table below counts how many question titles in each paper match each recurring theme; the total is out of a maximum of four per paper (two short and two long questions). Read it as a frequency map for revision, not as a prediction of the next paper.</p>
 <div class="tablewrap"><table><thead><tr><th>Recurring theme</th><th>A</th><th>B</th><th>C</th><th>D</th><th>Total</th></tr></thead><tbody><tr><td>Social engineering, dumpster diving, shoulder surfing</td><td>2</td><td>3</td><td>3</td><td>1</td><td><b>9</b></td></tr><tr><td>Routers, firewalls, IDS/IPS &amp; honeypots</td><td>4</td><td>2</td><td>1</td><td>1</td><td><b>8</b></td></tr><tr><td>Event logging, log tampering &amp; covering tracks</td><td>2</td><td>2</td><td>3</td><td>1</td><td><b>8</b></td></tr><tr><td>Hacker types &amp; penetration-test categories</td><td>1</td><td>2</td><td>2</td><td>1</td><td><b>6</b></td></tr><tr><td>ARP, DNS, DHCP spoofing &amp; MITM</td><td>1</td><td>1</td><td>4</td><td>0</td><td><b>6</b></td></tr><tr><td>Reverse engineering, buffer overflow &amp; exploit writing</td><td>1</td><td>2</td><td>2</td><td>1</td><td><b>6</b></td></tr><tr><td>Brute force &amp; password cracking</td><td>1</td><td>1</td><td>3</td><td>0</td><td><b>5</b></td></tr><tr><td>Footprinting, Google hacking &amp; scanning</td><td>1</td><td>1</td><td>1</td><td>1</td><td><b>4</b></td></tr><tr><td>Sniffing &amp; network capture</td><td>1</td><td>2</td><td>0</td><td>1</td><td><b>4</b></td></tr><tr><td>Privilege escalation</td><td>2</td><td>1</td><td>0</td><td>1</td><td><b>4</b></td></tr><tr><td>Elements of information security / CIA</td><td>1</td><td>0</td><td>1</td><td>1</td><td><b>3</b></td></tr><tr><td>OSSTMM, NIST &amp; OWASP methodologies</td><td>1</td><td>1</td><td>1</td><td>0</td><td><b>3</b></td></tr><tr><td>Vulnerability assessment</td><td>1</td><td>1</td><td>1</td><td>0</td><td><b>3</b></td></tr><tr><td>Malware, viruses, worms, Trojans &amp; backdoors</td><td>1</td><td>1</td><td>1</td><td>0</td><td><b>3</b></td></tr><tr><td>DoS &amp; DDoS</td><td>1</td><td>0</td><td>2</td><td>0</td><td><b>3</b></td></tr><tr><td>Session hijacking</td><td>0</td><td>1</td><td>2</td><td>0</td><td><b>3</b></td></tr><tr><td>Cross-site scripting (XSS)</td><td>1</td><td>0</td><td>0</td><td>1</td><td><b>2</b></td></tr><tr><td>Bluetooth &amp; mobile phone hacking</td><td>1</td><td>1</td><td>0</td><td>0</td><td><b>2</b></td></tr><tr><td>SQL injection &amp; attacking SQL servers</td><td>0</td><td>0</td><td>1</td><td>0</td><td><b>1</b></td></tr><tr><td>E-mail hacking</td><td>0</td><td>1</td><td>0</td><td>0</td><td><b>1</b></td></tr><tr><td>Incident response</td><td>0</td><td>1</td><td>0</td><td>0</td><td><b>1</b></td></tr></tbody></table></div>
 <p><strong>What the repetition tells you.</strong> Four themes are effectively guaranteed: the security elements/CIA family, the footprinting-and-social-engineering family, the sniffing/MITM/spoofing family, and the logging/hiding-evidence family. Each appears in at least one short and one long question in almost every paper. Hacker categories and penetration-test types are another near-certainty, usually as a Part B comparison. Conversely, some themes are deliberately spread thin: exploit writing, reverse engineering and web filtering may appear only once in two years, but the model paper lists them explicitly, so a single appearance is enough to make them examinable.</p>
@@ -64,16 +64,16 @@
 </section>
 
 <section class="card" id="module-index">
-<h2>Module-wise index — jump to any question</h2>
+<h2 id="sec-2">Module-wise index — jump to any question</h2>
 <p>The Part A numbering is fixed across all four papers: Q1–Q2 belong to Module 1, Q3–Q4 to Module 2, Q5–Q6 to Module 3, Q7–Q8 to Module 4 and Q9–Q10 to Module 5. Part B follows the same pattern shifted by ten: Q11–Q12, Q13–Q14, Q15–Q16, Q17–Q18 and Q19–Q20. Each link below opens the exact answer on this page.</p>
 <div class="tablewrap"><table><thead><tr><th>Module</th><th>Paper</th><th>Part A (3 marks)</th><th>Part B (14 marks)</th></tr></thead><tbody><tr><td>1</td><td>Paper a</td><td><a href="#a-q1">Q1 · Elements of information security</a><br><a href="#a-q2">Q2 · Role of a penetration tester</a></td><td><a href="#a-q11">Q11 · OSSTMM modules &amp; OWASP risks (Module I)</a><br><a href="#a-q12">Q12 · Security challenges &amp; vulnerability assessment (Module I)</a></td></tr><tr><td></td><td>Paper b</td><td><a href="#b-q1">Q1 · Steps in penetration testing</a><br><a href="#b-q2">Q2 · Dimensions of vulnerability assessment</a></td><td><a href="#b-q11">Q11 · Hacker categories &amp; penetration testing types</a><br><a href="#b-q12">Q12 · NIST functions &amp; effects of hacking</a></td></tr><tr><td></td><td>Paper c</td><td><a href="#c-q1">Q1 · Definitions of Information Security Components</a><br><a href="#c-q2">Q2 · Vulnerability Assessment in Penetration Testing</a></td><td><a href="#c-q11">Q11 · Hacker Types &amp; Penetration-Test Categories</a><br><a href="#c-q12">Q12 · OSSTMM vs NIST &amp; Effects of Hacking</a></td></tr><tr><td></td><td>Paper d</td><td><a href="#d-q1">Q1 · Hacker vs Ethical Hacker</a><br><a href="#d-q2">Q2 · Non-repudiation</a></td><td><a href="#d-q11">Q11 · Module I — Q11 (OR Q12)</a><br><a href="#d-q12">Q12 · Module I — Q12 (OR Q11)</a></td></tr><tr><td>2</td><td>Paper a</td><td><a href="#a-q3">Q3 · Two goals of social engineering</a><br><a href="#a-q4">Q4 · Preventive measures for dumpster diving</a></td><td><a href="#a-q13">Q13 · Viruses vs worms &amp; DoS attacks (Module II)</a><br><a href="#a-q14">Q14 · Proxy vs packet firewalls &amp; footprinting scans (Module II)</a></td></tr><tr><td></td><td>Paper b</td><td><a href="#b-q3">Q3 · Social engineering attack cycle</a><br><a href="#b-q4">Q4 · Preventing shoulder surfing</a></td><td><a href="#b-q13">Q13 · Footprinting and piggybacking</a><br><a href="#b-q14">Q14 · Trojans vs backdoors &amp; enumeration</a></td></tr><tr><td></td><td>Paper c</td><td><a href="#c-q3">Q3 · Social Engineering and Example</a><br><a href="#c-q4">Q4 · Shoulder Surfing</a></td><td><a href="#c-q13">Q13 · Footprinting Tools &amp; Piggybacking</a><br><a href="#c-q14">Q14 · DoS Attacks &amp; Trojans vs Backdoors</a></td></tr><tr><td></td><td>Paper d</td><td><a href="#d-q3">Q3 · Google Hacking</a><br><a href="#d-q4">Q4 · Dumpster Diving</a></td><td><a href="#d-q13">Q13 · Module II — Q13 (OR Q14)</a><br><a href="#d-q14">Q14 · Module II — Q14 (OR Q13)</a></td></tr><tr><td>3</td><td>Paper a</td><td><a href="#a-q5">Q5 · Types of exploits with examples</a><br><a href="#a-q6">Q6 · Detecting Man-in-the-Middle attacks</a></td><td><a href="#a-q15">Q15 · Remote attack classifications &amp; brute force (Module III)</a><br><a href="#a-q16">Q16 · Network sniffers &amp; SMTP confidentiality breach (Module III)</a></td></tr><tr><td></td><td>Paper b</td><td><a href="#b-q5">Q5 · Types of network sniffing</a><br><a href="#b-q6">Q6 · Types of exploits</a></td><td><a href="#b-q15">Q15 · MITM attacks &amp; DHCP/DNS spoofing</a><br><a href="#b-q16">Q16 · Vulnerability databases &amp; session hijacking</a></td></tr><tr><td></td><td>Paper c</td><td><a href="#c-q5">Q5 · ARP Spoofing</a><br><a href="#c-q6">Q6 · Man-in-the-Middle Attacks</a></td><td><a href="#c-q15">Q15 · Remote Exploitation &amp; MITM with Session Hijacking</a><br><a href="#c-q16">Q16 · Brute Force &amp; ARP Spoofing to DoS</a></td></tr><tr><td></td><td>Paper d</td><td><a href="#d-q5">Q5 · Exploit Databases</a><br><a href="#d-q6">Q6 · Network Sniffing</a></td><td><a href="#d-q15">Q15 · Module III — Q15 (OR Q16)</a><br><a href="#d-q16">Q16 · Module III — Q16 (OR Q15)</a></td></tr><tr><td>4</td><td>Paper a</td><td><a href="#a-q7">Q7 · Security challenges with routers</a><br><a href="#a-q8">Q8 · Generations of firewall</a></td><td><a href="#a-q17">Q17 · Routers vs honeypots &amp; web server operation (Module IV)</a><br><a href="#a-q18">Q18 · Cross-site scripting &amp; compromised mobile phone (Module IV)</a></td></tr><tr><td></td><td>Paper b</td><td><a href="#b-q7">Q7 · Architecture of a router</a><br><a href="#b-q8">Q8 · Types of honeypots</a></td><td><a href="#b-q17">Q17 · Incident response &amp; Bluetooth hacking</a><br><a href="#b-q18">Q18 · Reverse engineering &amp; e-mail hacking</a></td></tr><tr><td></td><td>Paper c</td><td><a href="#c-q7">Q7 · SQL Injection</a><br><a href="#c-q8">Q8 · Session Hijacking</a></td><td><a href="#c-q17">Q17 · Routers, Firewalls &amp; Reverse Engineering</a><br><a href="#c-q18">Q18 · Buffer Overflow &amp; Writing an Exploit</a></td></tr><tr><td></td><td>Paper d</td><td><a href="#d-q7">Q7 · Cross-Site Scripting (XSS)</a><br><a href="#d-q8">Q8 · IDS vs IPS</a></td><td><a href="#d-q17">Q17 · Module IV — Q17 (OR Q18)</a><br><a href="#d-q18">Q18 · Module IV — Q18 (OR Q17)</a></td></tr><tr><td>5</td><td>Paper a</td><td><a href="#a-q9">Q9 · Hiding evidence by altering logs</a><br><a href="#a-q10">Q10 · Horizontal privilege escalation</a></td><td><a href="#a-q19">Q19 · Hiding files &amp; privilege escalation (Module V)</a><br><a href="#a-q20">Q20 · System hacking &amp; hiding evidence on a network (Module V)</a></td></tr><tr><td></td><td>Paper b</td><td><a href="#b-q9">Q9 · Examining encrypted files</a><br><a href="#b-q10">Q10 · Vertical privilege escalation</a></td><td><a href="#b-q19">Q19 · Covering tracks &amp; event log categories</a><br><a href="#b-q20">Q20 · Password sniffing &amp; log-file defences</a></td></tr><tr><td></td><td>Paper c</td><td><a href="#c-q9">Q9 · Event Logging</a><br><a href="#c-q10">Q10 · Password Cracking</a></td><td><a href="#c-q19">Q19 · Hiding Files &amp; Covering Tracks; Password Cracking</a><br><a href="#c-q20">Q20 · Hiding Network Evidence &amp; Covering Tracks</a></td></tr><tr><td></td><td>Paper d</td><td><a href="#d-q9">Q9 · Log Tampering / Evidence Hiding</a><br><a href="#d-q10">Q10 · Privilege Escalation</a></td><td><a href="#d-q19">Q19 · Module V — Q19 (OR Q20)</a><br><a href="#d-q20">Q20 · Module V — Q20 (OR Q19)</a></td></tr></tbody></table></div>
 <p class="note">Module titles: 1 — Introduction to Ethical Hacking; 2 — Foot Printing and Social Engineering; 3 — Network Attacks; 4 — Network Protection System &amp; Hacking Web Servers; 5 — Event Logging. The full 60-topic syllabus map, with links into the question bank and these papers, lives on the <a href="exam-guide.html">Exam Guide</a>.</p>
 </section>
-<section class="card" id="paper-a"><h2>Paper A — December 2023</h2>
+<section class="card" id="paper-a"><h2 id="sec-3">Paper A — December 2023</h2>
 <p class="note">All 20 questions answered, including both options of every Part B question. Answers stay collapsed; use <kbd>Ctrl+F</kbd> or the module index below to jump to a topic.</p></section>
 <div class="page-head"><p class="eyebrow">DECEMBER 2023  ·  PAPER A  ·  EXPANDED ANSWER KEY</p><h1>CCT401 Paper A — December 2023</h1><p class="lede">A complete, exam-oriented answer key for the APJ KTU seventh-semester Ethical Hacking paper: Part A (Q1–Q10, 3 marks each) and Part B (Q11–Q20, 14 marks each, one full question from every module). Answers are written in the standard CEH style with definitions, mechanisms, worked examples, tables, diagrams and defensive countermeasures.</p><div class="meta"><span class="badge acc">100 Marks</span><span class="badge">3 Hours</span><span class="badge">20 Questions</span><span class="badge">5 Modules</span><span class="badge">2019 Scheme</span></div></div>
 <p class="note">Paper structure: <strong>Part A</strong> — answer <em>all</em> ten questions, 3 marks each. <strong>Part B</strong> — answer <em>any one</em> full question from each of the five modules (Q11/12, Q13/14, Q15/16, Q17/18, Q19/20), 14 marks each. Both options of every Part B question are answered below.</p>
-<h2>Part A — Answer all questions (3 marks each)</h2>
+<h2 id="sec-4">Part A — Answer all questions (3 marks each)</h2>
 <section class="q" id="a-q1">
 <div class="q-head"><span class="q-no">Q1</span><h3 class="q-title">Elements of information security</h3><span class="marks">3 marks</span></div>
 <p class="q-text">List the elements of information security.</p>
@@ -340,7 +340,7 @@ forwarded logs may be intercepted before they reach the collector.</p>
 </div>
 
 </section>
-<h2>Part B — Answer any one full question from each module (14 marks each)</h2>
+<h2 id="sec-5">Part B — Answer any one full question from each module (14 marks each)</h2>
 <p class="note">Each module offers two options; both are answered below. Structure a 14-mark answer with the (a) part, the (b) part, a diagram or table where relevant, attack mechanism <em>and</em> countermeasures, and a concluding exam tip.</p>
 <section class="q" id="a-q11">
 <div class="q-head"><span class="q-no">Q11</span><h3 class="q-title">OSSTMM modules & OWASP risks (Module I)</h3><span class="marks">14 marks</span></div>
@@ -724,18 +724,18 @@ Investigator sees: noisy logs, no timestamps, unrelated source → trail lost</c
 <p><strong>Countermeasures:</strong> forward logs off-host in real time to a tamper-resistant SIEM, synchronise time with NTP, use write-once storage, deploy NDR/NetFlow and full-packet capture at key points, apply egress filtering to block covert tunnels, and correlate endpoint and network telemetry.</p>
 <div class="exam-tip"><strong>Exam tip:</strong> For (a) give the seven phases in order with a tool or action each. For (b) name at least five hiding methods and pair each phase/method with a defensive control — the paired "attack → defence" style is what pushes a 14-mark answer into the top band.</div>
 </div></details>
-</section><section class="card" id="paper-b"><h2>Paper B — May 2024</h2>
+</section><section class="card" id="paper-b"><h2 id="sec-6">Paper B — May 2024</h2>
 <p class="note">All 20 questions answered, including both options of every Part B question. Answers stay collapsed; use <kbd>Ctrl+F</kbd> or the module index below to jump to a topic.</p></section>
 <div class="page-head"><p class="eyebrow">Exam answer key · 2019 scheme</p><h1>Paper B — May 2024 (CCT401)</h1><p class="lede">Full expanded answer key for the APJ KTU May 2024 Ethical Hacking paper (code 1000CCT401122302): Part A Q1–Q10 and one full, OR-choice question from each of the five Part B modules, written in study-note depth — definitions, mechanisms, numbered procedures, comparison tables, diagrams and countermeasures.</p><div class="meta"><span class="badge acc">May 2024</span><span class="badge">100 marks · 3 hours</span><span class="badge">20 worked answers</span></div></div>
 
 <div class="exam-tip"><strong>How to use this key.</strong> Every answer first defines the term, then explains the mechanism or lists numbered steps, then closes with a countermeasure and an exam tip. For Part B questions the two sub-parts are labelled (a) and (b) so you can match them to the 8 + 6 mark split. Where the question asks for a figure, a labelled ASCII diagram is supplied — reproduce its labels in the exam.</div>
-<h2>Paper at a glance</h2>
+<h2 id="sec-7">Paper at a glance</h2>
 <div class="table-wrap"><table><thead><tr><th>Part</th><th>Questions</th><th>Marks</th><th>Rule</th></tr></thead><tbody>
 <tr><td>Part A</td><td>Q1–Q10</td><td>3 each = 30</td><td>Answer all</td></tr>
 <tr><td>Part B</td><td>Q11–Q20</td><td>14 each = 70</td><td>Answer any one full question from each module; each question has an OR alternative with sub-parts (a) 8 marks and (b) 6 marks</td></tr>
 </tbody></table></div>
 <div class="pitfall"><strong>Reading the jumbled PDF.</strong> The OCR of this paper prints the (b) texts before the (a) texts in Modules III–V. The marks settle the order: the 8-mark statement is sub-part (a) and the 6-mark statement is sub-part (b). The reconstruction below follows that rule.</div>
-<h2>Part A — answer all (3 marks each)</h2>
+<h2 id="sec-8">Part A — answer all (3 marks each)</h2>
 
 <section class="q" id="b-q1">
 <div class="q-head"><span class="q-no">Q1</span><h3 class="q-title">Steps in penetration testing</h3><span class="marks">3 marks</span></div>
@@ -1019,8 +1019,8 @@ in promiscuous mode to accept every frame.</p>
 
 </section>
 
-<h2>Part B — answer any one full question from each module (14 marks)</h2>
-<h2>Module I — Security fundamentals &amp; penetration testing</h2>
+<h2 id="sec-9">Part B — answer any one full question from each module (14 marks)</h2>
+<h2 id="sec-10">Module I — Security fundamentals &amp; penetration testing</h2>
 
 <section class="q" id="b-q11">
 <div class="q-head"><span class="q-no">Q11</span><h3 class="q-title">Hacker categories &amp; penetration testing types</h3><span class="marks">14 marks</span></div>
@@ -1092,7 +1092,7 @@ in promiscuous mode to accept every frame.</p>
 </div></details>
 </section>
 
-<h2>Module II — Reconnaissance, social engineering &amp; malware</h2>
+<h2 id="sec-11">Module II — Reconnaissance, social engineering &amp; malware</h2>
 
 <section class="q" id="b-q13">
 <div class="q-head"><span class="q-no">Q13</span><h3 class="q-title">Footprinting and piggybacking</h3><span class="marks">14 marks</span></div>
@@ -1164,7 +1164,7 @@ in promiscuous mode to accept every frame.</p>
 </div></details>
 </section>
 
-<h2>Module III — Sniffing, MITM &amp; vulnerabilities</h2>
+<h2 id="sec-12">Module III — Sniffing, MITM &amp; vulnerabilities</h2>
 
 <section class="q" id="b-q15">
 <div class="q-head"><span class="q-no">Q15</span><h3 class="q-title">MITM attacks &amp; DHCP/DNS spoofing</h3><span class="marks">3 marks</span></div>
@@ -1250,7 +1250,7 @@ in promiscuous mode to accept every frame.</p>
 </div></details>
 </section>
 
-<h2>Module IV — Defences, incident response &amp; reverse engineering</h2>
+<h2 id="sec-13">Module IV — Defences, incident response &amp; reverse engineering</h2>
 
 <section class="q" id="b-q17">
 <div class="q-head"><span class="q-no">Q17</span><h3 class="q-title">Incident response &amp; Bluetooth hacking</h3><span class="marks">14 marks</span></div>
@@ -1328,7 +1328,7 @@ in promiscuous mode to accept every frame.</p>
 </div></details>
 </section>
 
-<h2>Module V — System hacking, hiding &amp; log attacks</h2>
+<h2 id="sec-14">Module V — System hacking, hiding &amp; log attacks</h2>
 
 <section class="q" id="b-q19">
 <div class="q-head"><span class="q-no">Q19</span><h3 class="q-title">Covering tracks &amp; event log categories</h3><span class="marks">14 marks</span></div>
@@ -1408,7 +1408,7 @@ in promiscuous mode to accept every frame.</p>
 <p><strong>Example.</strong> An attacker clears the local Security log, but the SIEM had already collected each event; the gap and the 1102 "log cleared" alert expose the intrusion.</p>
 <div class="exam-tip"><strong>Exam tip.</strong> The single most important idea is "ship logs off the host to a central, immutable store". Add hashing, NTP and alerting on log-clear events for a full six marks.</div>
 </div></details>
-</section><section class="card" id="paper-c"><h2>Paper C — November 2024</h2>
+</section><section class="card" id="paper-c"><h2 id="sec-15">Paper C — November 2024</h2>
 <p class="note">All 20 questions answered, including both options of every Part B question. Answers stay collapsed; use <kbd>Ctrl+F</kbd> or the module index below to jump to a topic.</p></section>
 <div class="page-head"><p class="eyebrow">APJ KTU · Seventh Semester · November 2024 · 2019 Scheme</p><h1>Paper C — Expanded Answer Key</h1><p class="lede">Full, exam-grade solutions to CCT401 Ethical Hacking, November 2024 (Paper C). Part A covers Q1–Q10 (3 marks each); Part B covers Q11–Q20 (14 marks each, answer one full question from each module). Every answer gives definitions, mechanisms, worked examples, attack/countermeasure detail and exam pointers.</p><div class="meta"><span class="badge acc">100 Marks / 3 Hours</span><span class="badge">20 Questions</span><span class="badge">CEH-Aligned</span><span class="badge">Modules I–V</span></div></div>
 <section class="q" id="c-q1">
@@ -2103,7 +2103,7 @@ Poisoned: Victim → attacker's MAC (claimed as gateway)
 
 <div class="exam-tip"><strong>Exam tip:</strong> For (a), group methods as encryption/covert channels, source obfuscation and log/tamper suppression. For (b), give a numbered cleanup sequence, name at least three named techniques (log clearing, timestomp, rootkit, secure deletion) and finish with the defensive lesson — centralised, tamper-proof logging defeats local track covering. Tables plus this attack/defence balance make a full-mark answer.</div>
 </div></details>
-</section><section class="card" id="paper-d"><h2>Paper D — April 2025</h2>
+</section><section class="card" id="paper-d"><h2 id="sec-16">Paper D — April 2025</h2>
 <p class="note">All 20 questions answered, including both options of every Part B question. Answers stay collapsed; use <kbd>Ctrl+F</kbd> or the module index below to jump to a topic.</p></section>
 <div class="page-head"><p class="eyebrow">APJ KTU · B.Tech 7th Semester (S/FE) · 2019 Scheme · CCT401</p><h1>Paper D — Ethical Hacking (April 2025)</h1><p class="lede">Expanded, exam-grade answer key for the April 2025 CCT401 question paper. Part A carries ten compulsory 3-mark questions; Part B carries five modules with an OR choice in each (one 14-mark question per module, split 6 + 8). Every answer is written to fetch marks: definitions, mechanisms, numbered procedures, comparison tables, diagrams, countermeasures and exam tips.</p><div class="meta"><span class="badge acc">100 Marks</span><span class="badge">3 Hours</span><span class="badge">Part A: Q1–Q10 · 3 marks each</span><span class="badge acc">Part B: Q11–Q20 · 14 marks each</span><span class="badge">20 Questions</span></div></div>
 <section class="q" id="d-q1">

@@ -38,7 +38,7 @@
 </header>
 
 <section class="hero">
-  <span class="kicker">Module 3 · Complete Module (1 topic expanded)</span>
+  <span class="kicker">Module 3 · Module 3 · Sniffing & MITM</span>
   <h1>Vulnerability Resources, Sniffing, MITM & Network Attacks</h1>
   <p class="lede">Where vulnerabilities are catalogued and scored, what an exploit is and how a zero-day differs, how attackers listen on the wire and sit in the middle of a conversation, how they flood or crash services, how they guess credentials, and how a vulnerability-management programme reduces the exposure.</p>
   <div class="meta-row">
@@ -50,7 +50,7 @@
 
   <!-- VULN RESOURCES -->
   <div class="section">
-    <div class="head"><span class="num">01</span><h2>Vulnerability Data Resources</h2>
+    <div class="head"><span class="num">01</span><h2 id="sec-0">Vulnerability Data Resources</h2>
       <span class="tag">Where flaws are tracked</span></div>
     <div class="card full">
       <div class="def">A <b>vulnerability</b> is a weakness that lets an attacker enter and harm a
@@ -72,7 +72,7 @@
 
   <!-- EXPLOIT DB -->
   <div class="section" id="exploit">
-    <div class="head"><span class="num">02</span><h2>Exploit Databases &amp; What an Exploit Is</h2>
+    <div class="head"><span class="num">02</span><h2 id="sec-1">Exploit Databases &amp; What an Exploit Is</h2>
       <span class="tag">Definitions</span></div>
     <div class="stack">
       <div class="card"><h3><span class="idx">DB</span>Exploit Database</h3><p>An archive of exploits for public security — useful for finding weaknesses in your network and staying current on attacks elsewhere. Lets defenders learn attackers' methods.</p></div>
@@ -84,7 +84,7 @@
 
   <!-- SNIFFING -->
   <div class="section">
-    <div class="head"><span class="num">03</span><h2>Network Sniffing</h2>
+    <div class="head"><span class="num">03</span><h2 id="sec-2">Network Sniffing</h2>
       <span class="tag">Listening on the wire</span></div>
     <div class="card full">
       <p>Sniffing monitors and records all packets crossing a network. Admins use it to troubleshoot;
@@ -106,7 +106,7 @@
 
   <!-- MITM -->
   <div class="section">
-    <div class="head"><span class="num">04</span><h2>Man-in-the-Middle (MITM) Attacks</h2>
+    <div class="head"><span class="num">04</span><h2 id="sec-3">Man-in-the-Middle (MITM) Attacks</h2>
       <span class="tag">Intercepting traffic</span></div>
     <div class="card full">
       <p>An attacker eavesdrops on (or alters) communication between two legit hosts. <b>Types of MITM:</b></p>
@@ -132,7 +132,7 @@
 
   <!-- DOS -->
   <div class="section">
-    <div class="head"><span class="num">05</span><h2>Denial-of-Service &amp; Remote Attacks</h2>
+    <div class="head"><span class="num">05</span><h2 id="sec-4">Denial-of-Service &amp; Remote Attacks</h2>
       <span class="tag">Availability</span></div>
     <div class="stack">
       <div class="card"><h3><span class="idx">D</span>DoS vs DDoS</h3><p>DoS uses a <b>single</b> computer to overwhelm a target. <b>DDoS</b> comes from <b>many distributed</b> sources (e.g. a botnet). Goal: oversaturate capacity so legitimate requests are denied.</p></div>
@@ -152,7 +152,7 @@
 
   <!-- BRUTE FORCE + SMTP/SQL -->
   <div class="section">
-    <div class="head"><span class="num">06</span><h2>Brute Force &amp; Protocol Attacks</h2>
+    <div class="head"><span class="num">06</span><h2 id="sec-5">Brute Force &amp; Protocol Attacks</h2>
       <span class="tag">Credential &amp; app layer</span></div>
     <div class="stack">
       <div class="card"><h3><span class="idx">B</span>Brute Force types</h3><ul>
@@ -168,7 +168,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">07</span><h2>Vulnerability Management Lifecycle</h2>
+    <div class="head"><span class="num">07</span><h2 id="sec-6">Vulnerability Management Lifecycle</h2>
       <span class="tag">Operational</span></div>
     <div class="card full">
       <p>Finding a CVE is not the end. The lifecycle: <b>discover</b> assets &rarr; <b>scan</b> for known issues
@@ -179,7 +179,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">08</span><h2>Detecting &amp; Stopping Sniffing / MITM</h2>
+    <div class="head"><span class="num">08</span><h2 id="sec-7">Detecting &amp; Stopping Sniffing / MITM</h2>
       <span class="tag">Defense</span></div>
     <div class="tablewrap">
       <table>
@@ -196,7 +196,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">09</span><h2>DHCP Spoofing &amp; DNS Manipulation</h2>
+    <div class="head"><span class="num">09</span><h2 id="sec-8">DHCP Spoofing &amp; DNS Manipulation</h2>
       <span class="tag">Module 3</span></div>
     <div class="card full">
       <p>A <b>rogue DHCP server</b> on the network hands clients an attacker-chosen gateway and DNS, so the victim's
@@ -216,7 +216,7 @@
   
 
   <div class="section">
-    <div class="head"><span class="num">E1</span><h2>Vulnerability Data Sources in Depth</h2><span class="tag">Deep dive · intelligence</span></div>
+    <div class="head"><span class="num">E1</span><h2 id="sec-9">Vulnerability Data Sources in Depth</h2><span class="tag">Deep dive · intelligence</span></div>
     <div class="card full">
       <p>A <b>vulnerability</b> is a weakness in design, implementation, or configuration that allows an attacker to harm a system. A <b>CVE</b> is not a database of details but a dictionary of identifiers: a number such as CVE-2023-12345 gives every vendor, scanner, and report a common name for one specific flaw. The <b>NVD</b> enriches those identifiers with descriptions, affected products, reference links, and CVSS scores, using the SCAP family of standards so that tools can exchange data automatically. <b>CWE</b> classifies the <i>type</i> of weakness, such as CWE-89 for SQL injection, while <b>CPE</b> names the exact affected product version. Together they let a scanner say "this host running product X has weakness type Y, which is CVE-Z."</p>
       <p>Other sources serve different needs. <b>CERT vulnerability notes</b> provide readable summaries and remediation advice from a trusted research team. <b>VulnDB</b> and commercial feeds offer structured data with APIs and alerting, including libraries that public feeds may miss. <b>DISA IAVA and STIG</b> documents map vulnerabilities to US defence systems and provide hardening benchmarks. <b>OVAL</b> defines machine-readable statements that test whether a host is in a vulnerable state, which makes compliance checks reproducible. <b>ISACs</b> share sector-specific warnings between government and industry. <b>Exploit-DB</b> archives working exploit code, which is useful to defenders who need to know whether a flaw is trivially exploitable and to attackers looking for a ready-made tool.</p>
@@ -239,7 +239,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E2</span><h2>CVSS and Risk-Based Prioritisation</h2><span class="tag">Deep dive · scoring</span></div>
+    <div class="head"><span class="num">E2</span><h2 id="sec-10">CVSS and Risk-Based Prioritisation</h2><span class="tag">Deep dive · scoring</span></div>
     <div class="card full">
       <p><b>CVSS</b> (Common Vulnerability Scoring System) produces a 0-to-10 score from a standard vector. The <b>base metrics</b> describe intrinsic properties: attack vector (network, adjacent, local, physical), attack complexity, privileges required, user interaction, scope, and the impact on confidentiality, integrity, and availability. <b>Temporal metrics</b> refine the score with exploit maturity and remediation level. <b>Environmental metrics</b> adjust it to a particular organisation's asset importance and controls. A number without its vector is hard to interpret; a vector tells you exactly why the number is what it is.</p>
       <p>The bands are low (0.1–3.9), medium (4.0–6.9), high (7.0–8.9), and critical (9.0–10.0). Scores help, but they are not the whole risk. A critical remote-code-execution flaw in a lab tool with no network exposure may be a low organisational priority, while a medium flaw in the public authentication path may be urgent. Mature programmes add <b>exploit prediction</b> data, asset criticality, and exposure: is the system internet-facing, does it hold regulated data, and is a public exploit already in use?</p>
@@ -274,7 +274,7 @@ full compromise. Patch first, then verify with a rescan.</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E3</span><h2>Exploits, Zero-Days, and Disclosure</h2><span class="tag">Deep dive · lifecycle</span></div>
+    <div class="head"><span class="num">E3</span><h2 id="sec-11">Exploits, Zero-Days, and Disclosure</h2><span class="tag">Deep dive · lifecycle</span></div>
     <div class="card full">
       <p>An <b>exploit</b> is code or a technique that takes advantage of a vulnerability. It is not the same as malware: exploit code may simply demonstrate that a flaw exists, while malware is a payload delivered <i>by</i> an exploit. The lifecycle usually runs: a flaw is introduced, discovered by a researcher or attacker, reported to the vendor, patched, published as a CVE, and finally scanned for and exploited in the wild. The window between publication and patch deployment is the most dangerous period for defenders, because attackers have precise knowledge while many systems are still unpatched.</p>
       <p>A <b>zero-day</b> is a vulnerability that is unknown to the vendor and for which no patch exists, or a weaponised exploit used before the vendor knows. Because no signature or patch is available, defences must rely on behaviour: sandboxing, least privilege, segmentation, and anomaly detection. Zero-days are expensive and rare, so most real intrusions use known flaws that someone failed to patch. This is an important exam point: advanced malware is less common than ordinary unpatched software.</p>
@@ -307,7 +307,7 @@ full compromise. Patch first, then verify with a rescan.</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E4</span><h2>Sniffing Mechanics and Filters</h2><span class="tag">Deep dive · capture</span></div>
+    <div class="head"><span class="num">E4</span><h2 id="sec-12">Sniffing Mechanics and Filters</h2><span class="tag">Deep dive · capture</span></div>
     <div class="card full">
       <p>A sniffer puts a network interface into <b>promiscuous mode</b> so that the operating system receives every frame on the segment, not only frames addressed to that host. On a hub this reveals all traffic automatically, because a hub repeats every frame out of every port. On a switch, traffic is directed to the intended port, so an attacker must use ARP poisoning, MAC flooding, a rogue access point, or a monitor/span port to observe it. Wireless networks in monitor mode similarly capture frames from the air, but encrypted WPA2/WPA3 traffic is not readable without the key.</p>
       <p>Capture tools accept a <b>filter expression</b> that limits what is recorded. A capture filter such as <code>tcp port 23</code> or <code>host 10.0.0.5</code> is applied before storage and reduces volume. A display filter such as <code>http.request.method == "POST"</code> hides captured packets from view without discarding them. Knowing the difference matters operationally: capture filters save disk and CPU, display filters support later analysis. Common plaintext protocols that reveal credentials include HTTP, FTP, Telnet, and legacy SNMP; SMTP and POP3 without TLS expose mail content.</p>
@@ -337,7 +337,7 @@ Display:  http.request.method == "POST"
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E5</span><h2>ARP Spoofing and Man-in-the-Middle Mechanics</h2><span class="tag">Deep dive · interception</span></div>
+    <div class="head"><span class="num">E5</span><h2 id="sec-13">ARP Spoofing and Man-in-the-Middle Mechanics</h2><span class="tag">Deep dive · interception</span></div>
     <div class="card full">
       <p><b>ARP</b> resolves an IPv4 address to a hardware (MAC) address on a local network. A host that wants to send a packet to the gateway broadcasts "who has 192.168.1.1?" and trusts the reply. The protocol has no authentication, so an attacker can reply first with their own MAC address. If the attacker also sends a forged reply to the gateway claiming to be the victim, both sides update their ARP caches and the attacker sits in the middle of the conversation, forwarding traffic so that neither party notices.</p>
       <p>The step-by-step attack is: identify the gateway and victim addresses, send crafted ARP replies to poison both caches, enable IP forwarding on the attacker machine, and start capturing or modifying the traffic. Detection is possible because one MAC address — the attacker's — appears against two or more IP addresses in the ARP cache (the gateway IP and another host both resolving to it), because a known IP's MAC suddenly changes, or because an IDS flags unsolicited gratuitous ARP replies. Tools that perform the attack are easy to obtain, which is why the defence must be built into the network rather than left to users.</p>
@@ -372,7 +372,7 @@ the switch port where the rogue MAC is seen.</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E6</span><h2>DNS, mDNS, and Rogue DHCP Attacks</h2><span class="tag">Deep dive · name and address</span></div>
+    <div class="head"><span class="num">E6</span><h2 id="sec-14">DNS, mDNS, and Rogue DHCP Attacks</h2><span class="tag">Deep dive · name and address</span></div>
     <div class="card full">
       <p>DNS translates names into addresses, and both the request and the reply are normally sent in a single UDP datagram. Classic <b>DNS cache poisoning</b> injects a false mapping into a resolver's cache so that users who type a legitimate name are silently sent to an attacker-controlled address. Historically, attackers improved their odds by guessing the 16-bit transaction ID and source port; randomised ports and IDs make brute forcing far slower. <b>DNSSEC</b> signs records with a chain of trust, so a resolver can verify that an answer really came from the zone owner and was not altered.</p>
       <p><b>mDNS</b> performs similar resolution on a local network using multicast, with names such as <code>printer.local</code>. Because it is designed for convenience, devices tend to trust the first answer they receive; an attacker on the same LAN can answer with their own address. <b>Rogue DHCP</b> is broader: an unauthorised DHCP server hands clients an attacker-chosen default gateway and DNS server, so every connection passes through the attacker without needing to poison ARP at all. The result is a local network where the attacker controls both the path and the names.</p>
@@ -394,7 +394,7 @@ the switch port where the rogue MAC is seen.</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E7</span><h2>SSL Stripping and the Rogue Access Point</h2><span class="tag">Deep dive · wireless/transport</span></div>
+    <div class="head"><span class="num">E7</span><h2 id="sec-15">SSL Stripping and the Rogue Access Point</h2><span class="tag">Deep dive · wireless/transport</span></div>
     <div class="card full">
       <p>A <b>rogue access point</b> is an unauthorised wireless access point, often configured with the same network name as a legitimate one and a stronger signal. Clients that auto-join open or weakly configured networks connect to the attacker, who then controls their path to the internet. An <b>evil twin</b> is the targeted version of the same idea. Defences include wireless intrusion prevention, 802.1X authentication with a RADIUS server so clients verify the network, disabling auto-join, and keeping devices' Wi-Fi radios off when unused.</p>
       <p><b>SSL stripping</b> is a downgrade attack. The attacker establishes an HTTPS connection to the real server but serves plain HTTP to the victim, so the victim's browser shows an unencrypted session while the attacker relays everything in the clear. The classic tool rewrites <code>https://</code> links to <code>http://</code> and strips the secure flag from cookies. Modern defences are strong: <b>HSTS</b> instructs the browser to use HTTPS only for a period, the HSTS preload list hard-codes major sites, browsers warn on insecure forms, and certificate validation fails if the attacker presents a false certificate. An attacker who tries to substitute a self-signed certificate triggers a prominent warning.</p>
@@ -418,7 +418,7 @@ the switch port where the rogue MAC is seen.</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E8</span><h2>Denial of Service and Remote Attacks in Depth</h2><span class="tag">Deep dive · availability</span></div>
+    <div class="head"><span class="num">E8</span><h2 id="sec-16">Denial of Service and Remote Attacks in Depth</h2><span class="tag">Deep dive · availability</span></div>
     <div class="card full">
       <p>Denial-of-service attacks come in two broad flavours with different mechanisms. A <b>resource-exhaustion</b> attack floods bandwidth, connection tables, CPU, or memory. A <b>crash</b> attack sends malformed input that triggers a bug — a buffer overflow, a null dereference, or a protocol parser error — and stops the service entirely. The classic examples are the SYN flood, which fills the half-open connection backlog; the Smurf attack, which spoofs a broadcast ICMP request so many hosts reply to one victim; the ping of death, which sends oversized packets to a buggy stack; and Slowloris, which opens many connections and sends headers so slowly that server threads stay occupied.</p>
       <p><b>Remote attacks</b> target a system the attacker is not physically using. They often begin by scanning for an exposed service with a known flaw, then sending a crafted request to exploit it. Remote Desktop Protocol is a frequent target because it is exposed for convenience and may be protected only by a password; credentials left in memory or weak lockout policy make it vulnerable. A successful remote attack can install a backdoor, create an account, or pivot to other machines on the internal network.</p>
@@ -440,7 +440,7 @@ the switch port where the rogue MAC is seen.</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E9</span><h2>Brute Force and Credential Attacks in Depth</h2><span class="tag">Deep dive · passwords</span></div>
+    <div class="head"><span class="num">E9</span><h2 id="sec-17">Brute Force and Credential Attacks in Depth</h2><span class="tag">Deep dive · passwords</span></div>
     <div class="card full">
       <p>A <b>brute-force</b> attack tries many candidate passwords until one works. A <b>dictionary attack</b> tries a wordlist, often with rules that add digits and symbols. A <b>hybrid attack</b> combines dictionary words with common patterns such as a trailing year. A <b>reverse brute-force</b> starts with a known password and tries many usernames. <b>Credential stuffing</b> replays username-password pairs leaked from another site, relying on password reuse. <b>Password spraying</b> tries one common password against many accounts, which avoids lockout thresholds that are set per account.</p>
       <p>Whether an attack can be run quickly depends on how passwords are stored. Systems should never store plaintext passwords; they store a salted hash. A <b>salt</b> is a random value added before hashing, so identical passwords produce different hashes and precomputed rainbow tables become useless. A deliberately slow password-hashing function such as bcrypt, scrypt, or Argon2 makes each guess expensive, which raises the cost of offline cracking. Attackers counter with GPUs and specialised hardware, so the defender must also choose a high work factor and protect the hash store.</p>
@@ -474,7 +474,7 @@ MFA is still required because offline cracking and reuse remain.</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E10</span><h2>Protocol Attacks: SMTP Abuse and SQL Injection</h2><span class="tag">Deep dive · application</span></div>
+    <div class="head"><span class="num">E10</span><h2 id="sec-18">Protocol Attacks: SMTP Abuse and SQL Injection</h2><span class="tag">Deep dive · application</span></div>
     <div class="card full">
       <p><b>SMTP abuse</b> occurs when an attacker uses a mail server to send messages as the organisation. An <b>open relay</b> accepts mail from anyone and forwards it to anyone, which is quickly abused for spam and phishing; the result is reputation damage and blocklisting. <b>Spoofing</b> forges the From address, so a message appears to come from a trusted colleague or brand. Three email-authentication mechanisms reduce this: <b>SPF</b> publishes which servers may send for a domain, <b>DKIM</b> adds a cryptographic signature to messages, and <b>DMARC</b> tells receivers how to handle messages that fail those checks and sends reports to the domain owner.</p>
       <p><b>SQL injection</b> happens when user input is concatenated into a SQL query without validation or parameterisation. If an application builds <code>SELECT * FROM users WHERE name = '" + input + "'</code>, an attacker can supply input that closes the string and adds another condition, causing the database to return unintended rows or execute additional statements. The root cause is treating data as code. The fix is a <b>parameterised query</b> (prepared statement), in which the SQL structure is fixed and user values are bound separately so they can never be interpreted as SQL.</p>
@@ -497,7 +497,7 @@ MFA is still required because offline cracking and reuse remain.</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E11</span><h2>Vulnerability Management as a Programme</h2><span class="tag">Deep dive · operations</span></div>
+    <div class="head"><span class="num">E11</span><h2 id="sec-19">Vulnerability Management as a Programme</h2><span class="tag">Deep dive · operations</span></div>
     <div class="card full">
       <p>Finding vulnerabilities is trivial compared with fixing them in a large estate. A management programme begins with a complete <b>asset inventory</b>; you cannot patch what you do not know you own. Next comes <b>discovery</b> through authenticated scans, which see far more than unauthenticated ones, and <b>triage</b> using CVSS plus exposure and asset value. Remediation follows: patch, change configuration, or apply a compensating control. <b>Verification</b> rescans to prove the fix worked, and <b>reporting</b> tracks trends so management can see whether the programme is improving.</p>
       <p>Timeframes are usually set by severity: critical issues within days, high within a couple of weeks, medium within a month or two, and low in the normal patch cycle. Exceptions must be documented with a reason, an owner, a compensating control, and an expiry date; an exception without an expiry becomes permanent. Metrics should measure outcomes such as mean time to remediate and the percentage of critical issues overdue, not just the number of scans run. A scanner that runs daily but whose findings are never fixed adds no security.</p>
@@ -519,7 +519,7 @@ MFA is still required because offline cracking and reuse remain.</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E12</span><h2>Detection Matrix and Exam Guidance</h2><span class="tag">Consolidation</span></div>
+    <div class="head"><span class="num">E12</span><h2 id="sec-20">Detection Matrix and Exam Guidance</h2><span class="tag">Consolidation</span></div>
     <div class="card full">
       <p>Bring the attacks of this module together with the evidence they leave. <b>Sniffing</b> leaves a promiscuous interface or unexpected capture traffic. <b>ARP poisoning</b> leaves duplicate MAC mappings. <b>DNS spoofing</b> leaves a name resolving to an unexpected address. <b>SSL stripping</b> leaves HTTP where HTTPS is expected. <b>DoS</b> leaves anomalous traffic volume, connection counts, or CPU load. <b>Brute force</b> leaves repeated authentication failures. <b>SQL injection</b> leaves unusual query strings in web logs and database errors. Each of these can feed a SIEM rule, and each illustrates the same principle: attacks are processes, and processes create traces.</p>
     </div>

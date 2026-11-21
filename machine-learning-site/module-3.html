@@ -65,7 +65,7 @@
 
 
   <div class="section">
-    <div class="head"><span class="num">01</span><h2>The Perceptron</h2><span class="tag">The simplest neural unit</span></div>
+    <div class="head"><span class="num">01</span><h2 id="sec-0">The Perceptron</h2><span class="tag">The simplest neural unit</span></div>
     <div class="card full">
       <p>The <b>perceptron</b> is the simplest kind of artificial neuron — a binary classifier that makes its decision by taking a weighted sum of its inputs and
       firing (output 1) or not (output 0) depending on whether that sum crosses a threshold. It is the historical starting point of neural-network research and
@@ -101,7 +101,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">02</span><h2>Multilayer Feedforward Network</h2><span class="tag">Stacking neurons</span></div>
+    <div class="head"><span class="num">02</span><h2 id="sec-1">Multilayer Feedforward Network</h2><span class="tag">Stacking neurons</span></div>
     <div class="card full">
       <p>A <b>multilayer feedforward network</b> (also called a multilayer perceptron, MLP) is a network of perceptrons arranged in <b>layers</b>: an input layer, one or more <b>hidden</b> layers, and an output layer. Information flows forward — from input, through the hidden layers, to the output. Unlike a single perceptron, a multilayer network can learn <b>non-linear</b> decision boundaries, because the hidden layers combine several linear splits.</p>
 
@@ -153,7 +153,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">03</span><h2>Activation Functions</h2><span class="tag">What makes a network non-linear</span></div>
+    <div class="head"><span class="num">03</span><h2 id="sec-2">Activation Functions</h2><span class="tag">What makes a network non-linear</span></div>
     <div class="card full">
       <p>Each neuron in a multilayer network applies an <b>activation function</b> to its weighted sum <b>z</b> before passing the result on. Without a non-linear activation, a multilayer network would collapse into a single linear transformation — no matter how many layers, the whole thing would be equivalent to one linear model. The activation function is what introduces the non-linearity that gives the network its power.</p>
 
@@ -222,7 +222,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">04</span><h2>Backpropagation</h2><span class="tag">How a network learns</span></div>
+    <div class="head"><span class="num">04</span><h2 id="sec-3">Backpropagation</h2><span class="tag">How a network learns</span></div>
     <div class="card full">
       <p><b>Backpropagation</b> (short for "backward propagation of errors") is the algorithm that trains a multilayer network. The idea is simple in principle: compare the network's output to the true answer, measure the error, and then <b>propagate that error backward</b> through the layers to figure out how much each weight contributed to the mistake — and adjust the weights to reduce it.</p>
 
@@ -251,7 +251,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">05</span><h2>Support Vector Machines — Introduction</h2><span class="tag">The maximum-margin idea</span></div>
+    <div class="head"><span class="num">05</span><h2 id="sec-4">Support Vector Machines — Introduction</h2><span class="tag">The maximum-margin idea</span></div>
     <div class="card full">
       <p>A <b>Support Vector Machine</b> (SVM) is a powerful classifier that works on a simple but deep principle: among all the lines (or planes, hyperplanes) that separate two classes, pick the one that leaves the <b>widest possible gap</b> — the <b>maximum margin</b> — between the classes. The points that sit right on the edge of that gap are the <b>support vectors</b>; they are the only points that matter for defining the boundary.</p>
 
@@ -307,7 +307,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">06</span><h2>The Mathematics — Maximum Margin Classification</h2><span class="tag">The optimisation problem</span></div>
+    <div class="head"><span class="num">06</span><h2 id="sec-5">The Mathematics — Maximum Margin Classification</h2><span class="tag">The optimisation problem</span></div>
     <div class="card full">
       <p>The SVM is not just a good idea — it is a clean <b>mathematical optimisation</b>. We want the hyperplane <b>w·x + b = 0</b> that separates the classes with the largest possible margin. The margin turns out to be <b>2 / ||w||</b>, so maximising the margin is the same as <b>minimising ||w||</b> (or, more conveniently, ½||w||²). The constraint is that every point must be on the correct side of the margin.</p>
 
@@ -335,7 +335,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">07</span><h2>Non-Linear SVM &amp; Kernels</h2><span class="tag">The kernel trick</span></div>
+    <div class="head"><span class="num">07</span><h2 id="sec-6">Non-Linear SVM &amp; Kernels</h2><span class="tag">The kernel trick</span></div>
     <div class="card full">
       <p>A linear SVM can only draw a straight line (or plane). But most real problems are not linearly separable — the classes are tangled. The <b>kernel trick</b> lets an SVM draw a non-linear boundary without ever leaving the comfortable world of dot products: we <b>map the data into a higher-dimensional feature space</b> where it <i>becomes</i> linearly separable, and run a linear SVM there — but we do it <b>implicitly</b>, through a kernel function, never constructing the high-dimensional features.</p>
 
@@ -360,7 +360,7 @@
   </div>
 
 <div class="section">
-    <div class="head"><span class="num">08</span><h2>Maximum-Margin Hyperplane</h2><span class="tag">Primal</span></div>
+    <div class="head"><span class="num">08</span><h2 id="sec-7">Maximum-Margin Hyperplane</h2><span class="tag">Primal</span></div>
     <div class="card full">
       <p>For linearly separable data, the decision boundary is a hyperplane w·x + b = 0. The margin is the distance
       from the boundary to the nearest point; SVM maximizes it. In the <b>hard-margin</b> case:</p>
@@ -373,7 +373,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">09</span><h2>Soft Margin &amp; the Dual</h2><span class="tag">Real data</span></div>
+    <div class="head"><span class="num">09</span><h2 id="sec-8">Soft Margin &amp; the Dual</h2><span class="tag">Real data</span></div>
     <div class="card full">
       <p>Real data isn't perfectly separable, so we allow small violations ξ<sub>i</sub> (slack) and trade them off
       against margin width with a penalty C:</p>
@@ -387,7 +387,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">10</span><h2>Kernels — Non-Linear Boundaries</h2><span class="tag">Key idea</span></div>
+    <div class="head"><span class="num">10</span><h2 id="sec-9">Kernels — Non-Linear Boundaries</h2><span class="tag">Key idea</span></div>
     <div class="card full">
       <p>A kernel K(x, x′) = φ(x)·φ(x′) computes the dot product in a lifted feature space without ever forming φ
       explicitly. Common kernels:</p>
@@ -407,7 +407,7 @@
   </div>
 
 <div class="section">
-    <div class="head"><span class="num">11</span><h2>The Perceptron — Convergence, Worked Training Trace and the XOR Limitation</h2><span class="tag">Neuron model</span></div>
+    <div class="head"><span class="num">11</span><h2 id="sec-10">The Perceptron — Convergence, Worked Training Trace and the XOR Limitation</h2><span class="tag">Neuron model</span></div>
     <div class="card full">
       <p>The perceptron computes z = Σⱼ wⱼxⱼ + b = w·x + b and fires y = 1 if z ≥ 0, else 0. Its decision boundary w·x + b = 0 is a hyperplane, so the model can only represent <b>linearly separable</b> functions. The training rule corrects each mistake:</p>
       <div class="formula">\[w\leftarrow w+\eta\,(t-y)\,x,\qquad b\leftarrow b+\eta\,(t-y)\]</div>
@@ -424,7 +424,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">12</span><h2>Forward Pass Through a Multilayer Network — Every Number Worked Out</h2><span class="tag">MLP mechanics</span></div>
+    <div class="head"><span class="num">12</span><h2 id="sec-11">Forward Pass Through a Multilayer Network — Every Number Worked Out</h2><span class="tag">MLP mechanics</span></div>
     <div class="card full">
       <p>In a fully connected layer l, the pre-activation of unit j is zⱼ<sup>(l)</sup> = Σᵢ wⱼᵢ<sup>(l)</sup> aᵢ<sup>(l−1)</sup> + bⱼ<sup>(l)</sup>, and the activation is aⱼ<sup>(l)</sup> = f(zⱼ<sup>(l)</sup>). Writing it in matrix form, a<sup>(l)</sup> = f(W<sup>(l)</sup>a<sup>(l−1)</sup> + b<sup>(l)</sup>). A network with one hidden layer and sigmoid activations therefore computes</p>
       <div class="formula">\[\hat y=\sigma\bigl(W^{[2]}\,\sigma(W^{[1]}x+b^{[1]})+b^{[2]}\bigr)\]</div>
@@ -442,7 +442,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">13</span><h2>Activation Functions — Derivatives, Saturation and a Decision Table</h2><span class="tag">Non-linearity</span></div>
+    <div class="head"><span class="num">13</span><h2 id="sec-12">Activation Functions — Derivatives, Saturation and a Decision Table</h2><span class="tag">Non-linearity</span></div>
     <div class="card full">
       <p>Without non-linear activations, a stack of linear layers collapses: f(W₂(W₁x + b₁) + b₂) = W̃x + b̃, a single linear map. Activations supply the non-linearity that makes depth useful. Backpropagation needs their derivatives, so learn both the function and its derivative.</p>
       <div class="tablewrap">
@@ -465,7 +465,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">14</span><h2>Backpropagation — The Chain Rule Worked with Actual Numbers</h2><span class="tag">Training algorithm</span></div>
+    <div class="head"><span class="num">14</span><h2 id="sec-13">Backpropagation — The Chain Rule Worked with Actual Numbers</h2><span class="tag">Training algorithm</span></div>
     <div class="card full">
       <p>Backpropagation is gradient descent plus the chain rule, organised so that each gradient is computed once and reused. Define the error signal δⱼ<sup>(l)</sup> = ∂E/∂zⱼ<sup>(l)</sup>. For an output layer with squared error E = ½(y − t)², δ<sup>(L)</sup> = (y − t) f′(z<sup>(L)</sup>); for a hidden layer, δ<sup>(l)</sup> = (W<sup>(l+1)ᵀ</sup>δ<sup>(l+1)</sup>) ⊙ f′(z<sup>(l)</sup>). Then</p>
       <div class="formula">\[\frac{\partial E}{\partial W^{[l]}_{ji}}=\delta^{[l]}_j\,a^{[l-1]}_i,\qquad \frac{\partial E}{\partial b^{[l]}_j}=\delta^{[l]}_j\]</div>
@@ -498,7 +498,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">15</span><h2>SVM Margin Geometry — Why 2/‖w‖ and Why Minimise ½‖w‖²?</h2><span class="tag">Mathematics</span></div>
+    <div class="head"><span class="num">15</span><h2 id="sec-14">SVM Margin Geometry — Why 2/‖w‖ and Why Minimise ½‖w‖²?</h2><span class="tag">Mathematics</span></div>
     <div class="card full">
       <p>A hyperplane is w·x + b = 0. The signed perpendicular distance from a point x₀ to it is (w·x₀ + b)/‖w‖ — derived by projecting the vector from the plane to x₀ onto the unit normal w/‖w‖. Scale the canonical constraint so the closest points of each class satisfy w·x + b = +1 and −1. The two margin planes are therefore separated by</p>
       <div class="formula">\[\text{margin}=\frac{(+1)-(-1)}{\lVert w\rVert}=\frac{2}{\lVert w\rVert}\]</div>
@@ -513,7 +513,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">16</span><h2>Soft Margin, the C Parameter and Kernel Arithmetic</h2><span class="tag">Non-linear SVM</span></div>
+    <div class="head"><span class="num">16</span><h2 id="sec-15">Soft Margin, the C Parameter and Kernel Arithmetic</h2><span class="tag">Non-linear SVM</span></div>
     <div class="card full">
       <p>Real data overlaps, so hard constraints are relaxed with slack variables ξᵢ ≥ 0: yᵢ(w·xᵢ + b) ≥ 1 − ξᵢ and the objective becomes min ½‖w‖² + CΣξᵢ. C is the cost of a unit violation: C → ∞ recovers the hard margin; small C tolerates violations and widens the margin. In the dual the only change is the box constraint 0 ≤ αᵢ ≤ C. Since C trades margin width against training errors it directly controls bias–variance — select it by cross-validation, typically on a logarithmic grid.</p>
       <p>The dual contains data only through inner products. Replacing xᵢ·xⱼ by a kernel K(xᵢ, xⱼ) = φ(xᵢ)·φ(xⱼ) gives a linear separator in the feature space of φ without ever computing φ — the <b>kernel trick</b>. This is possible because the optimisation and the final decision function need nothing but dot products. The three standard kernels are:</p>
@@ -541,7 +541,7 @@
 
 
   <div class="section">
-    <div class="head"><span class="num">17</span><h2>Training Neural Networks in Practice — Initialisation, Regularisation and Optimisers</h2><span class="tag">Practical training</span></div>
+    <div class="head"><span class="num">17</span><h2 id="sec-16">Training Neural Networks in Practice — Initialisation, Regularisation and Optimisers</h2><span class="tag">Practical training</span></div>
     <div class="card full">
       <p>The theory of backpropagation assumes we can actually make the loss descend. Several engineering choices determine whether that happens. <b>Initialisation:</b> setting all weights to zero makes every hidden unit identical (symmetry is never broken); large initial weights saturate sigmoid/tanh units. Xavier initialisation draws weights with variance 1/n<sub>in</sub> (or 2/(n<sub>in</sub> + n<sub>out</sub>)) for sigmoid/tanh, and He initialisation uses 2/n<sub>in</sub> for ReLU — both keep the variance of activations roughly constant across layers, preventing exploding or vanishing signals.</p>
       <div class="formula">\[W\sim\mathcal N\!\left(0,\frac{2}{n_{\mathrm{in}}}\right)\ \text{(He / ReLU)},\qquad W\sim\mathcal N\!\left(0,\frac{1}{n_{\mathrm{in}}}\right)\ \text{(Xavier / tanh)}\]</div>

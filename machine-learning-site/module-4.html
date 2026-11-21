@@ -63,7 +63,7 @@
 
 
   <div class="section">
-    <div class="head"><span class="num">01</span><h2>Similarity Measures</h2><span class="tag">How "close" is close?</span></div>
+    <div class="head"><span class="num">01</span><h2 id="sec-0">Similarity Measures</h2><span class="tag">How "close" is close?</span></div>
     <div class="card full">
       <p>Clustering is built on a notion of <b>similarity</b> (or, equivalently, <b>distance</b>) between data points. To decide which points belong together we need a way to measure
       how alike two feature vectors are. Different tasks call for different measures; picking the right one is part of the job.</p>
@@ -108,7 +108,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">02</span><h2>Clustering — The Big Picture</h2><span class="tag">Groups without labels</span></div>
+    <div class="head"><span class="num">02</span><h2 id="sec-1">Clustering — The Big Picture</h2><span class="tag">Groups without labels</span></div>
     <div class="card full">
       <p>Clustering partitions a set of unlabelled data points into <b>clusters</b> — groups of points that are more similar to each other than to points in other groups. There is no "correct"
       answer provided; the algorithm discovers the grouping from the data itself.</p>
@@ -133,7 +133,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">03</span><h2>Hierarchical Agglomerative Clustering</h2><span class="tag">Bottom-up, dendrogram</span></div>
+    <div class="head"><span class="num">03</span><h2 id="sec-2">Hierarchical Agglomerative Clustering</h2><span class="tag">Bottom-up, dendrogram</span></div>
     <div class="card full">
       <p>Agglomerative clustering starts with every point in its own cluster and merges the closest pair of clusters step by step. The key design choice is the <b>linkage</b> — how to measure
       the distance between two <b>clusters</b> (each of which may contain many points).</p>
@@ -165,7 +165,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">04</span><h2>K-Means Clustering</h2><span class="tag">The workhorse</span></div>
+    <div class="head"><span class="num">04</span><h2 id="sec-3">K-Means Clustering</h2><span class="tag">The workhorse</span></div>
     <div class="card full">
       <p>K-means is the most widely used clustering algorithm. It partitions the data into exactly <b>k</b> clusters by iteratively refining k <b>centroids</b> (the representative centre of each
       cluster) and the assignment of points to the nearest centroid.</p>
@@ -209,7 +209,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">05</span><h2>Expectation-Maximisation (EM) for Soft Clustering</h2><span class="tag">Probabilistic groups</span></div>
+    <div class="head"><span class="num">05</span><h2 id="sec-4">Expectation-Maximisation (EM) for Soft Clustering</h2><span class="tag">Probabilistic groups</span></div>
     <div class="card full">
       <p>K-means is <b>hard</b> clustering — each point belongs to exactly one cluster. <b>EM (Expectation-Maximisation)</b> is <b>soft</b> (or probabilistic) clustering: each point gets a
       <b>probability</b> of belonging to each cluster, rather than a firm assignment. EM is most commonly described for <b>Gaussian Mixture Models (GMMs)</b>, where the data is modelled as a
@@ -243,7 +243,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">06</span><h2>Dimensionality Reduction — Principal Component Analysis (PCA)</h2><span class="tag">Compress without losing the gist</span></div>
+    <div class="head"><span class="num">06</span><h2 id="sec-5">Dimensionality Reduction — Principal Component Analysis (PCA)</h2><span class="tag">Compress without losing the gist</span></div>
     <div class="card full">
       <p>Many datasets have dozens or hundreds of features, and many of those features are <b>correlated</b> — they carry overlapping information. <b>Principal Component Analysis (PCA)</b> is a
       technique that finds a new set of <b>uncorrelated</b> features (the principal components) that are linear combinations of the original features, ordered so that the first few capture most of
@@ -273,7 +273,7 @@
   </div>
 
 <div class="section">
-    <div class="head"><span class="num">07</span><h2>The Idea</h2><span class="tag">Concept</span></div>
+    <div class="head"><span class="num">07</span><h2 id="sec-6">The Idea</h2><span class="tag">Concept</span></div>
     <div class="card full">
       <p>Given d-dimensional data, PCA finds d orthogonal directions (principal components) ordered by how much
       variance they capture. Project onto the first k components to get a k-dimensional representation that keeps
@@ -285,7 +285,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">08</span><h2>Covariance &amp; Eigen-decomposition</h2><span class="tag">Math</span></div>
+    <div class="head"><span class="num">08</span><h2 id="sec-7">Covariance &amp; Eigen-decomposition</h2><span class="tag">Math</span></div>
     <div class="card full">
       <p>Steps of PCA:</p>
       <ol>
@@ -301,7 +301,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">09</span><h2>PCA vs Clustering (M4 family)</h2><span class="tag">Compare</span></div>
+    <div class="head"><span class="num">09</span><h2 id="sec-8">PCA vs Clustering (M4 family)</h2><span class="tag">Compare</span></div>
     <div class="card full">
       <div class="tablewrap">
         <table>
@@ -318,7 +318,7 @@
   </div>
 
 <div class="section">
-    <div class="head"><span class="num">10</span><h2>Similarity and Distance — Four Measures Worked on the Same Pair</h2><span class="tag">Foundations of clustering</span></div>
+    <div class="head"><span class="num">10</span><h2 id="sec-9">Similarity and Distance — Four Measures Worked on the Same Pair</h2><span class="tag">Foundations of clustering</span></div>
     <div class="card full">
       <p>Every clustering algorithm needs a definition of "close". Let a = (1, 2) and b = (4, 6). The coordinate differences are 3 and 4. Then:</p>
       <div class="formula">\[\text{Manhattan }(L_1):\;|4-1|+|6-2|=3+4=7\]</div>
@@ -333,7 +333,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">11</span><h2>Hierarchical Clustering — Linkage Rules Worked on Five Points</h2><span class="tag">HAC</span></div>
+    <div class="head"><span class="num">11</span><h2 id="sec-10">Hierarchical Clustering — Linkage Rules Worked on Five Points</h2><span class="tag">HAC</span></div>
     <div class="card full">
       <p>Agglomerative clustering begins with n singleton clusters and repeatedly merges the closest pair. "Closest" depends on <b>linkage</b>: single = minimum pairwise distance, complete = maximum pairwise distance, average = mean pairwise distance. Take five one-dimensional points {1, 2, 8, 9, 20}.</p>
       <pre><code>start: {1} {2} {8} {9} {20}
@@ -364,7 +364,7 @@ finish: one cluster containing all five points</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">12</span><h2>K-Means — Objective, Worked Iterations and Failure Modes</h2><span class="tag">Partitional clustering</span></div>
+    <div class="head"><span class="num">12</span><h2 id="sec-11">K-Means — Objective, Worked Iterations and Failure Modes</h2><span class="tag">Partitional clustering</span></div>
     <div class="card full">
       <p>K-means alternates two steps that both decrease the same objective: the within-cluster sum of squares J = Σₖ Σ<sub>x∈Cₖ</sub> ‖x − μₖ‖². Assignment reduces J for fixed centroids; the update μₖ = mean(Cₖ) is the exact minimiser of Σ<sub>x∈Cₖ</sub> ‖x − μ‖² for fixed assignments (differentiate and set to zero). Since J ≥ 0 and decreases monotonically, the algorithm must converge — but to a <i>local</i> optimum.</p>
       <h3>Worked run</h3>
@@ -383,7 +383,7 @@ J = (1-2.333)^2 + (2-2.333)^2 + (4-2.333)^2 + (8-9)^2 + 0 + (10-9)^2
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">13</span><h2>Expectation–Maximisation — The Gaussian Mixture Updates Worked Through</h2><span class="tag">Soft clustering</span></div>
+    <div class="head"><span class="num">13</span><h2 id="sec-12">Expectation–Maximisation — The Gaussian Mixture Updates Worked Through</h2><span class="tag">Soft clustering</span></div>
     <div class="card full">
       <p>A Gaussian Mixture Model assumes each datum came from one of K normal components with mean μₖ, covariance Σₖ and mixing weight πₖ. The density is p(x) = Σₖ πₖ N(x | μₖ, Σₖ). The difficulty is that the component label zᵢ of each point is unobserved (a latent variable), so the log-likelihood log Πᵢ Σₖ πₖ N(xᵢ | μₖ, Σₖ) has a sum inside a log and cannot be maximised directly. EM handles this by treating the missing labels as parameters to be estimated in the E-step and then re-estimating the model in the M-step.</p>
       <div class="formula">\[\text{E-step: }\quad \gamma(z_{ik})=P(z_i=k\mid x_i,\theta)=\frac{\pi_k\,\mathcal N(x_i\mid\mu_k,\Sigma_k)}{\sum_{j=1}^{K}\pi_j\,\mathcal N(x_i\mid\mu_j,\Sigma_j)}\]</div>
@@ -396,7 +396,7 @@ J = (1-2.333)^2 + (2-2.333)^2 + (4-2.333)^2 + (8-9)^2 + 0 + (10-9)^2
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">14</span><h2>Principal Component Analysis — Full Eigen-Decomposition of a 2-D Dataset</h2><span class="tag">Dimensionality reduction</span></div>
+    <div class="head"><span class="num">14</span><h2 id="sec-13">Principal Component Analysis — Full Eigen-Decomposition of a 2-D Dataset</h2><span class="tag">Dimensionality reduction</span></div>
     <div class="card full">
       <p>PCA finds orthogonal directions of maximum variance. For centred data X (each column has mean zero), the covariance matrix is S = XᵀX/(n − 1). Its eigenvectors vⱼ (ordered by eigenvalue λⱼ) are the principal components, and the coordinates in the new basis are Z = XV. The fraction of total variance retained by the first k components is Σⱼ≤ₖλⱼ / Σⱼλⱼ.</p>
       <h3>Worked 2-D example</h3>
@@ -423,7 +423,7 @@ J = (1-2.333)^2 + (2-2.333)^2 + (4-2.333)^2 + (8-9)^2 + 0 + (10-9)^2
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">15</span><h2>Module 4 Synthesis — Choosing k, Evaluating Clusters and Linking to Other Modules</h2><span class="tag">Exam synthesis</span></div>
+    <div class="head"><span class="num">15</span><h2 id="sec-14">Module 4 Synthesis — Choosing k, Evaluating Clusters and Linking to Other Modules</h2><span class="tag">Exam synthesis</span></div>
     <div class="card full">
       <p>Unsupervised methods have no labels, so "accuracy" is unavailable. Evaluation must be internal (compactness, separation, likelihood) or external if labels happen to exist (adjusted Rand index, normalised mutual information). The elbow method plots within-cluster dispersion J against k and chooses the bend; the silhouette score for a point is (b − a)/max(a, b) where a is mean distance to its own cluster and b to the nearest other cluster — values near +1 are good, near −1 indicate a wrong assignment.</p>
       <div class="tablewrap">
@@ -445,7 +445,7 @@ J = (1-2.333)^2 + (2-2.333)^2 + (4-2.333)^2 + (8-9)^2 + 0 + (10-9)^2
 
 
   <div class="section">
-    <div class="head"><span class="num">16</span><h2>Validating Clusters — Silhouette Scores Worked Out</h2><span class="tag">Choosing k</span></div>
+    <div class="head"><span class="num">16</span><h2 id="sec-15">Validating Clusters — Silhouette Scores Worked Out</h2><span class="tag">Choosing k</span></div>
     <div class="card full">
       <p>Because clustering is unsupervised, we cannot score it against labels. Internal validation asks whether clusters are compact (points close to their own centroid) and well separated (far from other clusters). The elbow method plots J(k) and looks for the bend; the silhouette coefficient is more quantitative. For point i, let a(i) be its mean distance to other points in its own cluster and b(i) the mean distance to the nearest other cluster; then</p>
       <div class="formula">\[s(i)=\frac{b(i)-a(i)}{\max\{a(i),b(i)\}},\qquad \overline{s}=\frac{1}{n}\sum_i s(i)\]</div>
@@ -457,7 +457,7 @@ J = (1-2.333)^2 + (2-2.333)^2 + (4-2.333)^2 + (8-9)^2 + 0 + (10-9)^2
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">17</span><h2>Beyond Plain PCA — SVD, Reconstruction Error, Whitening and PCA vs LDA</h2><span class="tag">Advanced reduction</span></div>
+    <div class="head"><span class="num">17</span><h2 id="sec-16">Beyond Plain PCA — SVD, Reconstruction Error, Whitening and PCA vs LDA</h2><span class="tag">Advanced reduction</span></div>
     <div class="card full">
       <p>PCA is usually implemented with <b>singular value decomposition</b> rather than by explicitly forming the covariance matrix: factor the centred data as X = UΣVᵀ, where the columns of V are the eigenvectors of XᵀX and the squares of the singular values σⱼ² are proportional to the eigenvalues. This is numerically stable and works even when n &lt; d (the SVD costs O(nd·min(n,d))). The reconstruction obtained by keeping the top k components is X̂ = U<sub>k</sub>Σ<sub>k</sub>V<sub>k</sub>ᵀ, and the squared reconstruction error equals the sum of the discarded singular values squared: ‖X − X̂‖²<sub>F</sub> = Σ<sub>j&gt;k</sub> σⱼ². Choosing k to retain 95% of Σⱼσⱼ² is exactly the variance-retention rule.</p>
       <div class="formula">\[X=U\Sigma V^{T},\qquad \text{fraction of variance kept}=\frac{\sum_{j=1}^{k}\lambda_j}{\sum_{j=1}^{d}\lambda_j}=\frac{\sum_{j=1}^{k}\sigma_j^{2}}{\sum_{j=1}^{d}\sigma_j^{2}}\]</div>
@@ -470,7 +470,7 @@ J = (1-2.333)^2 + (2-2.333)^2 + (4-2.333)^2 + (8-9)^2 + 0 + (10-9)^2
 
 
   <div class="section">
-    <div class="head"><span class="num">18</span><h2>Other Clustering Families — DBSCAN, Spectral Clustering and Their Trade-offs</h2><span class="tag">Beyond k-means/HAC</span></div>
+    <div class="head"><span class="num">18</span><h2 id="sec-17">Other Clustering Families — DBSCAN, Spectral Clustering and Their Trade-offs</h2><span class="tag">Beyond k-means/HAC</span></div>
     <div class="card full">
       <p>k-means assumes spherical clusters; HAC commits early to merges. Two other families appear in practice and are useful answers when an examiner asks how to handle non-spherical data. <b>DBSCAN</b> (Density-Based Spatial Clustering of Applications with Noise) groups together points that are densely connected, using two parameters: ε, the neighbourhood radius, and minPts, the minimum number of points required to call a region dense. A point is <b>core</b> if at least minPts points lie within ε; a <b>border</b> point is within ε of a core point; everything else is labelled noise. Clusters are maximal sets of density-connected points.</p>
       <pre><code>DBSCAN(X, eps, minPts):
@@ -495,7 +495,7 @@ J = (1-2.333)^2 + (2-2.333)^2 + (4-2.333)^2 + (8-9)^2 + 0 + (10-9)^2
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">19</span><h2>Choosing the Number of Components — BIC, AIC and the Elbow Worked</h2><span class="tag">Model order</span></div>
+    <div class="head"><span class="num">19</span><h2 id="sec-18">Choosing the Number of Components — BIC, AIC and the Elbow Worked</h2><span class="tag">Model order</span></div>
     <div class="card full">
       <p>Both GMM/EM and PCA require choosing a model order: the number of mixture components K or the number of principal components k. Cross-validation is awkward for unsupervised learning because there are no labels to predict; instead we use information criteria or variance-based heuristics.</p>
       <div class="formula">\[\mathrm{AIC}=2p-2\ln \hat L,\qquad \mathrm{BIC}=p\ln n-2\ln \hat L\]</div>

@@ -1,4 +1,4 @@
-// DriftGuard notes — progressive enhancement, no external deps.
+// Study notes — progressive enhancement, no external deps.
 (function () {
   "use strict";
 

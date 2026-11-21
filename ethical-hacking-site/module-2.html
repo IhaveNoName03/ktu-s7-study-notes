@@ -32,7 +32,7 @@
     </nav></div></header>
 
 <section class="hero">
-  <span class="kicker">Module 2 · Complete Module (3 topics merged)</span>
+  <span class="kicker">Module 2 · Module 2 · Recon & Malware</span>
   <h1>Reconnaissance, Malware & Social Engineering</h1>
   <p class="lede">How an engagement starts and how attackers get a foothold: passive and active footprinting, scanning and enumeration with Nmap, malware families, network attacks such as DoS and sniffing, packet filtering and proxies, and the human layer of social engineering with its defences.</p>
   <div class="meta-row">
@@ -45,7 +45,7 @@
   <section class="section">
     <div class="head">
       <span class="num">1</span>
-      <h2>Footprinting — Mapping the Attack Surface</h2>
+      <h2 id="sec-0">Footprinting — Mapping the Attack Surface</h2>
       <span class="tag">Recon</span>
     </div>
     <div class="def">
@@ -65,7 +65,7 @@
   <section class="section">
     <div class="head">
       <span class="num">2</span>
-      <h2>Passive Footprinting</h2>
+      <h2 id="sec-1">Passive Footprinting</h2>
       <span class="tag">No contact</span>
     </div>
     <p>Passive reconnaissance collects data from <b>third-party sources</b> — the target is never queried directly, so the activity cannot be traced back to the attacker. It is the safest and quietest phase.</p>
@@ -100,7 +100,7 @@
   <section class="section">
     <div class="head">
       <span class="num">3</span>
-      <h2>Active Footprinting</h2>
+      <h2 id="sec-2">Active Footprinting</h2>
       <span class="tag">Direct contact</span>
     </div>
     <p>Active reconnaissance involves <b>direct interaction</b> with the target's systems — sending packets, queries or requests. It is far more detectable: every probe can be logged by firewalls, IDS/IPS and SIEMs. It is used once the passive map is drawn and the attacker wants confirmation.</p>
@@ -127,7 +127,7 @@
   <section class="section">
     <div class="head">
       <span class="num">4</span>
-      <h2>Scanning</h2>
+      <h2 id="sec-3">Scanning</h2>
       <span class="tag">Nmap</span>
     </div>
     <div class="def">
@@ -157,7 +157,7 @@
   <section class="section">
     <div class="head">
       <span class="num">5</span>
-      <h2>Enumeration</h2>
+      <h2 id="sec-4">Enumeration</h2>
       <span class="tag">Extract</span>
     </div>
     <div class="def">
@@ -194,7 +194,7 @@
   <section class="section">
     <div class="head">
       <span class="num">6</span>
-      <h2>Reconnaissance Tooling</h2>
+      <h2 id="sec-5">Reconnaissance Tooling</h2>
       <span class="tag">Tools</span>
     </div>
     <div class="stack">
@@ -228,7 +228,7 @@
   <section class="section">
     <div class="head">
       <span class="num">7</span>
-      <h2>Passive vs Active — Comparison</h2>
+      <h2 id="sec-6">Passive vs Active — Comparison</h2>
       <span class="tag">Exam</span>
     </div>
     <div class="tablewrap">
@@ -250,7 +250,7 @@
   </section>
 
   <div class="section">
-    <div class="head"><span class="num">04</span><h2>Footprinting Techniques, Step by Step</h2>
+    <div class="head"><span class="num">04</span><h2 id="sec-7">Footprinting Techniques, Step by Step</h2>
       <span class="tag">Recon detail</span></div>
     <div class="card full">
       <div class="stack">
@@ -263,7 +263,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">03</span><h2>Scanning &amp; Enumeration</h2>
+    <div class="head"><span class="num">03</span><h2 id="sec-8">Scanning &amp; Enumeration</h2>
       <span class="tag">Active recon</span></div>
     <div class="card full">
       <p><b>Scanning</b> finds what's alive and open; <b>enumeration</b> pulls detail from those services.</p>
@@ -286,7 +286,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">06</span><h2>Footprinting &amp; Scanning — Exam Checklist</h2>
+    <div class="head"><span class="num">06</span><h2 id="sec-9">Footprinting &amp; Scanning — Exam Checklist</h2>
       <span class="tag">Recon detail</span></div>
     <div class="card full">
       <div class="stack">
@@ -299,7 +299,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">07</span><h2>Defensive Footprinting</h2>
+    <div class="head"><span class="num">07</span><h2 id="sec-10">Defensive Footprinting</h2>
       <span class="tag">From the other side</span></div>
     <div class="card full">
       <p>The same techniques, used by defenders, tell you what an attacker can already see. Before you are
@@ -321,7 +321,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">08</span><h2>Passive vs Active — Why Both Matter</h2>
+    <div class="head"><span class="num">08</span><h2 id="sec-11">Passive vs Active — Why Both Matter</h2>
       <span class="tag">Exam</span></div>
     <div class="tablewrap">
       <table>
@@ -346,7 +346,7 @@
   
 
   <div class="section">
-    <div class="head"><span class="num">01</span><h2>Malware Types</h2>
+    <div class="head"><span class="num">01</span><h2 id="sec-12">Malware Types</h2>
       <span class="tag">Families</span></div>
     <div class="stack">
       <div class="card"><h3><span class="idx">V</span>Virus</h3><p>Attaches to a host file; needs user action / a host to spread.</p></div>
@@ -390,7 +390,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">01b</span><h2>Malware Taxonomy — Visual</h2><span class="tag">How they spread</span></div>
+    <div class="head"><span class="num">01b</span><h2 id="sec-13">Malware Taxonomy — Visual</h2><span class="tag">How they spread</span></div>
     <div class="diagram">
       <div class="dtitle">Fig · Malware Families by Propagation</div>
       <svg viewBox="0 0 560 220" role="img" aria-label="Malware taxonomy tree">
@@ -423,7 +423,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">02</span><h2>Network Attacks</h2>
+    <div class="head"><span class="num">02</span><h2 id="sec-14">Network Attacks</h2>
       <span class="tag">Layer 3–7</span></div>
     <div class="stack">
       <div class="card"><h3><span class="idx">D</span>DoS / DDoS</h3><p>Overwhelm a target to deny service. Full detail (floods, Smurf, mitigation) on <a href="module-3.html">Module 3</a>.</p></div>
@@ -452,7 +452,7 @@
     </div>
 
   <div class="section">
-    <div class="head"><span class="num">03</span><h2>How Malware Gets In &amp; Acts</h2>
+    <div class="head"><span class="num">03</span><h2 id="sec-15">How Malware Gets In &amp; Acts</h2>
       <span class="tag">Delivery &amp; payload</span></div>
     <div class="card full">
       <p>Most malware follows: <b>delivery</b> (phish, drive-by, USB) &rarr; <b>execution</b> (macro, exploit) &rarr; <b>establish</b> (persistence) &rarr; <b>action</b> (encrypt, steal, spy) &rarr; <b>command &amp; control</b> (call home).</p>
@@ -467,7 +467,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">04</span><h2>Defending the Endpoint &amp; Network</h2>
+    <div class="head"><span class="num">04</span><h2 id="sec-16">Defending the Endpoint &amp; Network</h2>
       <span class="tag">Controls</span></div>
     <div class="stack">
       <div class="card"><h4>Endpoint</h4><ul>
@@ -484,7 +484,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">05</span><h2>Proxy &amp; Packet Filtering</h2>
+    <div class="head"><span class="num">05</span><h2 id="sec-17">Proxy &amp; Packet Filtering</h2>
       <span class="tag">Network controls</span></div>
     <div class="stack">
       <div class="card"><h4>Packet filtering</h4><p>A firewall function that permits or blocks packets by
@@ -502,7 +502,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">01</span><h2>What &amp; Why</h2>
+    <div class="head"><span class="num">01</span><h2 id="sec-18">What &amp; Why</h2>
       <span class="tag">Definition</span></div>
     <div class="card full">
       <p><b>Social engineering</b> = tricking people into breaking security procedures or giving up
@@ -514,7 +514,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">02</span><h2>Techniques</h2>
+    <div class="head"><span class="num">02</span><h2 id="sec-19">Techniques</h2>
       <span class="tag">The toolbox</span></div>
     <div class="tablewrap">
       <table>
@@ -538,7 +538,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">03</span><h2>Defenses</h2>
+    <div class="head"><span class="num">03</span><h2 id="sec-20">Defenses</h2>
       <span class="tag">Human firewall</span></div>
     <div class="stack">
       <div class="card"><h4>Training &amp; awareness</h4><p>Teach users to recognize lures and verify requests out-of-band.</p></div>
@@ -562,7 +562,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">04</span><h2>Why It Works — Psychology</h2>
+    <div class="head"><span class="num">04</span><h2 id="sec-21">Why It Works — Psychology</h2>
       <span class="tag">The lever</span></div>
     <div class="stack">
       <div class="card"><h4>Authority</h4><p>"I'm from IT, reset your password now" — people obey perceived superiors.</p></div>
@@ -573,7 +573,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">05</span><h2>Anatomy of a Phish &amp; the Human Firewall</h2>
+    <div class="head"><span class="num">05</span><h2 id="sec-22">Anatomy of a Phish &amp; the Human Firewall</h2>
       <span class="tag">Dissection</span></div>
     <div class="card full">
       <p>A phishing email has four parts: <b>sender</b> (spoofed/lookalike domain), <b>lure</b> (urgent ask),
@@ -596,7 +596,7 @@
   
 
   <div class="section">
-    <div class="head"><span class="num">E1</span><h2>Passive Reconnaissance in Depth</h2><span class="tag">Deep dive · OSINT</span></div>
+    <div class="head"><span class="num">E1</span><h2 id="sec-23">Passive Reconnaissance in Depth</h2><span class="tag">Deep dive · OSINT</span></div>
     <div class="card full">
       <p>Passive reconnaissance is information gathering that never sends a packet to the target. Its power comes from the fact that organisations routinely publish far more than they realise. A domain registration reveals a registrant, a name server, and a date. A certificate reveals every subdomain ever issued a TLS certificate. A job advert reveals the exact firewall and database products in use. A photograph on a social-media profile reveals a badge, a logo, or a building layout. None of this is hacking in the criminal sense; it is open-source intelligence, and it is the safest and often the most productive first step of an engagement.</p>
       <p>The first practical step is to inventory the <b>DNS surface</b>. The A record maps a name to an IPv4 address, AAAA to IPv6, MX identifies mail servers, NS identifies authoritative name servers, TXT often contains verification tokens and SPF/DKIM policy, CNAME aliases one name to another, and SOA carries zone metadata. Querying these reveals the structure of the organisation's external presence without contacting its web servers. <b>Certificate transparency logs</b> are a particularly rich source: every publicly issued certificate is recorded, so subdomains that were removed from DNS years ago can still be discovered.</p>
@@ -635,7 +635,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E2</span><h2>Active Scanning and Nmap in Depth</h2><span class="tag">Deep dive · probing</span></div>
+    <div class="head"><span class="num">E2</span><h2 id="sec-24">Active Scanning and Nmap in Depth</h2><span class="tag">Deep dive · probing</span></div>
     <div class="card full">
       <p>Active scanning turns the passive map into a list of live hosts, open ports, services, versions, and operating systems. <b>Nmap</b> is the standard tool because it combines host discovery, port scanning, version detection, OS fingerprinting, and a scripting engine in one framework. Understanding the scan types matters more than memorising command strings, because each type trades speed, stealth, and accuracy differently.</p>
       <p>A <b>TCP connect scan</b> completes the full three-way handshake for each port. It works without special privileges and is reliable, but every connection is logged by the target application. A <b>TCP SYN scan</b>, also called a half-open scan, sends only the first SYN and watches for SYN/ACK or RST; because the handshake is never completed, many applications do not record a connection, though firewalls and network sensors still see the packet. A <b>NULL scan</b> sends a packet with no flags, and a <b>FIN scan</b> sends a FIN; RFC-compliant systems respond differently for open and closed ports, so the state can be inferred, though many modern stacks respond identically and make these scans unreliable. A <b>UDP scan</b> probes UDP ports and interprets ICMP port-unreachable replies; it is slow and noisy but essential because many services use UDP.</p>
@@ -672,7 +672,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E3</span><h2>Enumeration in Depth</h2><span class="tag">Deep dive · extraction</span></div>
+    <div class="head"><span class="num">E3</span><h2 id="sec-25">Enumeration in Depth</h2><span class="tag">Deep dive · extraction</span></div>
     <div class="card full">
       <p>Scanning answers "what is open?"; enumeration answers "what can I learn from what is open?" It is the loudest reconnaissance activity because it performs real protocol operations against the target, but it is also the most valuable because it yields names, shares, and configuration details that can be turned into access. The key distinction is between a <b>port being open</b> and a <b>service revealing identities</b>.</p>
       <p><b>SMB enumeration</b> on port 445 can list shares, users, groups, and sessions. A misconfigured <b>null session</b> allows an unauthenticated user to query the same information, which is why null sessions should be disabled. <b>SNMP</b> on UDP 161 is often left with the default community strings <code>public</code> and <code>private</code>; a read-only string is enough to dump interfaces, routing tables, and device inventory. <b>SMTP</b> on port 25 exposes the <code>VRFY</code>, <code>EXPN</code>, and <code>RCPT TO</code> commands, which distinguish valid recipients from invalid ones. <b>LDAP</b> on 389 or 636 can be queried for users, groups, and organisational structure. <b>DNS</b> zone transfers with <code>AXFR</code> reveal the entire internal namespace when a name server is misconfigured, and <b>NFS</b> exports reveal filesystems that can sometimes be mounted without authentication.</p>
@@ -707,7 +707,7 @@ Defender breaks: disable VRFY, block null sessions, change SNMP string,
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E4</span><h2>Malware: Propagation, Payload, and Analysis</h2><span class="tag">Deep dive · malicious code</span></div>
+    <div class="head"><span class="num">E4</span><h2 id="sec-26">Malware: Propagation, Payload, and Analysis</h2><span class="tag">Deep dive · malicious code</span></div>
     <div class="card full">
       <p>Malware is software written with a malicious purpose, and it is classified by how it spreads and what it does. A <b>virus</b> attaches to a legitimate host file and needs that file to be executed; a <b>worm</b> is standalone and propagates across networks by itself; a <b>trojan</b> pretends to be useful software while hiding a malicious function; <b>ransomware</b> encrypts or locks data to extort payment; a <b>rootkit</b> hides the presence of other malware; a <b>backdoor</b> provides secret entry; a <b>logic bomb</b> waits for a date or condition; <b>spyware</b> and <b>keyloggers</b> collect information silently; and a <b>botnet</b> is a collection of infected machines controlled from a command-and-control server. A single sample can belong to several categories, as WannaCry demonstrated by being both a worm and ransomware.</p>
       <p>The usual infection sequence is <b>delivery</b> through email, a drive-by download, or removable media; <b>execution</b> through a macro, an exploit, or a user double-click; <b>establishment</b> by writing to startup locations or a scheduled task; <b>action</b> such as encryption or theft; and <b>command and control</b> by contacting the attacker's infrastructure. Each stage creates an opportunity for defence. Email filtering and attachment sandboxing attack delivery. Disabling macros and patching the browser attack execution. Allow-listing and endpoint detection attack establishment. Backups reduce the value of encryption, and DNS filtering blocks command-and-control domains.</p>
@@ -734,7 +734,7 @@ Defender breaks: disable VRFY, block null sessions, change SNMP string,
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E5</span><h2>Denial of Service in Depth</h2><span class="tag">Deep dive · availability</span></div>
+    <div class="head"><span class="num">E5</span><h2 id="sec-27">Denial of Service in Depth</h2><span class="tag">Deep dive · availability</span></div>
     <div class="card full">
       <p>Denial-of-service attacks try to make a service unavailable to legitimate users by exhausting a finite resource. The resource might be network bandwidth, the connection-tracking table of a firewall, the worker threads of a web server, the memory of a database, or simply the operator's attention. A <b>DoS</b> attack originates from one source; a <b>distributed denial of service</b> (DDoS) uses many compromised machines, which makes blocking by source address ineffective and increases the available volume dramatically.</p>
       <p>Attacks are commonly grouped into three classes. <b>Volumetric attacks</b> saturate the link with sheer traffic, often using amplification: a small query to an open DNS or NTP resolver produces a much larger reply directed at the victim. <b>Protocol attacks</b> abuse the state machines of network protocols; a SYN flood fills the half-open connection table so legitimate handshakes cannot complete, and a Smurf attack spoofs a broadcast ping so that many hosts reply to the victim. <b>Application-layer attacks</b> send seemingly valid but expensive requests, such as slow headers (Slowloris), which exhausts the server's concurrent-connection and worker-thread pool, or complex searches, which exhaust CPU and database capacity — both using very little bandwidth.</p>
@@ -757,7 +757,7 @@ Defender breaks: disable VRFY, block null sessions, change SNMP string,
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E6</span><h2>Sniffing and Session Hijacking in Depth</h2><span class="tag">Deep dive · interception</span></div>
+    <div class="head"><span class="num">E6</span><h2 id="sec-28">Sniffing and Session Hijacking in Depth</h2><span class="tag">Deep dive · interception</span></div>
     <div class="card full">
       <p>A network interface normally accepts frames addressed to it and drops the rest. In <b>promiscuous mode</b> it passes everything to the operating system, allowing a packet sniffer to capture traffic destined for other hosts. On a hub this is trivial because every host sees every frame; on a switched network the attacker must first use ARP spoofing, a rogue access point, or a span port to see traffic that is not theirs. Tools such as Wireshark and tcpdump decode the captured frames into readable protocols.</p>
       <p><b>Active sniffing</b> changes the network so that traffic flows through the attacker, as with ARP poisoning where the attacker announces that the gateway's IP maps to its own MAC address. <b>Passive sniffing</b> only listens, for example on a hub or a wireless network in monitor mode, and is much harder to detect. The distinction mirrors passive versus active reconnaissance. Sniffing is not automatically malicious — administrators use it to diagnose problems — but capturing credentials or personal data without authorisation is an attack.</p>
@@ -778,7 +778,7 @@ Defender breaks: disable VRFY, block null sessions, change SNMP string,
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E7</span><h2>Packet Filtering and Proxying in Depth</h2><span class="tag">Deep dive · traffic control</span></div>
+    <div class="head"><span class="num">E7</span><h2 id="sec-29">Packet Filtering and Proxying in Depth</h2><span class="tag">Deep dive · traffic control</span></div>
     <div class="card full">
       <p>A <b>packet filter</b> makes allow or deny decisions by examining packet headers: source address, destination address, protocol, source port, and destination port. A <b>stateless</b> filter treats each packet in isolation, which is fast but cannot tell whether a packet belongs to an established connection. A <b>stateful</b> filter maintains a state table of active connections and allows return traffic only for connections that were initiated from the trusted side. Stateful inspection is the basis of the traditional firewall and is safer than a simple access-control list.</p>
       <p>A <b>proxy</b> works at a higher level. Instead of the client talking directly to the destination, the client talks to the proxy, which makes the request on its behalf. Because the proxy terminates the connection, it can inspect the content of the request, enforce URL policies, cache responses, and hide the client's real address. A <b>forward proxy</b> protects clients leaving a network; a <b>reverse proxy</b> protects servers by sitting in front of them and absorbing or filtering requests; a <b>circuit-level proxy</b> operates at the session layer and is useful for validating connections. The cost is performance and the need to configure clients or applications to use the proxy.</p>
@@ -808,7 +808,7 @@ Defender breaks: disable VRFY, block null sessions, change SNMP string,
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E8</span><h2>Social Engineering: Techniques and Psychology</h2><span class="tag">Deep dive · human layer</span></div>
+    <div class="head"><span class="num">E8</span><h2 id="sec-30">Social Engineering: Techniques and Psychology</h2><span class="tag">Deep dive · human layer</span></div>
     <div class="card full">
       <p>Social engineering is the manipulation of people into performing actions or revealing information that compromises security. It succeeds because the attacker does not need to defeat encryption or exploit a memory bug; they only need a tired, helpful, or frightened person to make one mistake. The channel may be email, telephone, SMS, a face-to-face conversation, or a physical action such as following someone through a door.</p>
       <p>Techniques are distinguished by channel and pretext. <b>Phishing</b> is a broad email lure; <b>spear phishing</b> is personalised to one person; <b>whaling</b> targets senior executives; <b>vishing</b> uses a phone call; <b>smishing</b> uses SMS; <b>pretexting</b> invents a scenario to justify the request; <b>quid pro quo</b> offers a service in exchange for information; <b>baiting</b> leaves an attractive item such as an infected USB drive; <b>tailgating</b> follows an authorised person through a door; <b>shoulder surfing</b> watches a screen or keyboard; and <b>dumpster diving</b> recovers discarded documents or media. The techniques overlap, and a single campaign often combines several.</p>
@@ -844,7 +844,7 @@ Break any one link and the attack fails:
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E9</span><h2>Building the Human Firewall</h2><span class="tag">Deep dive · defence</span></div>
+    <div class="head"><span class="num">E9</span><h2 id="sec-31">Building the Human Firewall</h2><span class="tag">Deep dive · defence</span></div>
     <div class="card full">
       <p>The <b>human firewall</b> is the idea that trained, alert staff are a security control as real as a firewall appliance. It rests on three pillars: <b>awareness</b>, so staff recognise common lures; <b>procedure</b>, so they know exactly how to verify a suspicious request; and <b>reporting</b>, so a mistake becomes an alert rather than a secret. A programme that only delivers an annual slideshow fails all three.</p>
       <p>Effective awareness is short, frequent, and relevant to the recipient's job. Finance staff need practice with invoice fraud and payment changes; engineers need practice with repository credentials and dependency confusion; everyone needs practice with credential phishing. <b>Simulated phishing campaigns</b> measure click and report rates, but the useful metric is the reporting rate, not the click rate: a culture that punishes clicks teaches staff to hide them, which is worse. The rule should be "verify out of band" — confirm any request involving money, credentials, or access by a separate channel using contact details you already hold, never those supplied in the message.</p>
@@ -866,7 +866,7 @@ Break any one link and the attack fails:
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E10</span><h2>Attack and Defence Pairs</h2><span class="tag">Consolidation</span></div>
+    <div class="head"><span class="num">E10</span><h2 id="sec-32">Attack and Defence Pairs</h2><span class="tag">Consolidation</span></div>
     <div class="card full">
       <p><b>Pair 1 — Scanning.</b> Attack: an Nmap sweep maps every live host and version. Defence: ingress filtering, port allow-lists, rate limits, and alerts on one source touching many ports. <b>Pair 2 — Enumeration.</b> Attack: SNMP with the default community string dumps the network inventory. Defence: SNMPv3 with authentication and encryption, and monitoring of management-protocol access. <b>Pair 3 — Malware.</b> Attack: a macro downloads a trojan. Defence: block internet macros, sandbox attachments, allow-list executables, and isolate on detection. <b>Pair 4 — Denial of service.</b> Attack: an amplified flood saturates the link. Defence: anycast, scrubbing, and disabling open resolvers. <b>Pair 5 — Social engineering.</b> Attack: a targeted email requests a password reset. Defence: MFA, out-of-band verification, and a no-blame reporting channel.</p>
       <p>The pattern in every pair is the same: reduce the chance of success, reduce the payoff if it succeeds, and increase the chance of detection. A control that only does one of these is weaker than a set that does all three. When you design a defence, ask which of the three it addresses and what covers the other two.</p>
@@ -875,7 +875,7 @@ Break any one link and the attack fails:
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E11</span><h2>What to Write for 3 Marks and for 14 Marks</h2><span class="tag">Exam technique</span></div>
+    <div class="head"><span class="num">E11</span><h2 id="sec-33">What to Write for 3 Marks and for 14 Marks</h2><span class="tag">Exam technique</span></div>
     <div class="card full">
       <h4>Three-mark questions</h4>
       <p>Give three precise statements. For "three differences between passive and active footprinting", write: passive makes no contact and leaves no logs; active sends packets and can be detected; passive comes first to map the surface while active confirms and fills gaps. Each statement is a mark, so avoid combining them into one vague sentence.</p>

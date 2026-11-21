@@ -63,7 +63,7 @@
 
 
   <div class="section">
-    <div class="head"><span class="num">01</span><h2>Regression</h2><span class="tag">Predict a number</span></div>
+    <div class="head"><span class="num">01</span><h2 id="sec-0">Regression</h2><span class="tag">Predict a number</span></div>
     <div class="card full">
       <p>Regression is the supervised-learning task of predicting a <b>continuous</b> output value from input features. Given examples where
       we know both the input <b>x</b> and the correct output <b>y</b>, the model learns a function <b>h(x) ≈ y</b> so that it can predict <b>y</b> for new
@@ -108,7 +108,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">02</span><h2>How the Model Is Learned — The Cost Function</h2><span class="tag">Fitting the line</span></div>
+    <div class="head"><span class="num">02</span><h2 id="sec-1">How the Model Is Learned — The Cost Function</h2><span class="tag">Fitting the line</span></div>
     <div class="card full">
       <p>To "learn" the model we need a way to score how bad a particular choice of parameters is. The standard score for regression is the <b>mean squared
       error</b> — the average of the squared differences between the model's prediction and the true value, over all training examples. Smaller error means a
@@ -130,7 +130,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">03</span><h2>Solution Methods — Gradient Descent &amp; Closed Form</h2><span class="tag">Finding the best θ</span></div>
+    <div class="head"><span class="num">03</span><h2 id="sec-2">Solution Methods — Gradient Descent &amp; Closed Form</h2><span class="tag">Finding the best θ</span></div>
     <div class="stack">
       <div class="card">
         <h3><span class="sym">▼</span>Gradient Descent</h3>
@@ -165,7 +165,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">04</span><h2>Regularization — Ridge (L2) &amp; Lasso (L1)</h2><span class="tag">Keeping the fit honest</span></div>
+    <div class="head"><span class="num">04</span><h2 id="sec-3">Regularization — Ridge (L2) &amp; Lasso (L1)</h2><span class="tag">Keeping the fit honest</span></div>
     <div class="card full">
       <p>Regularization is the standard way to prevent overfitting. The idea is simple: when we choose the parameters, we not only care about fitting the data (small J), but also
       about keeping the parameters <b>small</b>. A model with huge weights is usually overfitting — it is bending sharply to hit individual points. By adding a penalty on the size of θ,
@@ -207,7 +207,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">05</span><h2>Classification — Predicting a Category</h2><span class="tag">Regression's cousin</span></div>
+    <div class="head"><span class="num">05</span><h2 id="sec-4">Classification — Predicting a Category</h2><span class="tag">Regression's cousin</span></div>
     <div class="card full">
       <p>Classification is the supervised-learning task where the output is a <b>category</b> (class label) rather than a number. The input is still a set of features x, but now the target
       y is discrete — e.g. spam / not-spam, disease / healthy, professor / student / staff. The model learns to draw a boundary (or boundaries) between classes in the feature space, so
@@ -232,7 +232,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">06</span><h2>Logistic Regression — Odds, Logit &amp; Gradient Descent</h2><span class="tag">Classification by regression</span></div>
+    <div class="head"><span class="num">06</span><h2 id="sec-5">Logistic Regression — Odds, Logit &amp; Gradient Descent</h2><span class="tag">Classification by regression</span></div>
     <div class="card full">
       <p>Despite the name, <b>logistic regression</b> is a classification method. It keeps the same linear form as linear
       regression, <b>wᵀx</b>, but passes it through a <b>sigmoid</b> so the output is a probability in (0,1). The textbook
@@ -255,7 +255,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">07</span><h2>Naïve Bayes — the intuition (read this first)</h2><span class="tag">Plain-language lesson</span></div>
+    <div class="head"><span class="num">07</span><h2 id="sec-6">Naïve Bayes — the intuition (read this first)</h2><span class="tag">Plain-language lesson</span></div>
     <div class="card full">
       <p>Naïve Bayes is the classifier you reach for when you want a <b>sensible prediction, fast, from very little data</b>. Underneath the formula it is one idea you already use every day:</p>
       <div class="def"><b>Start with your best guess. Then let the evidence shift it.</b> That is Bayes' theorem in plain English. Your "guess before evidence" is the <b>prior</b>; "how strongly this evidence points at each answer" is the <b>likelihood</b>; your "updated guess after evidence" is the <b>posterior</b>.</div>
@@ -281,7 +281,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">08</span><h2>Decision Trees (ID3) — Entropy &amp; Information Gain</h2><span class="tag">From the handwritten notes</span></div>
+    <div class="head"><span class="num">08</span><h2 id="sec-7">Decision Trees (ID3) — Entropy &amp; Information Gain</h2><span class="tag">From the handwritten notes</span></div>
     <div class="card full">
       <p>A <b>decision tree</b> is a non-linear model (uses supervised learning) that splits data at each internal node by the attribute that best separates the classes; leaf nodes hold the predicted class. <b>ID3</b> picks the split using <b>entropy</b> (impurity) and <b>information gain</b>.</p>
       <div class="qbox">
@@ -297,7 +297,7 @@
   </div>
 
 <div class="section">
-    <div class="head"><span class="num">09</span><h2>Naive Bayes — the Idea</h2><span class="tag">Classifier</span></div>
+    <div class="head"><span class="num">09</span><h2 id="sec-8">Naive Bayes — the Idea</h2><span class="tag">Classifier</span></div>
     <div class="card full">
       <p>For a class C and feature vector x = (x₁,…,xₙ), Bayes' theorem gives the posterior:</p>
       <div class="eq">\[P(C\mid x) = \frac{P(x\mid C)\,P(C)}{P(x)}\]</div>
@@ -310,7 +310,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">10</span><h2>Decision Trees &amp; Entropy</h2><span class="tag">ID3</span></div>
+    <div class="head"><span class="num">10</span><h2 id="sec-9">Decision Trees &amp; Entropy</h2><span class="tag">ID3</span></div>
     <div class="card full">
       <p>A decision tree asks a feature question at each node to split the data. <b>ID3</b> picks the question
       that most reduces <b>entropy</b> ( disorder / impurity ). Entropy of a set with class proportions p<sub>i</sub>:</p>
@@ -340,7 +340,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">11</span><h2>Naive Bayes vs Decision Tree</h2><span class="tag">Compare</span></div>
+    <div class="head"><span class="num">11</span><h2 id="sec-10">Naive Bayes vs Decision Tree</h2><span class="tag">Compare</span></div>
     <div class="card full">
       <div class="tablewrap">
         <table>
@@ -357,7 +357,7 @@
   </div>
 
 <div class="section">
-    <div class="head"><span class="num">12</span><h2>Linear Regression from First Principles — The Normal Equation Derived</h2><span class="tag">Full derivation</span></div>
+    <div class="head"><span class="num">12</span><h2 id="sec-11">Linear Regression from First Principles — The Normal Equation Derived</h2><span class="tag">Full derivation</span></div>
     <div class="card full">
       <p>Write the training data as a design matrix X (m × (D+1)) whose i-th row is (1, xᵢ₁ … xᵢD) — the leading 1 supplies the intercept — and a target vector y. The hypothesis is h(x) = θᵀx and the residual vector is r = Xθ − y. The cost function is</p>
       <div class="formula">\[J(\theta)=\frac{1}{2m}\sum_{i=1}^{m}\bigl(h(x^{(i)})-y^{(i)}\bigr)^{2}=\frac{1}{2m}(X\theta-y)^{T}(X\theta-y)\]</div>
@@ -375,7 +375,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">13</span><h2>Gradient Descent — Derivation, One Iteration by Hand, and Diagnostics</h2><span class="tag">Optimisation</span></div>
+    <div class="head"><span class="num">13</span><h2 id="sec-12">Gradient Descent — Derivation, One Iteration by Hand, and Diagnostics</h2><span class="tag">Optimisation</span></div>
     <div class="card full">
       <p>For the one-variable model h(x) = θ₀ + θ₁x the partial derivatives are</p>
       <div class="formula">\[\frac{\partial J}{\partial\theta_0}=\frac{1}{m}\sum_{i=1}^{m}\bigl(h(x^{(i)})-y^{(i)}\bigr),\qquad \frac{\partial J}{\partial\theta_1}=\frac{1}{m}\sum_{i=1}^{m}\bigl(h(x^{(i)})-y^{(i)}\bigr)x^{(i)}\]</div>
@@ -398,7 +398,7 @@ return theta</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">14</span><h2>Polynomial Regression, Overfitting and Regularisation — Derivations and Worked Penalties</h2><span class="tag">Generalisation</span></div>
+    <div class="head"><span class="num">14</span><h2 id="sec-13">Polynomial Regression, Overfitting and Regularisation — Derivations and Worked Penalties</h2><span class="tag">Generalisation</span></div>
     <div class="card full">
       <p>Polynomial regression keeps the linear-in-parameters form but adds transformed features: h(x) = θ₀ + θ₁x + θ₂x² + … + θ<sub>d</sub>x<sup>d</sup>. With d = 1 a straight line; with d = 3 a cubic. Increasing d reduces training error monotonically (a higher-degree model contains the lower-degree one by setting extra coefficients to zero) but test error follows a U-shape: it falls while bias is reduced, then rises as variance takes over. Model selection by cross-validation picks the bottom of that U.</p>
       <p>Regularisation adds a complexity penalty to J. There are three equivalent viewpoints worth stating in an exam:</p>
@@ -424,7 +424,7 @@ return theta</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">15</span><h2>Logistic Regression — Sigmoid, Odds, Likelihood and a Numerical Prediction</h2><span class="tag">Classification</span></div>
+    <div class="head"><span class="num">15</span><h2 id="sec-14">Logistic Regression — Sigmoid, Odds, Likelihood and a Numerical Prediction</h2><span class="tag">Classification</span></div>
     <div class="card full">
       <p>Linear regression would produce numbers outside [0, 1] for a probability, so logistic regression passes the linear score through the sigmoid:</p>
       <div class="formula">\[z=w^{T}x+b,\qquad y=P(C_1\mid x)=\sigma(z)=\frac{1}{1+e^{-z}},\qquad \sigma(-z)=1-\sigma(z)\]</div>
@@ -442,7 +442,7 @@ return theta</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">16</span><h2>Naive Bayes — Laplace Smoothing, a Full Spam Calculation and Assumptions</h2><span class="tag">Worked classifier</span></div>
+    <div class="head"><span class="num">16</span><h2 id="sec-15">Naive Bayes — Laplace Smoothing, a Full Spam Calculation and Assumptions</h2><span class="tag">Worked classifier</span></div>
     <div class="card full">
       <p>Naive Bayes applies Bayes' theorem with the conditional-independence assumption P(x₁ … x<sub>d</sub> | C) = Πᵢ P(xᵢ | C). The classifier is ŷ = argmax<sub>C</sub> P(C) Πᵢ P(xᵢ | C). Because the evidence P(x) is the same for every class it is dropped, and because we compare products of many small numbers it is numerically safer to work with log-probabilities and sums:</p>
       <div class="formula">\[\hat y=\arg\max_C\Bigl[\ln P(C)+\sum_i \ln P(x_i\mid C)\Bigr]\]</div>
@@ -457,7 +457,7 @@ return theta</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">17</span><h2>ID3 Worked End-to-End — Entropy, Gains, the 0.9544 Example and Pruning</h2><span class="tag">Decision trees</span></div>
+    <div class="head"><span class="num">17</span><h2 id="sec-16">ID3 Worked End-to-End — Entropy, Gains, the 0.9544 Example and Pruning</h2><span class="tag">Decision trees</span></div>
     <div class="card full">
       <p>Entropy measures impurity: H(S) = −Σᶜ pᶜ log₂ pᶜ, with H = 0 for a pure set and H = 1 for a balanced binary set. Information gain is the reduction in entropy achieved by a split: Gain(S, A) = H(S) − Σᵥ (|Sᵥ|/|S|) H(Sᵥ). ID3 chooses the attribute with the largest gain at each node. Gain is equivalent to mutual information between the attribute and the target.</p>
       <h3>Full calculation — the "attractiveness" dataset</h3>
@@ -493,7 +493,7 @@ Eyes: blue → (3Y, 2N), brown → (0Y, 3N)
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">18</span><h2>Module 2 Synthesis — Choosing a Model and Linking to Evaluation</h2><span class="tag">Exam synthesis</span></div>
+    <div class="head"><span class="num">18</span><h2 id="sec-17">Module 2 Synthesis — Choosing a Model and Linking to Evaluation</h2><span class="tag">Exam synthesis</span></div>
     <div class="card full">
       <p>Regression and classification share the same learning loop — choose a hypothesis class, a loss and an optimiser — and differ mainly in the output type and loss. Naive Bayes and logistic regression are both probabilistic linear models but differ in how they obtain probabilities: NB uses counted conditional independences (generative, fast, ignores correlations), logistic regression discriminatively learns decision weights by maximising conditional likelihood. Decision trees are non-linear, need no feature scaling, and are interpretable, but high variance; ensembles fix that (Module 5).</p>
       <div class="tablewrap">
@@ -515,7 +515,7 @@ Eyes: blue → (3Y, 2N), brown → (0Y, 3N)
 
 
   <div class="section">
-    <div class="head"><span class="num">19</span><h2>Regression Diagnostics — R², Adjusted R² and Residual Analysis</h2><span class="tag">Assessing the fit</span></div>
+    <div class="head"><span class="num">19</span><h2 id="sec-18">Regression Diagnostics — R², Adjusted R² and Residual Analysis</h2><span class="tag">Assessing the fit</span></div>
     <div class="card full">
       <p>Fitting a model is not the same as validating it. The coefficient of determination decomposes the total variation of the target into explained and unexplained parts:</p>
       <div class="formula">\[SS_{\mathrm{tot}}=\sum_i(y_i-\bar y)^2,\quad SS_{\mathrm{res}}=\sum_i(y_i-\hat y_i)^2,\quad R^2=1-\frac{SS_{\mathrm{res}}}{SS_{\mathrm{tot}}}\]</div>
@@ -528,7 +528,7 @@ Eyes: blue → (3Y, 2N), brown → (0Y, 3N)
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">20</span><h2>Generative vs Discriminative — Where Naive Bayes and Logistic Regression Differ</h2><span class="tag">Conceptual contrast</span></div>
+    <div class="head"><span class="num">20</span><h2 id="sec-19">Generative vs Discriminative — Where Naive Bayes and Logistic Regression Differ</h2><span class="tag">Conceptual contrast</span></div>
     <div class="card full">
       <p>Both Naive Bayes and logistic regression end with a posterior probability and a class decision, but they get there in opposite ways. A <b>generative</b> model learns P(x | C) and P(C) and then applies Bayes' theorem; a <b>discriminative</b> model learns P(C | x) directly. Naive Bayes is generative, logistic regression discriminative.</p>
       <div class="tablewrap">
@@ -552,7 +552,7 @@ Eyes: blue → (3Y, 2N), brown → (0Y, 3N)
 
 
   <div class="section">
-    <div class="head"><span class="num">21</span><h2>Supervised Model Selection — Loss Functions, Convexity and Nested Validation</h2><span class="tag">Exam synthesis</span></div>
+    <div class="head"><span class="num">21</span><h2 id="sec-20">Supervised Model Selection — Loss Functions, Convexity and Nested Validation</h2><span class="tag">Exam synthesis</span></div>
     <div class="card full">
       <p>Choosing a supervised model is a search over three spaces at once: the hypothesis class (which family of functions), the loss (what counts as a mistake), and the optimiser (how we search). Examination answers often lose marks by discussing only the first. A complete answer names all three and says how the choice was validated.</p>
       <div class="tablewrap">

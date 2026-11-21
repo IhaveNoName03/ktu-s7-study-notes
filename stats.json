@@ -1,0 +1,29 @@
+{
+  "ethical-hacking-site": {
+    "label": "Ethical Hacking",
+    "pages": 8,
+    "modules": 5,
+    "answers": 162
+  },
+  "machine-learning-site": {
+    "label": "Machine Learning",
+    "pages": 8,
+    "modules": 5,
+    "answers": 60
+  },
+  "renewable-energy-site": {
+    "label": "Renewable Energy Systems",
+    "pages": 10,
+    "modules": 5,
+    "answers": 26
+  },
+  "industrial-safety-site": {
+    "label": "Industrial Safety Engineering",
+    "pages": 8,
+    "modules": 5,
+    "answers": 23
+  },
+  "total_content_pages": 34,
+  "total_modules": 20,
+  "search_records": 649
+}

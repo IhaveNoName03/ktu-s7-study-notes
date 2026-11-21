@@ -42,7 +42,7 @@
 </header>
 
 <section class="hero">
-  <span class="kicker">Module 1 · Complete Module (3 topics merged)</span>
+  <span class="kicker">Module 1 · Module 1 · Foundations</span>
   <h1>Information Security Foundations, Hackers & Penetration Testing</h1>
   <p class="lede">The foundation of the whole course: the properties every control protects (CIA, AAA, non-repudiation), the people who attack systems and why, the kill chain every intrusion follows, and the disciplined practice of authorised penetration testing with its frameworks and reporting.</p>
   <div class="meta-row">
@@ -53,7 +53,7 @@
 <div class="wrap">
 
   <div class="section">
-    <div class="head"><span class="num">01</span><h2>The CIA Triad</h2><span class="tag">Core goals</span></div>
+    <div class="head"><span class="num">01</span><h2 id="sec-0">The CIA Triad</h2><span class="tag">Core goals</span></div>
     <div class="stack">
       <div class="card"><h3><span class="idx">C</span> Confidentiality</h3><p>Only authorized parties can <b>see</b> the data. Enforced by encryption, access control, least-privilege. Broken by disclosure, sniffing, shared creds.</p></div>
       <div class="card"><h3><span class="idx">I</span> Integrity</h3><p>Data is accurate and unaltered by unauthorized parties. Enforced by hashing, checksums, signatures. Broken by tampering, MITM modification.</p></div>
@@ -72,7 +72,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">01b</span><h2>The CIA Triad — Visual</h2><span class="tag">Venn model</span></div>
+    <div class="head"><span class="num">01b</span><h2 id="sec-1">The CIA Triad — Visual</h2><span class="tag">Venn model</span></div>
     <div class="diagram">
       <div class="dtitle">Fig · The CIA Triad</div>
       <svg viewBox="0 0 560 260" role="img" aria-label="CIA triad venn diagram">
@@ -90,7 +90,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">02</span><h2>AAA &amp; Other Goals</h2><span class="tag">Access &amp; accountability</span></div>
+    <div class="head"><span class="num">02</span><h2 id="sec-2">AAA &amp; Other Goals</h2><span class="tag">Access &amp; accountability</span></div>
     <div class="stack">
       <div class="card"><h3><span class="idx">A</span> Authentication</h3><p>Proving <b>who you are</b> — password, token, biometric, MFA.</p></div>
       <div class="card"><h3><span class="idx">A</span> Authorization</h3><p>What you are <b>allowed to do</b> once identified — permissions, roles, least privilege.</p></div>
@@ -101,7 +101,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">03</span><h2>Security Challenges &amp; Attacks</h2><span class="tag">The reality</span></div>
+    <div class="head"><span class="num">03</span><h2 id="sec-3">Security Challenges &amp; Attacks</h2><span class="tag">The reality</span></div>
     <div class="stack">
       <div class="card"><h4>Challenges</h4><ul>
         <li><b>Complexity</b> — large attack surface, interdependencies.</li>
@@ -134,7 +134,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">04</span><h2>Threat Modeling &amp; Risk</h2><span class="tag">Thinking like a defender</span></div>
+    <div class="head"><span class="num">04</span><h2 id="sec-4">Threat Modeling &amp; Risk</h2><span class="tag">Thinking like a defender</span></div>
     <div class="stack">
       <div class="card"><p>Security work is about managing <b>risk</b>, not eliminating it. <b>Risk = Likelihood &times; Impact</b>: how probable an attack is, times how bad it would be. You spend effort where the product is highest.</p></div>
       <div class="card"><h4>Spoofing</h4><p>Impersonating a user/system (fake identity).</p></div>
@@ -148,7 +148,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">05</span><h2>Effects of Hacking</h2><span class="tag">Why it matters</span></div>
+    <div class="head"><span class="num">05</span><h2 id="sec-5">Effects of Hacking</h2><span class="tag">Why it matters</span></div>
     <div class="stack">
       <div class="card"><h4>Individuals</h4><ul>
         <li>Identity theft, drained bank accounts, ruined credit</li>
@@ -166,7 +166,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">06</span><h2>Mapping Controls to CIA</h2><span class="tag">Worked examples</span></div>
+    <div class="head"><span class="num">06</span><h2 id="sec-6">Mapping Controls to CIA</h2><span class="tag">Worked examples</span></div>
     <div class="tablewrap">
       <table>
         <thead><tr><th>Goal</th><th>Concrete control</th><th>How it protects</th></tr></thead>
@@ -183,7 +183,7 @@
   
 
   <div class="section">
-    <div class="head"><span class="num">01</span><h2>Hacker Classes</h2>
+    <div class="head"><span class="num">01</span><h2 id="sec-7">Hacker Classes</h2>
       <span class="tag">Who's who</span></div>
     <div class="stack">
       <div class="card"><h3><span class="idx">W</span>White hat</h3><p>Ethical / authorized hacker — finds flaws to help defend. The role this course trains you for.</p></div>
@@ -212,7 +212,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">02</span><h2>Phases of Hacking (Ethical Hacking Cycle)</h2>
+    <div class="head"><span class="num">02</span><h2 id="sec-8">Phases of Hacking (Ethical Hacking Cycle)</h2>
       <span class="tag">Phases</span></div>
     <p class="dcap">This is the five-phase ethical-hacking cycle, not the seven-stage Lockheed Martin Cyber Kill Chain — know which one a question is asking for.</p>
     <div class="stack">
@@ -237,7 +237,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">03</span><h2>Reconnaissance in Practice</h2>
+    <div class="head"><span class="num">03</span><h2 id="sec-9">Reconnaissance in Practice</h2>
       <span class="tag">Phase 1, detailed</span></div>
     <div class="card full">
       <p>Before any exploit, an attacker maps the target. Two styles:</p>
@@ -259,7 +259,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">04</span><h2>Gaining &amp; Keeping a Foothold</h2>
+    <div class="head"><span class="num">04</span><h2 id="sec-10">Gaining &amp; Keeping a Foothold</h2>
       <span class="tag">Phases 3–5</span></div>
     <div class="stack">
       <div class="card"><h4>Initial access</h4><p>Phishing link, a public exploit (e.g. unpatched web app), or stolen creds. The weakest link decides.</p></div>
@@ -270,7 +270,7 @@
   
 
   <div class="section">
-    <div class="head"><span class="num">01</span><h2>What Is a Penetration Test?</h2>
+    <div class="head"><span class="num">01</span><h2 id="sec-11">What Is a Penetration Test?</h2>
       <span class="tag">Authorized attack</span></div>
     <div class="card full">
       <p>A <b>penetration test (pen test)</b> is an authorized, simulated attack on a system to evaluate
@@ -287,7 +287,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">02</span><h2>Frameworks &amp; Standards</h2>
+    <div class="head"><span class="num">02</span><h2 id="sec-12">Frameworks &amp; Standards</h2>
       <span class="tag">Methodology</span></div>
     <div class="stack">
       <div class="card"><h3><span class="idx">O</span>OSSTMM</h3><p>Open Source Security Testing Methodology Manual — covers five channels: Human, Physical, Wireless, Telecommunications and Data Networks.</p></div>
@@ -297,7 +297,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">03</span><h2>OWASP Top 10 (2021)</h2>
+    <div class="head"><span class="num">03</span><h2 id="sec-13">OWASP Top 10 (2021)</h2>
       <p class="dcap">A newer edition may exist; the edition named in your KTU syllabus governs the exam. <span class="verify">verify</span></p>
       <span class="tag">Web risk</span></div>
     <div class="tablewrap">
@@ -337,7 +337,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">04</span><h2>Phases &amp; Tools</h2>
+    <div class="head"><span class="num">04</span><h2 id="sec-14">Phases &amp; Tools</h2>
       <span class="tag">Execution</span></div>
     <div class="stack">
       <div class="card"><h4>Typical phases</h4><ol>
@@ -358,7 +358,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">04b</span><h2>Phases of Ethical Hacking — Visual</h2><span class="tag">Kill chain</span></div>
+    <div class="head"><span class="num">04b</span><h2 id="sec-15">Phases of Ethical Hacking — Visual</h2><span class="tag">Kill chain</span></div>
     <div class="diagram">
       <div class="dtitle">Fig · Penetration Test Lifecycle</div>
       <svg viewBox="0 0 720 150" role="img" aria-label="Phases of ethical hacking flow">
@@ -387,7 +387,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">05</span><h2>Scoping &amp; Rules of Engagement</h2>
+    <div class="head"><span class="num">05</span><h2 id="sec-16">Scoping &amp; Rules of Engagement</h2>
       <span class="tag">Before you test</span></div>
     <div class="card full">
       <p>A real engagement is a written contract, not a spontaneous hack. Key clauses:</p>
@@ -403,7 +403,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">06</span><h2>Sample Finding &amp; Report</h2>
+    <div class="head"><span class="num">06</span><h2 id="sec-17">Sample Finding &amp; Report</h2>
       <span class="tag">Deliverable</span></div>
     <div class="tablewrap">
       <table>
@@ -422,7 +422,7 @@
   
 
   <div class="section">
-    <div class="head"><span class="num">E1</span><h2>Confidentiality in Depth</h2><span class="tag">Deep dive · mechanism</span></div>
+    <div class="head"><span class="num">E1</span><h2 id="sec-18">Confidentiality in Depth</h2><span class="tag">Deep dive · mechanism</span></div>
     <div class="card full">
       <p>Confidentiality is the promise that information is disclosed only to those who are entitled to see it. It is the property most people think of first when they hear the word security, but in practice it is enforced by a chain of controls rather than one switch. The chain begins with <b>classification</b>: decide what is public, internal, confidential, and restricted, because you cannot protect what you have not labelled. It continues with <b>access control</b>, which decides who may read a given object, and ends with <b>cryptography</b>, which keeps data unreadable even if it is stolen.</p>
       <p>Encryption protects data in two states. <b>Data at rest</b> is stored on a disk, database, or backup tape; full-disk encryption and file- or column-level encryption are typical controls. <b>Data in transit</b> crosses a network; TLS, IPsec, and SSH create an encrypted tunnel so a passive observer sees only ciphertext. <b>Symmetric encryption</b> uses one shared key (AES is the modern standard) and is fast, so it protects bulk data. <b>Asymmetric encryption</b> uses a public/private key pair (RSA, ECC) and is slower, so it is used to exchange symmetric keys and to prove identity rather than to encrypt large files.</p>
@@ -448,7 +448,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E2</span><h2>Integrity and Non-Repudiation</h2><span class="tag">Deep dive · trust</span></div>
+    <div class="head"><span class="num">E2</span><h2 id="sec-19">Integrity and Non-Repudiation</h2><span class="tag">Deep dive · trust</span></div>
     <div class="card full">
       <p>Integrity means data is complete, accurate, and has not been altered by an unauthorised party. Where confidentiality is about <i>who can read</i>, integrity is about <i>whether the data can be trusted</i>. A bank balance that has been quietly changed from 100 to 10,000 is not a confidentiality problem — the customer can see it perfectly well — it is an integrity problem. Detecting integrity loss requires a way to compare the current state with a known-good state.</p>
       <p>The simplest tool is a <b>hash function</b>. A hash takes input of any length and produces a fixed-length digest; changing even one character changes the digest completely. SHA-256 is the common modern choice, while older algorithms such as MD5 and SHA-1 are deprecated because collisions have been demonstrated. A hash by itself proves nothing about identity, because an attacker who can change the file can also recompute the hash. To make the check trustworthy, combine the hash with a secret: a <b>message authentication code</b> (HMAC) uses a shared secret, and a <b>digital signature</b> uses the sender's private key so anyone with the public key can verify it.</p>
@@ -473,7 +473,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E3</span><h2>Availability and Resilience</h2><span class="tag">Deep dive · uptime</span></div>
+    <div class="head"><span class="num">E3</span><h2 id="sec-20">Availability and Resilience</h2><span class="tag">Deep dive · uptime</span></div>
     <div class="card full">
       <p>Availability is the property that authorised users can reach the system and data when they need them. It is often measured as a percentage of uptime: 99.9 percent allows roughly nine hours of downtime a year, while 99.99 percent allows under an hour. Every extra "nine" costs disproportionately more, so an availability target must be justified by business need rather than chosen for its own sake.</p>
       <p>Threats to availability are unusually varied. Hardware fails, power fails, software has bugs, and links get cut. A <b>denial-of-service</b> attack deliberately exhausts a resource such as bandwidth, connection state, CPU, or disk space. <b>Ransomware</b> removes access by encrypting data. Even a well-intentioned change can take a service offline. Because the causes differ, the defences must be layered: <b>redundancy</b> removes single points of failure, <b>backups</b> allow recovery after data loss, <b>load balancing</b> spreads traffic, and <b>capacity planning</b> keeps headroom for spikes.</p>
@@ -497,7 +497,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E4</span><h2>Authentication, Authorisation, Accounting</h2><span class="tag">Deep dive · AAA</span></div>
+    <div class="head"><span class="num">E4</span><h2 id="sec-21">Authentication, Authorisation, Accounting</h2><span class="tag">Deep dive · AAA</span></div>
     <div class="card full">
       <p>AAA is the framework that turns a vague idea of "logging in" into three separable questions. <b>Authentication</b> asks "who are you?" and is answered with evidence: a password, a hardware token, a fingerprint, or a combination. <b>Authorisation</b> asks "what may you do?" and is answered by permissions attached to an account or role. <b>Accounting</b> asks "what did you do?" and is answered by logs. Keeping the three distinct matters because a failure in one is not a failure in the others: a valid user can be blocked by a permission error, and an unauthorised action can still be recorded perfectly.</p>
       <p>Authentication evidence falls into three classic factors: <b>something you know</b> (password or PIN), <b>something you have</b> (smart card, token, phone), and <b>something you are</b> (biometric such as a fingerprint or iris). A fourth factor, <b>somewhere you are</b>, uses location as a condition. <b>Multi-factor authentication</b> combines two or more different factors; entering two passwords is not MFA because both are the same factor. App-based one-time codes or hardware keys are stronger than SMS, which is vulnerable to SIM-swap fraud. Biometrics are convenient but cannot be reset if compromised, so they are best paired with a device-bound key.</p>
@@ -520,7 +520,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E5</span><h2>Risk Management, Quantified</h2><span class="tag">Deep dive · decisions</span></div>
+    <div class="head"><span class="num">E5</span><h2 id="sec-22">Risk Management, Quantified</h2><span class="tag">Deep dive · decisions</span></div>
     <div class="card full">
       <p>Security is the management of risk, not its elimination. <b>Risk</b> is the possibility that a threat will exploit a vulnerability and cause harm. The working formula is <b>risk = likelihood × impact</b>. Likelihood asks how probable the event is, given exposure and attacker motivation; impact asks how bad the consequences would be, in money, time, reputation, or safety. An event that is certain but trivial and an event that is catastrophic but almost impossible may receive similar scores, which is why the two factors are written down separately before they are combined.</p>
       <p><b>Qualitative</b> assessment ranks risks as low, medium, or high using judgement and a simple matrix. It is fast and needs no reliable loss data, but different assessors may score the same risk differently. <b>Quantitative</b> assessment assigns numbers: <b>single loss expectancy</b> (SLE) is the cost of one occurrence, <b>annual rate of occurrence</b> (ARO) is how often it happens in a year, and <b>annual loss expectancy</b> (ALE = SLE × ARO) is the expected yearly cost. A control is economically justified when its annual cost is less than the reduction in ALE it delivers.</p>
@@ -553,7 +553,7 @@ Cost    = 900 per year  -> benefit exceeds cost, so the control is justified</co
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E6</span><h2>STRIDE and Threat Modelling</h2><span class="tag">Deep dive · design</span></div>
+    <div class="head"><span class="num">E6</span><h2 id="sec-23">STRIDE and Threat Modelling</h2><span class="tag">Deep dive · design</span></div>
     <div class="card full">
       <p>Threat modelling is the disciplined act of asking, before code is written, "how could this system be attacked?" STRIDE is a memorable six-part checklist. <b>Spoofing</b> violates authenticity by pretending to be another identity. <b>Tampering</b> violates integrity by altering data. <b>Repudiation</b> violates non-repudiation by denying an action. <b>Information disclosure</b> violates confidentiality. <b>Denial of service</b> violates availability. <b>Elevation of privilege</b> violates authorisation. The value of STRIDE is that it forces the reviewer to consider properties other than confidentiality, which is where most inexperienced designs are weak.</p>
       <p>A threat model is usually built around a <b>data-flow diagram</b>. Draw the external entities, the processes, the data stores, and the trust boundaries between them, then walk each data flow and ask which STRIDE categories apply. An arrow that crosses a trust boundary deserves particular attention, because that is where the system stops trusting input. Each identified threat is recorded with its mitigation and an owner. An <b>attack tree</b> is a complementary view: the root is the attacker's goal, branches are alternative ways to reach it, and leaf nodes are the specific actions required.</p>
@@ -593,7 +593,7 @@ Cost    = 900 per year  -> benefit exceeds cost, so the control is justified</co
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E7</span><h2>Defense in Depth as an Architecture</h2><span class="tag">Deep dive · layering</span></div>
+    <div class="head"><span class="num">E7</span><h2 id="sec-24">Defense in Depth as an Architecture</h2><span class="tag">Deep dive · layering</span></div>
     <div class="card full">
       <p>Defense in depth is the principle that a single control should never be relied on to protect an asset. It comes from military thinking: an attacker who breaches the outer wall should meet a second wall, then a guarded inner door, then a locked safe. In information security the layers are typically <b>physical</b> (locks, badges, guards), <b>perimeter</b> (firewall, DDoS scrubbing), <b>network</b> (segmentation, IDS/IPS), <b>host</b> (patching, EDR, hardening), <b>application</b> (input validation, authentication, authorisation), and <b>data</b> (encryption, backups, DLP). A seventh layer, <b>people and process</b>, cuts across all of them through training and policy.</p>
       <p>Two ideas make the principle precise. <b>Redundancy of control</b> means two controls address the same failure, such as a firewall and a host firewall both blocking a port. <b>Diversity of control</b> means different kinds of defence cover the same attack, such as patching a vulnerable service and also placing it behind an authentication gateway; an attacker who defeats a patch by finding a zero-day still faces the gateway. Diversity is more valuable than duplication because it breaks the assumption that one class of defence will always work.</p>
@@ -626,7 +626,7 @@ Cost    = 900 per year  -> benefit exceeds cost, so the control is justified</co
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E8</span><h2>The Hacker Landscape in Detail</h2><span class="tag">Deep dive · actors</span></div>
+    <div class="head"><span class="num">E8</span><h2 id="sec-25">The Hacker Landscape in Detail</h2><span class="tag">Deep dive · actors</span></div>
     <div class="card full">
       <p>The "hat" labels are shorthand for intent and permission, not for skill. A <b>white hat</b> works with written authorisation and reports findings to the owner. A <b>black hat</b> acts without permission for profit, damage, or curiosity. A <b>grey hat</b> may find a flaw without permission and then disclose it, sometimes responsibly and sometimes not; the ethical problem is that unauthorised testing is still illegal even when the motive is good. A <b>hacktivist</b> seeks publicity for a cause, a <b>script kiddie</b> relies on tools they do not understand, a <b>state-sponsored</b> actor works patiently for espionage or sabotage, and an <b>insider</b> already holds legitimate access that they abuse.</p>
       <p>Motivation predicts behaviour, which is useful for defence. Financially motivated criminals want the fastest path to money: ransomware, fraud, and credential theft. Espionage actors want to stay hidden for months, so they favour low-and-slow techniques and living off the land. Hacktivists want an audience, so defacement and data leaks are likely. Insiders know where the valuable data is and what "normal" looks like, which makes them the hardest to detect; defences must therefore include least privilege, user-behaviour monitoring, and mandatory vacation or rotation so that abuse surfaces when another person takes over.</p>
@@ -648,7 +648,7 @@ Cost    = 900 per year  -> benefit exceeds cost, so the control is justified</co
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E9</span><h2>Kill Chain and ATT&amp;CK Thinking</h2><span class="tag">Deep dive · phases</span></div>
+    <div class="head"><span class="num">E9</span><h2 id="sec-26">Kill Chain and ATT&amp;CK Thinking</h2><span class="tag">Deep dive · phases</span></div>
     <div class="card full">
       <p>The classic kill chain breaks an intrusion into five steps: reconnaissance, scanning and enumeration, gaining access, maintaining access, and covering tracks. A widely used expansion adds weaponisation and delivery before exploitation, and installation and command-and-control after it. Both models make the same central point: an attacker must pass through a sequence of stages, and each stage produces observable evidence. <b>Reconnaissance</b> may appear as repeated lookups of your domain. <b>Delivery</b> appears as a malicious email. <b>Exploitation</b> appears as an unusual process. <b>Installation</b> appears as a new scheduled task. <b>Command-and-control</b> appears as regular outbound connections to a rare domain.</p>
       <p><b>MITRE ATT&amp;CK</b> organises known adversary behaviour into tactics (the "why" of a step) and techniques (the "how"). Its tactics — reconnaissance, initial access, execution, persistence, privilege escalation, defence evasion, credential access, lateral movement, collection, exfiltration, and impact — map closely onto the kill chain but are finer grained. Defenders use the framework to ask two questions: for each tactic, can we detect it, and can we prevent it? A gap in the matrix is a blind spot in the security programme.</p>
@@ -671,7 +671,7 @@ Cost    = 900 per year  -> benefit exceeds cost, so the control is justified</co
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E10</span><h2>Penetration Testing Practice</h2><span class="tag">Deep dive · engagement</span></div>
+    <div class="head"><span class="num">E10</span><h2 id="sec-27">Penetration Testing Practice</h2><span class="tag">Deep dive · engagement</span></div>
     <div class="card full">
       <p>A penetration test is a time-boxed, authorised attack designed to answer a business question: can a competent adversary reach an asset that matters, and how? Unlike a vulnerability scan, which produces a list of possible issues, a pen test chains weaknesses into a demonstrated path and states the business consequence. A finding that says "SQL injection exists" is a scan result; a finding that says "SQL injection lets an external user export the full customer table and reset any password" is a pen-test result.</p>
       <p>The engagement begins long before scanning. <b>Scoping</b> names the exact in-scope IPs, domains, applications, and third parties, and records exclusions such as production payment systems or real customer data. <b>Rules of engagement</b> fix the testing window, the test type (black, grey, or white box), the contacts for escalation, the handling of discovered credentials, and the agreed definition of "stop." <b>Authorisation</b> must be written and signed by someone empowered to grant it; verbal permission over the phone is not enough. Without these documents, a tester is simply an intruder.</p>
@@ -702,7 +702,7 @@ Retest:    Cross-account request now returns HTTP 403; closed 2026-02-14</code><
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E11</span><h2>Frameworks Compared</h2><span class="tag">Deep dive · standards</span></div>
+    <div class="head"><span class="num">E11</span><h2 id="sec-28">Frameworks Compared</h2><span class="tag">Deep dive · standards</span></div>
     <div class="card full">
       <p>Frameworks exist so that a test is repeatable and its results comparable. <b>OSSTMM</b> is a methodology manual organised around five channels — human, physical, wireless, telecommunications and data networks — and it emphasises measuring security rather than just listing findings. <b>NIST SP 800-115</b> is a technical guide that describes planning, information gathering, scanning, exploitation, and reporting with an emphasis on minimising risk to the target during testing. <b>OWASP</b> concentrates on web application risk; its Top 10 is a prioritised awareness document rather than a full testing methodology. <b>ISO/IEC 27001</b> is a certifiable management-system standard that requires risk assessment, controls, and continual improvement. <b>MITRE ATT&amp;CK</b> is a knowledge base of adversary behaviour used to reason about detection coverage.</p>
       <p>These are complementary, not competing. A professional engagement might use ISO 27001 to understand the organisation's control environment, NIST 800-115 to structure the test, OWASP to choose web test cases, ATT&amp;CK to check detection coverage, and OSSTMM to ensure that physical and human channels are not forgotten. An exam answer that names the scope of each framework and says how they fit together demonstrates understanding, whereas a list of acronyms demonstrates only memorisation.</p>
@@ -723,7 +723,7 @@ Retest:    Cross-account request now returns HTTP 403; closed 2026-02-14</code><
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E12</span><h2>What to Write for 3 Marks and for 14 Marks</h2><span class="tag">Exam technique</span></div>
+    <div class="head"><span class="num">E12</span><h2 id="sec-29">What to Write for 3 Marks and for 14 Marks</h2><span class="tag">Exam technique</span></div>
     <div class="card full">
       <h4>Three-mark questions</h4>
       <p>Three marks usually means three distinct points, so write three short labelled sentences. "The CIA triad is confidentiality, integrity, and availability" earns at most one mark; add the definition and one control for each component. Use the structure <i>term — meaning — control or failure mode</i>. Never spend more than four or five lines; the marks are for breadth, not depth.</p>

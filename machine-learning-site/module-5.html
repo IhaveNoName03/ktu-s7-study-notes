@@ -63,7 +63,7 @@
 
 
   <div class="section">
-    <div class="head"><span class="num">01</span><h2>Classification Performance Measures</h2><span class="tag">Beyond accuracy</span></div>
+    <div class="head"><span class="num">01</span><h2 id="sec-0">Classification Performance Measures</h2><span class="tag">Beyond accuracy</span></div>
     <div class="card full">
       <p>When a classifier makes predictions, every prediction is one of four kinds, relative to the true class. These four counts form the foundation of every performance measure in
       binary classification.</p>
@@ -126,7 +126,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">02</span><h2>ROC Curve &amp; AUC</h2><span class="tag">The full picture of a classifier</span></div>
+    <div class="head"><span class="num">02</span><h2 id="sec-1">ROC Curve &amp; AUC</h2><span class="tag">The full picture of a classifier</span></div>
     <div class="card full">
       <p>A classifier that outputs a <b>score</b> (or probability) can be thresholded at different levels — "call it positive if the score is above t." As we vary the threshold, the true positive rate
       and false positive rate change. The <b>ROC (Receiver Operating Characteristic) curve</b> plots TPR against FPR for all possible thresholds, giving a complete picture of the classifier's behaviour.</p>
@@ -159,7 +159,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">03</span><h2>The Better Classifier — Training vs Test</h2><span class="tag">Generalisation matters</span></div>
+    <div class="head"><span class="num">03</span><h2 id="sec-2">The Better Classifier — Training vs Test</h2><span class="tag">Generalisation matters</span></div>
     <div class="card full">
       <p>Two classifiers can have very different behaviour on training data versus unseen test data. The key question is always: <b>how well does it generalise?</b></p>
 
@@ -171,7 +171,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">04</span><h2>Bootstrapping &amp; Cross Validation</h2><span class="tag">Reliable performance estimates</span></div>
+    <div class="head"><span class="num">04</span><h2 id="sec-3">Bootstrapping &amp; Cross Validation</h2><span class="tag">Reliable performance estimates</span></div>
     <div class="card full">
       <p>How do we know our performance numbers are trustworthy? A single train/test split can be lucky or unlucky. <b>Cross validation</b> and <b>bootstrapping</b> are resampling methods that give
       more reliable estimates by repeatedly training and testing on different subsets of the data.</p>
@@ -200,7 +200,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">05</span><h2>Ensemble Methods — Bagging &amp; Boosting</h2><span class="tag">Many heads are better than one</span></div>
+    <div class="head"><span class="num">05</span><h2 id="sec-4">Ensemble Methods — Bagging &amp; Boosting</h2><span class="tag">Many heads are better than one</span></div>
     <div class="card full">
       <p>An <b>ensemble</b> combines several classifiers (the "base learners") to make a single prediction, usually better than any one alone. The idea is that different models make different mistakes,
       and by combining them — by voting or averaging — the individual errors cancel out.</p>
@@ -233,7 +233,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">06</span><h2>Bias–Variance Decomposition</h2><span class="tag">Why models fail</span></div>
+    <div class="head"><span class="num">06</span><h2 id="sec-5">Bias–Variance Decomposition</h2><span class="tag">Why models fail</span></div>
     <div class="card full">
       <p>The <b>expected</b> error of a learned model on new data can be decomposed into three parts: <b>bias</b>, <b>variance</b>, and <b>irreducible error</b> (noise in the data itself, which no
       model can eliminate). This decomposition is the theoretical foundation for understanding over- and underfitting.</p>
@@ -264,7 +264,7 @@
   </div>
 
 <div class="section">
-    <div class="head"><span class="num">07</span><h2>Bias–Variance — Quick Recap</h2><span class="tag">Theory</span></div>
+    <div class="head"><span class="num">07</span><h2 id="sec-6">Bias–Variance — Quick Recap</h2><span class="tag">Theory</span></div>
     <div class="card full">
       <p>The expected test error splits into three parts:</p>
       <div class="eq">\[\text{Error} = \text{Bias}^{2} + \text{Variance} + \text{Irreducible noise}\]</div>
@@ -278,7 +278,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">08</span><h2>Cross-Validation — Quick Recap</h2><span class="tag">Honest estimate</span></div>
+    <div class="head"><span class="num">08</span><h2 id="sec-7">Cross-Validation — Quick Recap</h2><span class="tag">Honest estimate</span></div>
     <div class="card full">
       <p><b>k-fold CV:</b> split data into k equal parts; train on k−1, test on the held-out part; repeat k times
       and average the scores. Common choices: k = 5 or 10.</p>
@@ -292,7 +292,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">09</span><h2>Ensemble Methods — Quick Recap</h2><span class="tag">Combine</span></div>
+    <div class="head"><span class="num">09</span><h2 id="sec-8">Ensemble Methods — Quick Recap</h2><span class="tag">Combine</span></div>
     <div class="card full">
       <div class="tablewrap">
         <table>
@@ -310,7 +310,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">10</span><h2>Case Study — Face-Detection Classifier</h2><span class="tag">Apply</span></div>
+    <div class="head"><span class="num">10</span><h2 id="sec-9">Case Study — Face-Detection Classifier</h2><span class="tag">Apply</span></div>
     <div class="card full">
       <p>Build a classifier that labels an image window "face / not-face":</p>
       <ol>
@@ -324,7 +324,7 @@
   </div>
 
 <div class="section">
-    <div class="head"><span class="num">11</span><h2>The Confusion Matrix — Every Metric Computed from One Example</h2><span class="tag">Evaluation</span></div>
+    <div class="head"><span class="num">11</span><h2 id="sec-10">The Confusion Matrix — Every Metric Computed from One Example</h2><span class="tag">Evaluation</span></div>
     <div class="card full">
       <p>For a binary classifier, all evaluation metrics derive from four counts. The convention is that the <i>positive</i> class is the one you care about detecting (cancer, fraud, face). A true positive (TP) is a correct alert; a false positive (FP) is a false alarm (Type I error); a false negative (FN) is a miss (Type II error); a true negative (TN) is a correct rejection.</p>
       <div class="formula">\[\text{Accuracy}=\frac{TP+TN}{N},\quad \text{Precision}=\frac{TP}{TP+FP},\quad \text{Recall (TPR)}=\frac{TP}{TP+FN}\]</div>
@@ -340,7 +340,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">12</span><h2>ROC Curves and AUC — Construction, Trapezoid Arithmetic and Interpretation</h2><span class="tag">Threshold-free evaluation</span></div>
+    <div class="head"><span class="num">12</span><h2 id="sec-11">ROC Curves and AUC — Construction, Trapezoid Arithmetic and Interpretation</h2><span class="tag">Threshold-free evaluation</span></div>
     <div class="card full">
       <p>A classifier producing a score s(x) can be thresholded at any t. Each threshold yields one (FPR, TPR) pair; plotting all of them gives the ROC curve. The diagonal from (0,0) to (1,1) is random guessing. The perfect classifier passes through the top-left corner (0,1).</p>
       <h3>Worked AUC from five operating points</h3>
@@ -358,7 +358,7 @@ AUC = 0.025 + 0.120 + 0.240 + 0.380 = 0.765</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">13</span><h2>Honest Evaluation — Train/Validation/Test, k-Fold CV and Bootstrap Arithmetic</h2><span class="tag">Resampling</span></div>
+    <div class="head"><span class="num">13</span><h2 id="sec-12">Honest Evaluation — Train/Validation/Test, k-Fold CV and Bootstrap Arithmetic</h2><span class="tag">Resampling</span></div>
     <div class="card full">
       <p>A single hold-out split is a random estimate: a lucky split inflates performance. Cross-validation averages over splits to reduce that variance. The golden rule: the <b>test set is touched once</b>, after all model and hyperparameter choices are made; the validation set is used for those choices; the training set is used to fit parameters. Nesting these loops avoids leaking information.</p>
       <div class="formula">\[\widehat{\mathrm{CV}}=\frac{1}{k}\sum_{j=1}^{k}\mathrm{err}\bigl(h^{(-j)},D_j\bigr),\qquad h^{(-j)}=\text{model trained without fold }j\]</div>
@@ -371,7 +371,7 @@ AUC = 0.025 + 0.120 + 0.240 + 0.380 = 0.765</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">14</span><h2>Ensembles — Why Averaging Works, and the AdaBoost Update Arithmetic</h2><span class="tag">Combining models</span></div>
+    <div class="head"><span class="num">14</span><h2 id="sec-13">Ensembles — Why Averaging Works, and the AdaBoost Update Arithmetic</h2><span class="tag">Combining models</span></div>
     <div class="card full">
       <p>Ensembles combine base learners to reduce error. Suppose m models each have variance σ² and pairwise correlation ρ. The variance of their average is</p>
       <div class="formula">\[\operatorname{Var}\Bigl(\frac{1}{m}\sum_{i=1}^{m}h_i\Bigr)=\rho\sigma^{2}+\frac{1-\rho}{m}\sigma^{2}\]</div>
@@ -395,7 +395,7 @@ AUC = 0.025 + 0.120 + 0.240 + 0.380 = 0.765</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">15</span><h2>Bias–Variance Decomposition — The Algebra and Two Contrasting Models</h2><span class="tag">Theory</span></div>
+    <div class="head"><span class="num">15</span><h2 id="sec-14">Bias–Variance Decomposition — The Algebra and Two Contrasting Models</h2><span class="tag">Theory</span></div>
     <div class="card full">
       <p>For a fixed test input x, let the true value be f(x) = E[y | x] and the observed target be y = f(x) + ε with E[ε] = 0, Var(ε) = σ². For a model ŷ trained on a random sample, the expected squared error decomposes as</p>
       <div class="formula">\[\mathbb E\bigl[(y-\hat y)^2\bigr]=\underbrace{\bigl(f(x)-\mathbb E[\hat y]\bigr)^2}_{\text{Bias}^2}+\underbrace{\mathbb E\bigl[(\hat y-\mathbb E[\hat y])^2\bigr]}_{\text{Variance}}+\underbrace{\sigma^2}_{\text{irreducible}}\]</div>
@@ -409,7 +409,7 @@ AUC = 0.025 + 0.120 + 0.240 + 0.380 = 0.765</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">16</span><h2>Case Study — Face Detection with a Cascaded Boosted Classifier</h2><span class="tag">Course synthesis</span></div>
+    <div class="head"><span class="num">16</span><h2 id="sec-15">Case Study — Face Detection with a Cascaded Boosted Classifier</h2><span class="tag">Course synthesis</span></div>
     <div class="card full">
       <p>The face-detection task ties every module together. A sliding window scans an image at several scales; for each window we decide "face" or "not face". Nearly all windows are background, so the class distribution is severely imbalanced and the false-positive budget dominates the design.</p>
       <pre><code>1) Features: Haar-like rectangular sums computed with an integral image
@@ -432,7 +432,7 @@ AUC = 0.025 + 0.120 + 0.240 + 0.380 = 0.765</code></pre>
 
 
   <div class="section">
-    <div class="head"><span class="num">17</span><h2>Is the Difference Real? — Confidence Intervals and Paired Comparison of Classifiers</h2><span class="tag">Statistical evaluation</span></div>
+    <div class="head"><span class="num">17</span><h2 id="sec-16">Is the Difference Real? — Confidence Intervals and Paired Comparison of Classifiers</h2><span class="tag">Statistical evaluation</span></div>
     <div class="card full">
       <p>A CV score is itself a random quantity. Reporting "classifier A scored 0.86 and B scored 0.84" without an uncertainty invites over-claiming. With k fold scores e₁ … eₖ, estimate the mean error ē and its standard error s/√k, then give a 95% interval ē ± t<sub>0.975,k−1</sub>·s/√k (t ≈ 2.57 for k = 5, 2.23 for k = 10). For the five fold errors 0.12, 0.10, 0.14, 0.11, 0.13 the mean is 0.12, s = 0.0158, standard error = 0.0071, and the interval is 0.12 ± 2.57·0.0071 = [0.102, 0.138].</p>
       <p>To compare two classifiers on the <i>same</i> folds, compute the per-fold difference dⱼ = eⱼ<sup>A</sup> − eⱼ<sup>B</sup> and apply a paired t-test:</p>
@@ -444,7 +444,7 @@ AUC = 0.025 + 0.120 + 0.240 + 0.380 = 0.765</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">18</span><h2>Handling Imbalanced Data — Class Weights, Resampling and Threshold Choice</h2><span class="tag">Practical classification</span></div>
+    <div class="head"><span class="num">18</span><h2 id="sec-17">Handling Imbalanced Data — Class Weights, Resampling and Threshold Choice</h2><span class="tag">Practical classification</span></div>
     <div class="card full">
       <p>When positives are rare (fraud, cancer, faces), a classifier optimised for overall accuracy will ignore them. There are four complementary responses. <b>Class weights</b> modify the loss so a missed positive costs w times more — set w = N/(2·N<sub>minority</sub>) so the weighted class totals are equal. <b>Oversampling</b> duplicates minority examples; <b>undersampling</b> discards majority examples; SMOTE synthesises new minority points by interpolating between nearest neighbours, avoiding pure duplication. <b>Threshold moving</b> keeps the trained model but lowers the decision threshold until recall reaches the required level.</p>
       <div class="formula">\[J_{\mathrm{weighted}}=-\sum_i\bigl[w_1 r_i\ln \hat y_i+w_0(1-r_i)\ln(1-\hat y_i)\bigr],\qquad w_c=\frac{N}{2N_c}\]</div>
@@ -457,7 +457,7 @@ AUC = 0.025 + 0.120 + 0.240 + 0.380 = 0.765</code></pre>
 
 
   <div class="section">
-    <div class="head"><span class="num">19</span><h2>Learning Curves and the Model-Selection Workflow in Practice</h2><span class="tag">Diagnosing generalisation</span></div>
+    <div class="head"><span class="num">19</span><h2 id="sec-18">Learning Curves and the Model-Selection Workflow in Practice</h2><span class="tag">Diagnosing generalisation</span></div>
     <div class="card full">
       <p>A learning curve plots training and validation error against the number of training examples (or, alternatively, against training iterations). Its shape tells you which action will help, and this is one of the most reliable exam questions because the answer can be reasoned out rather than memorised.</p>
       <div class="tablewrap">
@@ -478,7 +478,7 @@ AUC = 0.025 + 0.120 + 0.240 + 0.380 = 0.765</code></pre>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">20</span><h2>From Course Concepts to Exam Answers — A Cross-Module Revision Map</h2><span class="tag">Revision aid</span></div>
+    <div class="head"><span class="num">20</span><h2 id="sec-19">From Course Concepts to Exam Answers — A Cross-Module Revision Map</h2><span class="tag">Revision aid</span></div>
     <div class="card full">
       <p>The five modules are not isolated topics; they are successive answers to the question "how do we learn a mapping from data and trust it?". Revision is faster when you can state the common thread and then specialise.</p>
       <div class="tablewrap">

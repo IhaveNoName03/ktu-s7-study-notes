@@ -32,7 +32,7 @@
     </nav></div></header>
 
 <section class="hero">
-  <span class="kicker">Module 4 · Complete Module (1 topic expanded)</span>
+  <span class="kicker">Module 4 · Module 4 · Defence & Web</span>
   <h1>Network &amp; System Defense</h1>
   <p class="lede">The infrastructure and application layer of the course: routers, firewalls, honeypots, IDS and IPS, web filtering and web servers, SQL injection and XSS, exploit writing and buffer overflows, reverse engineering, email security, incident response, wireless and mobile defence, with layered controls at every point.</p>
   <div class="meta-row">
@@ -44,7 +44,7 @@
 
   <!-- 1. ROUTERS -->
   <section class="section">
-    <div class="head"><span class="num">1</span><h2>Routers</h2><span class="tag">Infrastructure</span></div>
+    <div class="head"><span class="num">1</span><h2 id="sec-0">Routers</h2><span class="tag">Infrastructure</span></div>
     <div class="def">A <b>router</b> is a networking device that <b>connects two or more packet-switched networks</b> and forwards data packets between them, choosing the best path toward the destination.</div>
 
     <div class="stack">
@@ -80,7 +80,7 @@
 
   <!-- 2. FIREWALL -->
   <section class="section">
-    <div class="head"><span class="num">2</span><h2>Firewall</h2><span class="tag">Perimeter</span></div>
+    <div class="head"><span class="num">2</span><h2 id="sec-1">Firewall</h2><span class="tag">Perimeter</span></div>
     <div class="def">A <b>firewall</b> is a network security system that <b>monitors and filters incoming/outgoing traffic according to a security policy</b> — acting as a <b>barrier between an internal (trusted) network and an untrusted network</b> such as the internet.</div>
 
     <h4 style="margin:6px 0 10px;font-weight:800">Firewall Generations</h4>
@@ -104,7 +104,7 @@
 
   <!-- 2b. PERIMETER DIAGRAM -->
   <section class="section">
-    <div class="head"><span class="num">2b</span><h2>Perimeter Architecture — Visual</h2><span class="tag">Where things sit</span></div>
+    <div class="head"><span class="num">2b</span><h2 id="sec-2">Perimeter Architecture — Visual</h2><span class="tag">Where things sit</span></div>
     <div class="diagram">
       <div class="dtitle">Fig · Internet → Firewall → Internal Network</div>
       <svg viewBox="0 0 720 230" role="img" aria-label="Network perimeter with firewall and DMZ">
@@ -135,7 +135,7 @@
 
   <!-- 3. HONEYPOTS -->
   <section class="section">
-    <div class="head"><span class="num">3</span><h2>Honeypots</h2><span class="tag">Deception</span></div>
+    <div class="head"><span class="num">3</span><h2 id="sec-3">Honeypots</h2><span class="tag">Deception</span></div>
     <div class="def">A <b>honeypot</b> is a security resource whose value lies in being <b>probed, attacked, or compromised</b> — a decoy system that <b>lures, deflects, and studies attackers</b> while appearing to be a high-value asset (database, server, router).</div>
 
     <div class="stack">
@@ -187,7 +187,7 @@
 
   <!-- 4. IDS vs IPS -->
   <section class="section">
-    <div class="head"><span class="num">4</span><h2>IDS vs IPS</h2><span class="tag">Detection / Prevention</span></div>
+    <div class="head"><span class="num">4</span><h2 id="sec-4">IDS vs IPS</h2><span class="tag">Detection / Prevention</span></div>
     <div class="def"><b>IDS (Intrusion Detection System)</b> is <b>passive</b>: it watches traffic, detects suspicious activity and <b>raises an alert</b> — it does not block. <b>IPS (Intrusion Prevention System)</b> sits <b>inline</b> in the traffic path and can <b>block or stop</b> malicious traffic in real time.</div>
 
     <div class="tablewrap">
@@ -242,7 +242,7 @@
 
   <!-- 5. WEB FILTERING -->
   <section class="section">
-    <div class="head"><span class="num">5</span><h2>Web Filtering</h2><span class="tag">Content Control</span></div>
+    <div class="head"><span class="num">5</span><h2 id="sec-5">Web Filtering</h2><span class="tag">Content Control</span></div>
     <div class="def">Web filtering is the practice of <b>controlling which web resources users may reach</b> — it can allow or block content by category, domain, or policy.</div>
 
     <div class="stack">
@@ -278,7 +278,7 @@
 
   <!-- 6. WEB SERVER -->
   <section class="section">
-    <div class="head"><span class="num">6</span><h2>Web Server</h2><span class="tag">Application</span></div>
+    <div class="head"><span class="num">6</span><h2 id="sec-6">Web Server</h2><span class="tag">Application</span></div>
     <div class="def">A <b>web server</b> is the <b>hardware + software</b> that stores, processes and delivers web content using the <b>HTTP/HTTPS</b> protocol.</div>
 
     <div class="card"><h3>Request flow (how a page loads)</h3>
@@ -310,7 +310,7 @@
 
   <!-- 7. SQL INJECTION -->
   <section class="section">
-    <div class="head"><span class="num">7</span><h2>SQL Injection (SQLi)</h2><span class="tag">Web Attack</span></div>
+    <div class="head"><span class="num">7</span><h2 id="sec-7">SQL Injection (SQLi)</h2><span class="tag">Web Attack</span></div>
     <div class="def"><b>SQL injection</b> is a code-injection technique where an attacker inserts <b>malicious SQL</b> into an input field so the application executes it against the <b>backend database</b>, manipulating queries it was never meant to run.</div>
 
     <div class="stack">
@@ -342,7 +342,7 @@
 
   <!-- 8. XSS -->
   <section class="section">
-    <div class="head"><span class="num">8</span><h2>Cross-Site Scripting (XSS)</h2><span class="tag">Web Attack</span></div>
+    <div class="head"><span class="num">8</span><h2 id="sec-8">Cross-Site Scripting (XSS)</h2><span class="tag">Web Attack</span></div>
     <div class="def"><b>XSS</b> is a web vulnerability that lets a <b>third party execute a script in the victim's browser</b> — usually by injecting client-side code (JavaScript) that the site then serves to other users.</div>
 
     <div class="stack">
@@ -359,7 +359,7 @@
 
   <!-- 9. EXPLOIT WRITING -->
   <section class="section">
-    <div class="head"><span class="num">9</span><h2>Exploit Writing</h2><span class="tag">Offensive</span></div>
+    <div class="head"><span class="num">9</span><h2 id="sec-9">Exploit Writing</h2><span class="tag">Offensive</span></div>
     <div class="def">Writing an exploit is the process of turning a known vulnerability into reliable, repeatable code that subverts a program's intended behavior (typically to gain control of execution).</div>
 
     <div class="stack">
@@ -381,7 +381,7 @@
 
   <!-- 10. BUFFER OVERFLOW -->
   <section class="section">
-    <div class="head"><span class="num">10</span><h2>Buffer Overflow</h2><span class="tag">Memory Corruption</span></div>
+    <div class="head"><span class="num">10</span><h2 id="sec-10">Buffer Overflow</h2><span class="tag">Memory Corruption</span></div>
     <div class="def">A <b>buffer overflow</b> occurs when a program writes <b>data that exceeds the allocated buffer's capacity</b>, causing it to <b>overflow into adjacent memory</b> and overwrite other data or control structures.</div>
 
     <div class="stack">
@@ -394,7 +394,7 @@
 
   <!-- 11. REVERSE ENGINEERING -->
   <section class="section">
-    <div class="head"><span class="num">11</span><h2>Reverse Engineering</h2><span class="tag">Analysis</span></div>
+    <div class="head"><span class="num">11</span><h2 id="sec-11">Reverse Engineering</h2><span class="tag">Analysis</span></div>
     <div class="def"><b>Reverse engineering (RE)</b> is the process of analyzing a product — <b>software or hardware</b> — to understand its <b>functions and information flow</b>. In security it is heavily used for <b>malware RE</b> (understanding what malicious code does without source).</div>
 
     <div class="stack">
@@ -442,7 +442,7 @@
 
   <!-- 12. EMAIL HACKING -->
   <section class="section">
-    <div class="head"><span class="num">12</span><h2>Email Hacking</h2><span class="tag">Account / Comms</span></div>
+    <div class="head"><span class="num">12</span><h2 id="sec-12">Email Hacking</h2><span class="tag">Account / Comms</span></div>
     <div class="def"><b>Email hacking</b> is the <b>unauthorized access to, or manipulation of, someone's email account or messages</b> — to read, send, or alter mail without permission.</div>
 
     <div class="stack">
@@ -458,7 +458,7 @@
 
   <!-- 13. INCIDENT RESPONSE -->
   <section class="section">
-    <div class="head"><span class="num">13</span><h2>Incident Response</h2><span class="tag">Process</span></div>
+    <div class="head"><span class="num">13</span><h2 id="sec-13">Incident Response</h2><span class="tag">Process</span></div>
     <div class="def"><b>Incident response</b> is the organized approach to <b>handling a security breach</b> — detecting, containing, and recovering — to <b>minimize damage</b>, cost, and recovery time. Owned by the <b>CSIRT</b> (Computer Security Incident Response Team).</div>
 
     <div class="stack">
@@ -474,7 +474,7 @@
 
   <!-- 14. BLUETOOTH HACKING -->
   <section class="section">
-    <div class="head"><span class="num">14</span><h2>Bluetooth Hacking</h2><span class="tag">Wireless</span></div>
+    <div class="head"><span class="num">14</span><h2 id="sec-14">Bluetooth Hacking</h2><span class="tag">Wireless</span></div>
     <div class="def">Bluetooth hacking means <b>locating Bluetooth-enabled devices</b> and <b>exploiting</b> weaknesses in the protocol or its configuration to attack them.</div>
 
     <div class="stack">
@@ -498,7 +498,7 @@
 
   <!-- 15. MOBILE PHONE HACKING -->
   <section class="section">
-    <div class="head"><span class="num">15</span><h2>Mobile Phone Hacking</h2><span class="tag">Endpoint</span></div>
+    <div class="head"><span class="num">15</span><h2 id="sec-15">Mobile Phone Hacking</h2><span class="tag">Endpoint</span></div>
     <div class="def"><b>Mobile phone hacking</b> is unauthorized access to a phone that puts the owner's <b>identity and privacy at risk</b> — from stolen credentials to surveillance and financial fraud.</div>
 
     <div class="stack">
@@ -527,7 +527,7 @@
   </section>
 
   <div class="section">
-    <div class="head"><span class="num">18</span><h2>Session Hijacking</h2>
+    <div class="head"><span class="num">18</span><h2 id="sec-16">Session Hijacking</h2>
       <span class="tag">Module 4 · Web/App</span></div>
     <div class="card full">
       <p>Once a user logs in, the server tracks them with a <b>session token</b> (cookie). Session hijacking is
@@ -549,7 +549,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">19</span><h2>Secure Web-Server Hardening</h2>
+    <div class="head"><span class="num">19</span><h2 id="sec-17">Secure Web-Server Hardening</h2>
       <span class="tag">Checklist</span></div>
     <div class="stack">
       <div class="card"><h4>Config</h4><ul>
@@ -568,7 +568,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">20</span><h2>The CSIRT &amp; Perimeter Defense-in-Depth</h2>
+    <div class="head"><span class="num">20</span><h2 id="sec-18">The CSIRT &amp; Perimeter Defense-in-Depth</h2>
       <span class="tag">Org view</span></div>
     <div class="card full">
       <p>A <b>CSIRT</b> (Computer Security Incident Response Team) owns detection &rarr; response. Roles: incident lead,
@@ -581,7 +581,7 @@
   
 
   <div class="section">
-    <div class="head"><span class="num">E1</span><h2>Router Architecture and Hardening</h2><span class="tag">Deep dive · infrastructure</span></div>
+    <div class="head"><span class="num">E1</span><h2 id="sec-19">Router Architecture and Hardening</h2><span class="tag">Deep dive · infrastructure</span></div>
     <div class="card full">
       <p>A router connects networks at layer 3 and forwards packets toward their destination. It is useful to separate its two planes. The <b>control plane</b> runs routing protocols such as OSPF and BGP, builds the routing table, and manages interfaces and ACLs; it is essentially a small computer running an operating system. The <b>data plane</b> takes an arriving packet, looks up the best next hop, rewrites the layer-2 header, and sends it out; on high-end devices this is done in specialised hardware. Attacks against the control plane, such as a flood of routing updates or a compromised management interface, can break the whole network even when the data plane is healthy.</p>
       <p>Routing decision is by longest-prefix match: of all the routes whose network prefix contains the destination address, the one with the most specific mask wins. <b>Static routes</b> are explicit and predictable; <b>dynamic routing</b> adapts to change but introduces trust in neighbours. BGP, which glues autonomous systems together, historically trusted route advertisements and is vulnerable to route hijacking; protections include prefix filtering, RPKI validation, and MD5/TCP-AO authentication of sessions. <b>NAT</b> conserves public addresses and hides internal addressing, but it complicates logging because many internal hosts share one external IP.</p>
@@ -602,7 +602,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E2</span><h2>Firewall Generations and Deployment</h2><span class="tag">Deep dive · perimeter</span></div>
+    <div class="head"><span class="num">E2</span><h2 id="sec-20">Firewall Generations and Deployment</h2><span class="tag">Deep dive · perimeter</span></div>
     <div class="card full">
       <p>The "generations" of firewall describe a moving threat landscape. The first response to viruses was antivirus. When attacks moved to the network, packet-filtering firewalls appeared. Application-layer attacks produced intrusion-prevention systems and proxies. Targeted payloads and bots produced sandboxing and anti-bot features. Large multi-vector campaigns produced advanced threat prevention with threat intelligence. The <b>next-generation firewall</b> combines stateful inspection, deep packet inspection, application identity, user identity, and inline IPS in one device.</p>
       <p>A packet-filtering firewall checks each packet against an ACL; a <b>stateful</b> firewall keeps a table of connections and allows return traffic only for established sessions; a <b>proxy</b> terminates connections and inspects content; an <b>NGFW</b> adds application awareness. Deployment topology matters as much as the device. A single firewall between internet and LAN leaves no protection if it fails; a <b>DMZ</b> places public servers on a separate segment so a compromised web server cannot reach the internal LAN directly; an <b>internal segmentation firewall</b> limits lateral movement between departments.</p>
@@ -623,7 +623,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E3</span><h2>Honeypots in Depth</h2><span class="tag">Deep dive · deception</span></div>
+    <div class="head"><span class="num">E3</span><h2 id="sec-21">Honeypots in Depth</h2><span class="tag">Deep dive · deception</span></div>
     <div class="card full">
       <p>A honeypot is a decoy whose value lies in being attacked. Because no legitimate user should touch it, any interaction is suspicious, which gives honeypots an unusually low false-positive rate. They are placed in the <b>DMZ</b> to look like a real public server, or outside the firewall to capture the raw traffic hitting an unfiltered host. Several honeypots form a <b>honeynet</b>; a centrally managed collection is a <b>honey farm</b>.</p>
       <p>The central trade-off is interaction. A <b>low-interaction</b> honeypot emulates a few services, is cheap and safe, and is excellent at catching automated bots, but a skilled attacker notices the simulation. A <b>high-interaction</b> honeypot is a real system with real services and sometimes root access; it yields rich intelligence about attacker tools and behaviour but carries the risk that the attacker uses it to pivot. <b>Production</b> honeypots protect a specific organisation by adding detection, while <b>research</b> honeypots collect threat intelligence for vendors and analysts.</p>
@@ -645,7 +645,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E4</span><h2>IDS and IPS in Depth</h2><span class="tag">Deep dive · detection</span></div>
+    <div class="head"><span class="num">E4</span><h2 id="sec-22">IDS and IPS in Depth</h2><span class="tag">Deep dive · detection</span></div>
     <div class="card full">
       <p>An <b>IDS</b> is a passive observer: it receives a copy of traffic through a span port or network tap, analyses it, and raises alerts. It cannot stop an attack directly. An <b>IPS</b> sits inline, so traffic must pass through it, and it can drop packets or reset connections in real time. The inline position gives power but also creates latency and a potential single point of failure; many organisations therefore use IDS for visibility and IPS only for high-confidence signatures.</p>
       <p>Detection methods divide into <b>signature-based</b>, which matches known patterns and is precise but blind to novel attacks, and <b>anomaly-based</b>, which learns a baseline and flags deviations, catching new behaviour but producing more false positives. <b>Stateful protocol analysis</b> checks whether a conversation follows the expected protocol state machine. Placement gives another axis: <b>NIDS</b> watches network segments, <b>HIDS</b> watches a host's files, logs, and system calls, <b>WIPS</b> watches wireless, and <b>application-specific</b> sensors watch a single application such as a database.</p>
@@ -667,7 +667,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E5</span><h2>Web Filtering and Content Control</h2><span class="tag">Deep dive · policy</span></div>
+    <div class="head"><span class="num">E5</span><h2 id="sec-23">Web Filtering and Content Control</h2><span class="tag">Deep dive · policy</span></div>
     <div class="card full">
       <p>Web filtering controls which resources users can reach. An <b>allow-list</b> permits only explicitly approved destinations and gives maximum security with low usability, while a <b>block-list</b> permits everything except known-bad destinations and is easier to use but always has gaps. Filtering can happen at the <b>DNS layer</b> by refusing to resolve or sinkholing a domain, at the <b>URL layer</b> by matching the full path against categories, or at the <b>content layer</b> by inspecting the returned page. Enforcement can be central at a proxy or gateway, which is harder to bypass, or local on the endpoint, which is easier to deploy but easier to tamper with.</p>
       <p><b>TLS inspection</b> extends filtering to encrypted traffic by terminating and re-signing HTTPS at the proxy. It gives visibility into hidden threats but introduces privacy concerns, certificate-management overhead, and a new high-value target. Many organisations therefore inspect selected categories only. Filtering supports malware protection, data-loss prevention, compliance with acceptable-use policy, and productivity, but it must be governed: an over-broad block list drives users to bypass it, which is worse than a narrower, well-explained policy.</p>
@@ -687,7 +687,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E6</span><h2>Web Servers and the Request Lifecycle</h2><span class="tag">Deep dive · application</span></div>
+    <div class="head"><span class="num">E6</span><h2 id="sec-24">Web Servers and the Request Lifecycle</h2><span class="tag">Deep dive · application</span></div>
     <div class="card full">
       <p>A web server is hardware plus software that serves content over HTTP or HTTPS. When a user enters a URL, the browser resolves the name through DNS, opens a TCP connection, negotiates TLS if HTTPS is used, and sends an HTTP request such as <code>GET /index.html HTTP/1.1</code> with headers describing the client and what it accepts. The server maps the path to a file or passes it to application code, which may query a database, and returns a response with a status code, headers, and a body. The browser renders the body and repeats the process for each referenced resource.</p>
       <p>Status codes tell the story: 2xx means success, 3xx redirection, 4xx a client error such as a missing page or failed authentication, and 5xx a server-side failure. Verbose error pages that reveal framework versions are an information-disclosure risk, so custom generic errors should be configured. <b>Static</b> content is served from files; <b>dynamic</b> content is generated by PHP, ASP.NET, or another runtime. Common servers include Apache, Nginx, IIS, and Lighttpd; a single host may also provide FTP and SMTP.</p>
@@ -709,7 +709,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E7</span><h2>SQL Injection in Depth</h2><span class="tag">Deep dive · data tier</span></div>
+    <div class="head"><span class="num">E7</span><h2 id="sec-25">SQL Injection in Depth</h2><span class="tag">Deep dive · data tier</span></div>
     <div class="card full">
       <p>SQL injection is a code-injection flaw in which untrusted input is treated as part of a database query. Its root cause is building SQL by string concatenation. In <b>in-band</b> attacks the same channel carries both the input and the result: <b>error-based</b> injection provokes messages that reveal the schema, while <b>union-based</b> injection appends a second SELECT so its results appear in the page. In <b>inferential</b> or blind injection no data is returned; the attacker asks true-or-false questions and observes behaviour (<b>boolean-based</b>) or injects a delay with <code>SLEEP()</code> or <code>WAITFOR</code> and measures the response (<b>time-based</b>). In <b>out-of-band</b> injection the database is made to resolve a crafted DNS name or issue an HTTP request carrying the data to the attacker.</p>
       <p>Any request parameter can be an entry point: query strings, form fields, cookies, headers, and even JSON bodies. Automated tools discover candidates by sending marker characters and watching for errors or changes in response length, then confirm with a controlled payload. The business impact ranges from reading hidden data to bypassing login, modifying records, and, with excessive database privileges, reading files or executing commands.</p>
@@ -731,7 +731,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E8</span><h2>Cross-Site Scripting in Depth</h2><span class="tag">Deep dive · browser</span></div>
+    <div class="head"><span class="num">E8</span><h2 id="sec-26">Cross-Site Scripting in Depth</h2><span class="tag">Deep dive · browser</span></div>
     <div class="card full">
       <p>XSS lets an attacker run JavaScript in another user's browser within the context of a trusted site. It is not the server that is compromised; the browser is, and it trusts the site's origin, so the script can read cookies, make requests as the user, or rewrite the page. In <b>reflected XSS</b> the payload is part of the request and echoed in the response, so the victim must open a crafted link. In <b>stored XSS</b> the payload is saved on the server, for example in a comment, and executed for everyone who views it, which makes it far more dangerous. A third form, <b>DOM-based XSS</b>, arises when client-side JavaScript writes data from the URL into the page without safe handling; the payload never appears in the server's response — it reaches the server only if carried in the query string or path, and never at all when carried in the URL fragment after #.</p>
       <p>Defence depends on context. <b>Output encoding</b> converts characters into safe representations for the place they are inserted — HTML body, attribute, script, or URL — and is the core control for reflected and stored XSS. A <b>Content Security Policy</b> restricts which scripts may execute and where they may load from, limiting the damage if a payload gets through. <b>HttpOnly</b> cookies cannot be read by JavaScript, which blunts session theft. Frameworks that auto-escape templates help, but developers must still avoid dangerous sinks such as <code>innerHTML</code> with untrusted data.</p>
@@ -751,7 +751,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E9</span><h2>Exploit Writing and Buffer Overflows</h2><span class="tag">Deep dive · memory</span></div>
+    <div class="head"><span class="num">E9</span><h2 id="sec-27">Exploit Writing and Buffer Overflows</h2><span class="tag">Deep dive · memory</span></div>
     <div class="card full">
       <p>A <b>buffer overflow</b> occurs when a program writes more data into a fixed-size buffer than it can hold, so the excess overwrites neighbouring memory. On the stack, a function's local variables and saved return address sit close together; a long input can overwrite the return address so that when the function finishes, execution continues wherever the attacker chooses. That is the classic path to <b>arbitrary code execution</b>: place shellcode in memory, point the return address at it, and the program runs the attacker's instructions with its own privileges.</p>
       <p>The exploit-development workflow is methodical. First identify the vulnerable input and confirm the crash under a debugger. Then determine the exact <b>offset</b> — the number of bytes needed to reach the saved return address — often using a cyclic pattern and reading the offending value from the crash. Next find a reliable jump instruction in a loaded module, such as <code>JMP ESP</code>, so execution is redirected into the injected buffer. Finally place shellcode, accounting for <b>bad characters</b> that would break the payload, and test reliability across restarts.</p>
@@ -786,7 +786,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E10</span><h2>Reverse Engineering in Depth</h2><span class="tag">Deep dive · analysis</span></div>
+    <div class="head"><span class="num">E10</span><h2 id="sec-28">Reverse Engineering in Depth</h2><span class="tag">Deep dive · analysis</span></div>
     <div class="card full">
       <p>Reverse engineering is the analysis of a system to recover its design and behaviour without relying on source code or documentation. In security it is used to understand malware, verify suspicious binaries, find vulnerabilities in compiled software, and develop compatible or patched versions. The process begins with <b>information gathering</b>: file type, hashes, strings, imports, headers, and whether the file is packed. <b>Static analysis</b> then reads the disassembly or decompiled code without running it. <b>Dynamic analysis</b> executes the sample in an isolated sandbox and observes files, registry, processes, and network traffic. Findings are documented with indicators of compromise and a description of behaviour.</p>
       <p>Tools divide by purpose. A <b>disassembler</b> converts machine code to assembly; a <b>decompiler</b> reconstructs higher-level pseudocode; a <b>debugger</b> lets the analyst step through execution and inspect registers and memory. IDA Pro, Ghidra, and Radare2 are common disassemblers; OllyDbg, Immunity, WinDbg, and GDB are common debuggers. Fault-injection techniques deliberately alter execution to expose hidden behaviour. The syllabus's literal three stages — scanning, point processing, geometric model — describe reverse engineering of physical objects by 3D scanning and are retained for fidelity, but the security workflow above is the one used for software and malware.</p>
@@ -808,7 +808,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E11</span><h2>Email Security and Spoofing Defences</h2><span class="tag">Deep dive · communications</span></div>
+    <div class="head"><span class="num">E11</span><h2 id="sec-29">Email Security and Spoofing Defences</h2><span class="tag">Deep dive · communications</span></div>
     <div class="card full">
       <p>Email was designed for a more trusting internet, so its basic protocols provide little proof of identity. <b>Email hacking</b> covers unauthorised access to an account or manipulation of messages: phishing for credentials, password guessing and brute force, keylogging malware, session theft, interception on insecure networks, and spoofing of the sender address. Business email compromise often uses no malware at all — just a convincing impersonation of an executive requesting a payment.</p>
       <p>Three standards make forgery detectable. <b>SPF</b> publishes, in DNS, which servers are allowed to send for a domain; a receiver checks the connecting server's address against that list. <b>DKIM</b> adds a signature over selected headers and the body, verified with a public key in DNS, proving the message was not altered in transit and came from an authorised sender. <b>DMARC</b> ties the two together: it requires alignment between the visible From domain and the authenticated domain, and tells receivers whether to monitor, quarantine, or reject failures while sending reports back to the owner. Deployment is gradual — start in monitoring mode, fix legitimate senders, then move to rejection.</p>
@@ -829,7 +829,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E12</span><h2>Incident Response in Depth</h2><span class="tag">Deep dive · process</span></div>
+    <div class="head"><span class="num">E12</span><h2 id="sec-30">Incident Response in Depth</h2><span class="tag">Deep dive · process</span></div>
     <div class="card full">
       <p>Incident response is the organised handling of a breach to limit damage and restore normal operation. A widely used six-phase model begins with <b>preparation</b>: building the CSIRT, playbooks, contacts, and logging before anything happens. <b>Detection and analysis</b> turns alerts into an incident, collects indicators of compromise, and determines scope. <b>Containment</b> stops the spread, ideally in two steps — short-term isolation followed by a more durable fix. <b>Eradication</b> removes the attacker's access, persistence, and artefacts. <b>Recovery</b> restores systems from trusted media, patches the root cause, and monitors for recurrence. <b>Post-incident review</b> records lessons and improves controls.</p>
       <p>Evidence must be collected in <b>order of volatility</b>: memory and network connections first, then disk, then backups, because the most fragile data disappears first. Images and hashes preserve integrity, and a chain of custody records who handled each item. Containment decisions are a balance: pulling the network cable preserves evidence but may destroy volatile data and interrupt the business, so the playbook should say which takes precedence for each system type.</p>
@@ -865,7 +865,7 @@ Next day  Review records three actions: better alerting, faster isolation
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E13</span><h2>Bluetooth and Mobile Security in Depth</h2><span class="tag">Deep dive · wireless endpoints</span></div>
+    <div class="head"><span class="num">E13</span><h2 id="sec-31">Bluetooth and Mobile Security in Depth</h2><span class="tag">Deep dive · wireless endpoints</span></div>
     <div class="card full">
       <p>Bluetooth attacks exploit the short-range radio link and the tendency of devices to pair automatically. <b>Bluejacking</b> sends unsolicited messages and is mostly a nuisance. <b>Bluesnarfing</b> copies data such as contacts and messages from a vulnerable device. <b>Bluebugging</b> takes control of a device in discovery mode, making calls or reading messages. <b>Bluesmacking</b> is a denial of service that floods L2CAP packets. The common enabling conditions are discoverability, weak or absent pairing authentication, and unpatched firmware.</p>
       <p>Mobile phone hacking targets the device as an endpoint. Warning signs include rapid battery drain, overheating, unfamiliar calls or messages, and account activity the owner does not recognise. Protection is a familiar set applied to a smaller device: install only trusted applications, avoid jailbreaking or rooting because it removes built-in sandboxing, keep the operating system updated, use a strong passcode, enable full-device encryption, use a password manager, avoid public Wi-Fi without a VPN, and choose app-based or hardware second factors rather than SMS because SIM-swap attacks can intercept codes.</p>
@@ -886,7 +886,7 @@ Next day  Review records three actions: better alerting, faster isolation
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">E14</span><h2>Session Security, Hardening, and Exam Guidance</h2><span class="tag">Consolidation</span></div>
+    <div class="head"><span class="num">E14</span><h2 id="sec-32">Session Security, Hardening, and Exam Guidance</h2><span class="tag">Consolidation</span></div>
     <div class="card full">
       <p>Session hijacking ties the web and network parts of this module together. A stolen token defeats a strong password because the server trusts the token, not the person. Defences are specific: HTTPS everywhere, <b>HttpOnly</b> and <b>Secure</b> cookie flags, long random identifiers, binding the session to a user-agent or device fingerprint, short idle timeouts, and regeneration of the identifier at login and privilege change. Anomaly detection can spot two sessions from distant locations, and a logout should invalidate the token server-side rather than merely deleting the browser cookie.</p>
       <p><b>Secure web-server hardening</b> collects the recurring controls: disable directory listing and default content, remove unused modules, run with least privilege, return generic errors, enforce TLS 1.2 or newer with HSTS, use parameterised queries and output encoding, patch the framework and dependencies, place a WAF in front, and centralise logs. The <b>CSIRT</b> owns detection and response, while the perimeter is layered from edge firewall through IDS/IPS and internal segmentation to host controls and logging. Honeypots contribute by feeding the SIEM real attacker behaviour with almost no false positives.</p>
