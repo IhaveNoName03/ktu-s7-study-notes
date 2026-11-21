@@ -51,12 +51,14 @@ def main():
     recs = stats["search_records"]
     home = "index.html"
     rep(home, "Forty-One Pages", f"{total} Content Pages")
-    rep(home, '<div class="n" data-count="18">0</div><div class="l">Core pages</div>',
-              f'<div class="n" data-count="{total}">0</div><div class="l">Content pages</div>')
-    rep(home, "<b>4 subjects</b> · 41 pages · 20 modules",
-              f"<b>4 subjects</b> · {total} content pages · 20 modules")
-    rep(home, '(261 section records across all 41 pages)',
-              f'({recs} indexed sections and answers across {total} content pages)')
+    home_path = os.path.join(ROOT, home)
+    s = open(home_path, encoding="utf-8").read()
+    s = re.sub(r'\b\d+ Content Pages\b', f'{total} Content Pages', s)
+    s = re.sub(r'data-count="\d+"(?=</div><div class="l">Content pages)',
+               f'data-count="{total}"', s)
+    s = re.sub(r'\(\d+ indexed sections and answers across \d+ content pages\)',
+               f'({recs} indexed sections and answers across {total} content pages)', s)
+    open(home_path, "w", encoding="utf-8").write(s)
     # subject card page counts
     for sub, n in [(s, stats[s]["pages"]) for s in SUBJECTS]:
         s = open(os.path.join(ROOT, home), encoding="utf-8").read()

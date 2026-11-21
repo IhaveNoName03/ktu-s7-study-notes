@@ -1,0 +1,25 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check shared assets
+        run: python3 sync_shared.py --check
+      - name: Rebuild generated files and validate
+        run: |
+          python3 sync_meta.py
+          python3 build_search_index.py
+          python3 build_stats.py
+          python3 build_search_index.py
+          python3 _validate.py
+      - name: Fail on generated-file drift
+        run: git diff --exit-code -- search-index.json stats.json sw.js
