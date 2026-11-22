@@ -130,19 +130,29 @@
   /* ---------- Desktop Modules dropdown ---------- */
   var moddd=document.querySelector(".moddd");
   var modBtn=document.querySelector(".moddd-btn");
-  function openModdd(){ if(moddd){moddd.classList.add("open"); if(modBtn)modBtn.setAttribute("aria-expanded","true");}
+  var modPanel=document.querySelector(".moddd-panel");
+  var modddTimer=null;
+  function applyCloseModdd(){ if(moddd){moddd.classList.remove("open"); if(modBtn)modBtn.setAttribute("aria-expanded","false");} }
+  function openModdd(){ if(modddTimer){clearTimeout(modddTimer); modddTimer=null;}
+    if(moddd){moddd.classList.add("open"); if(modBtn)modBtn.setAttribute("aria-expanded","true");}
     var tp=document.querySelector(".theme-panel"); if(tp)tp.classList.remove("show");
     var tb=document.querySelector(".theme-toggle"); if(tb)tb.setAttribute("aria-expanded","false"); }
-  function closeModdd(){ if(moddd){moddd.classList.remove("open"); if(modBtn)modBtn.setAttribute("aria-expanded","false");} }
+  function closeModdd(){ if(modddTimer)clearTimeout(modddTimer); modddTimer=setTimeout(applyCloseModdd,400); }
+  function closeModddNow(){ if(modddTimer){clearTimeout(modddTimer); modddTimer=null;} applyCloseModdd(); }
   if(moddd && modBtn){
-    modBtn.addEventListener("click",function(e){ e.stopPropagation(); var o=moddd.classList.toggle("open");
-      modBtn.setAttribute("aria-expanded",o?"true":"false");
-      if(o){ var tp=document.querySelector(".theme-panel"); if(tp)tp.classList.remove("show");
-             var tb=document.querySelector(".theme-toggle"); if(tb)tb.setAttribute("aria-expanded","false"); } });
+    modBtn.addEventListener("click",function(e){ e.stopPropagation();
+      if(moddd.classList.contains("open")){ closeModddNow(); return; }
+      openModdd(); });
     moddd.addEventListener("mouseenter",openModdd);
     moddd.addEventListener("mouseleave",closeModdd);
-    document.addEventListener("click",function(e){ if(moddd.classList.contains("open") && !moddd.contains(e.target)) closeModdd(); });
-    document.addEventListener("keydown",function(e){ if(e.key==="Escape") closeModdd(); });
+    moddd.addEventListener("focusin",openModdd);
+    moddd.addEventListener("focusout",closeModdd);
+    if(modPanel){
+      modPanel.addEventListener("mouseenter",openModdd);
+      modPanel.addEventListener("mouseleave",closeModdd);
+    }
+    document.addEventListener("click",function(e){ if(moddd.classList.contains("open") && !moddd.contains(e.target)) closeModddNow(); });
+    document.addEventListener("keydown",function(e){ if(e.key==="Escape") closeModddNow(); });
   }
 
   /* ---------- Mobile navigation ---------- */

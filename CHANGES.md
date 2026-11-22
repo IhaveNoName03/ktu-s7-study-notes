@@ -100,6 +100,10 @@ resources (it had been under Topic notes), and marks the correct page active.
 `sync_shared.py --check` fails on shared-asset drift. GitHub Actions workflow runs
 the full rebuild + validation and fails on generated-file drift.
 
+The Modules dropdown no longer fades while the pointer crosses the 10px gap:
+a hover bridge covers the gap, the panel itself cancels the close on hover/focus,
+and close is delayed 400ms (click-away and Escape still close immediately).
+
 ## 7. Regression validation — fixed
 
 `_validate.py` now checks all 11 listed regressions and exits non-zero on any failure.

@@ -1,6 +1,6 @@
 {
-  "version": "s7-v51",
-  "css_query": "50",
+  "version": "s7-v52",
+  "css_query": "51",
   "subjects": {
     "machine-learning-site": {
       "name": "Machine Learning",

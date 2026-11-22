@@ -146,6 +146,8 @@ for sub, c in cfg["subjects"].items():
         for item in c["modules"] + c["resources"]:
             if item["short"] not in runtime:
                 audit_fail(f"{sub}/assets/app.js missing runtime nav label {item['short']!r}")
+        if 'modPanel.addEventListener("mouseenter",openModdd)' not in runtime or "applyCloseModdd,400" not in runtime:
+            audit_fail(f"{sub}/assets/app.js: dropdown hover bridge/delayed close missing")
 
 # 4/5. document structure
 for f, s in src.items():

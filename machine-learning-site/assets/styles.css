@@ -99,11 +99,15 @@ a:hover{text-decoration:none}
     background:var(--paper);border:1px solid var(--line);border-radius:14px;
     box-shadow:var(--shadow-lg);
     opacity:0;visibility:hidden;transform:translateY(8px);
-    transition:opacity .2s ease,transform .2s ease,visibility .2s ease}
+    transition:opacity .16s ease,transform .16s ease}
   .moddd-label{font-size:10px;letter-spacing:1.3px;text-transform:uppercase;color:var(--muted);font-weight:800;padding:8px 12px 2px;border-top:1px solid var(--line);margin-top:4px}
   .moddd-panel a.featured{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
   .moddd-panel a.active.featured{background:var(--accent);color:var(--on-accent,#fff);border-color:var(--accent)}
   .moddd.open .moddd-panel{opacity:1;visibility:visible;transform:translateY(0)}
+  /* Hover bridge across the 10px gap so the panel does not vanish on the way */
+  @media (min-width:861px){
+    .moddd.open::after{content:"";position:absolute;top:100%;right:0;width:250px;height:14px;z-index:69}
+  }
   .moddd-panel a{padding:10px 14px;border-radius:999px;font-size:13.5px;font-weight:600;color:var(--ink-2);
     border:1px solid var(--line);background:var(--bg-alt);
     transition:background .18s ease,color .18s ease,transform .18s cubic-bezier(.2,.7,.3,1)}
