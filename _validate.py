@@ -234,6 +234,9 @@ for f, s in src.items():
             audit_fail(f"{os.path.relpath(f, ROOT)}: duplicate heading {text!r} ×{n}")
 
 # 11. shared asset copies
+editorial = open(os.path.join(ROOT, "assets", "editorial.css"), encoding="utf-8").read()
+if ".topbar { position: relative !important; z-index: 100 !important; }" not in editorial:
+    audit_fail("editorial.css: topbar stacking-context fix missing (dropdown paints under hero)")
 for name in ("theme-config.js", "theme-handler.js", "theme-bridge.js", "read-progress.js"):
     canonical = os.path.join(ROOT, "assets", name)
     if not os.path.exists(canonical):

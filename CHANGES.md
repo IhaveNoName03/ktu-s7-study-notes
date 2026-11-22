@@ -103,6 +103,12 @@ the full rebuild + validation and fails on generated-file drift.
 The Modules dropdown no longer fades while the pointer crosses the 10px gap:
 a hover bridge covers the gap, the panel itself cancels the close on hover/focus,
 and close is delayed 400ms (click-away and Escape still close immediately).
+The persistent desktop case was a stacking bug: `editorial.css` forced
+`.topbar` to `position:static`, removing its z-index context so the dropdown
+painted *under* `.hero` (hit tests landed on the hero and triggered close).
+It is now `position:relative; z-index:100`, keeping the header in flow while
+putting the panel above page content. Verified at 1440px with real hit tests
+and a coordinate click on a panel link.
 
 ## 7. Regression validation — fixed
 
