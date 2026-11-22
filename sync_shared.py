@@ -3,7 +3,7 @@
 
 Usage:  python3 sync_shared.py [--check]
 """
-import filecmp, glob, os, shutil, sys
+import filecmp, os, shutil, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SHARED = ["theme-config.js", "theme-handler.js", "theme-bridge.js", "read-progress.js"]

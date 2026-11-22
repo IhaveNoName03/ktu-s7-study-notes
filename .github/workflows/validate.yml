@@ -12,6 +12,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install dev test dependencies
+        run: npm ci
       - name: Check shared assets
         run: python3 sync_shared.py --check
       - name: Rebuild generated files and validate
@@ -21,5 +27,7 @@ jobs:
           python3 build_stats.py
           python3 build_search_index.py
           python3 _validate.py
+      - name: Run regression tests
+        run: npm test
       - name: Fail on generated-file drift
         run: git diff --exit-code -- search-index.json stats.json sw.js

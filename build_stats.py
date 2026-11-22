@@ -42,7 +42,8 @@ def main():
                       "modules": len(modules), "answers": answers}
     stats["total_content_pages"] = sum(stats[s]["pages"] for s in SUBJECTS)
     stats["total_modules"] = sum(stats[s]["modules"] for s in SUBJECTS)
-    stats["search_records"] = len(json.load(open(os.path.join(ROOT, "search-index.json"))))
+    _idx = json.load(open(os.path.join(ROOT, "search-index.json")))
+    stats["search_records"] = len(_idx["r"]) if isinstance(_idx, dict) and "r" in _idx else len(_idx)
     with open(os.path.join(ROOT, "stats.json"), "w") as fh:
         json.dump(stats, fh, indent=2)
     print("stats", stats)

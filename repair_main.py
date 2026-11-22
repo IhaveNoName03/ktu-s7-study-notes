@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Repair the <main> wrapper: closer must follow the opener, not a head script."""
-import glob, os, re
+import glob, os
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SUBJECTS = ["ethical-hacking-site", "machine-learning-site",
             "renewable-energy-site", "industrial-safety-site"]

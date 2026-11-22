@@ -29,3 +29,8 @@ Desktop.ini
 # ---- Python ----
 __pycache__/
 *.pyc
+
+# ---- Node dev test harness ----
+node_modules/
+npm-debug.log*
+

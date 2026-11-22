@@ -140,3 +140,23 @@ Also unreviewed line-by-line, per the audit: EH module prose outside the spot ch
 the question-bank and solved-paper answer prose, ML cheat sheet / ID3 / hierarchical
 clustering / backprop / flu Naive Bayes, RES `m1-1` and `m4-1` beyond listed items, and
 ISE `m5-1` (Dow F&EI, PHA, HAZOP) and `m4-1` beyond listed items.
+
+---
+
+## 9. Code fixes (round 3) — fixed
+
+| Item | Status | What changed |
+|---|---|---|
+| 1. Theme bridge destroys deep-link anchors | fixed | `theme-bridge.js` now leaves links with real fragments (`#sec-3`) untouched; only links with no fragment get the theme handoff `#t=...&m=...`. `stripHash` preserves real anchors and scrolls to them. |
+| 2. SW caches error pages / no timeout | fixed | HTML responses now validated with `usable()` (ok + basic type); write wrapped in `e.waitUntil()`. Network race with 3.5 s timeout via `Promise.race`. Added `offline.html` fallback for uncached navigations. |
+| 3. Dropdown closes on hover+click | fixed | `app.js` tracks `openedBy` ("hover" \| "click" \| "focus"). Click on a hover-opened menu pins it open; second click closes. Touch devices still toggle on click. |
+| 4. Search index truncates text, misses anchors, includes boilerplate | fixed | Rebuilt with chunking (1200 chars, no overlap) instead of truncation. Chrome elements stripped before indexing. Intro before first h2 indexed at `#main`. Every record guaranteed an anchor (fails build otherwise). Question pages indexed only as per-question records. Compact lookup table for repeated metadata keeps index at 1.4 MB. Added `--check` flag. |
+| 5. Highlight corrupts HTML entities | fixed | `hl()` now matches on raw text, splits by matches, escapes each segment separately before wrapping in `<mark>`. |
+| 6. `read-progress` subject key breaks on folder/pretty URLs | fixed | `subject()` scans path segments for known subject folders from `site.json`, works for `/folder/`, `/folder/page.html`, and `/folder/page`. Exported as `window.ReadProgress.subject`. |
+| 7. Home page fade-out breaks Back button | fixed | Removed the 170 ms `page-out` click handler and `.motion body.page-out` CSS. |
+| 8. Code hygiene | fixed | Brand rebuild uses DOM nodes instead of `innerHTML`. TOC id collisions avoided (`toc-N` vs `sec-N`). IIFE nesting fixed (brand closer before motion IIFE). Unused imports removed. `build_search_index.py` guarded with `if __name__ == "__main__"`. |
+| 9. Tests added | fixed | `tests/` with jsdom: `anchors.test.js`, `dropdown.test.js`, `highlight.test.js`, `read-progress.test.js`, `navigation.test.js`, `sw.test.js`, `search_index.test.py`, `smoke.test.js`. GitHub Actions workflow runs `npm test` on every push. |
+
+---
+
+## 10. Already verified — unchanged

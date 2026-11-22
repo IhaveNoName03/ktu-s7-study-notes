@@ -14,8 +14,25 @@
    Bump VERSION on every deploy or clients keep the old bundle forever.
    =========================================================================== */
 
-const VERSION = "s7-v53";
+const VERSION = "s7-v54";
 const CORE = VERSION + "-core";
+const OFFLINE_URL = "./offline.html";
+const NET_TIMEOUT = 3500;
+
+/* Never let a slow/lying network hold the cache fallback hostage. */
+function withTimeout(promise, ms) {
+  var timer;
+  var timeout = new Promise(function (_, reject) {
+    timer = setTimeout(function () { reject(new Error("network timeout")); }, ms);
+  });
+  return Promise.race([promise, timeout]).then(
+    function (value) { clearTimeout(timer); return value; },
+    function (err) { clearTimeout(timer); throw err; }
+  );
+}
+function usable(response) {
+  return !!(response && response.ok && response.type === "basic");
+}
 
 /* Everything needed to read any page with no network.
    Only the 4 KaTeX woff2 faces the pages actually request are precached;
@@ -44,10 +61,11 @@ const FONTS = [
 ];
 
 function buildList() {
-  const out = ["./", "./index.html", "./manifest.json", "./favicon.svg",
-               "./icon-192.png", "./icon-512.png", "./search-index.json",
+  const out = ["./", "./index.html", "./offline.html", "./manifest.json",
+               "./favicon.svg", "./icon-192.png", "./icon-512.png",
+               "./search-index.json",
                "./assets/theme-config.js",
-               "./assets/theme-handler.js", "./assets/theme-bridge.js", "./assets/editorial.css?v=52"];
+               "./assets/theme-handler.js", "./assets/theme-bridge.js", "./assets/editorial.css?v=53"];
   for (const s of SUBJECTS) {
     for (const p of PAGES[s]) out.push(`./${s}/${p}.html`);
     out.push(`./${s}/assets/styles.css`);
@@ -82,6 +100,12 @@ self.addEventListener("activate", (e) => {
     const keys = await caches.keys();
     await Promise.all(keys.filter((k) => k !== CORE).map((k) => caches.delete(k)));
     await self.clients.claim();
+    try {
+      const windows = await self.clients.matchAll({ type: "window" });
+      windows.forEach(function (c) {
+        try { c.postMessage({ type: "s7-update", version: VERSION }); } catch (err) {}
+      });
+    } catch (err) {}
   })());
 });
 
@@ -96,18 +120,26 @@ self.addEventListener("fetch", (e) => {
                 (req.headers.get("accept") || "").includes("text/html");
 
   if (isDoc) {
-    /* network-first: fresh when online, cached copy when not */
-    e.respondWith((async () => {
-      try {
-        const fresh = await fetch(req);
-        const cache = await caches.open(CORE);
-        cache.put(req, fresh.clone());
-        return fresh;
-      } catch (err) {
-        const hit = await caches.match(req, { ignoreSearch: true });
-        return hit || caches.match("./index.html");
-      }
-    })());
+    /* network-first with a hard timeout: fresh when online, cache/offline
+       page when not. Never overwrite a good cached page with an error. */
+    var network = withTimeout(fetch(req), NET_TIMEOUT);
+    var write = network.then(function (fresh) {
+      if (!usable(fresh)) return undefined;
+      var copy = fresh.clone();
+      return caches.open(CORE).then(function (cache) { return cache.put(req, copy); });
+    }).catch(function () {});
+    e.waitUntil(write);
+    e.respondWith(network.then(function (fresh) {
+      if (!usable(fresh)) throw new Error("bad response");
+      return fresh;
+    }).catch(function () {
+      return caches.match(req, { ignoreSearch: true }).then(function (hit) {
+        if (hit) return hit;
+        return caches.match(OFFLINE_URL).then(function (off) {
+          return off || new Response("Offline", { status: 503, statusText: "offline" });
+        });
+      });
+    }));
     return;
   }
 
@@ -119,7 +151,7 @@ self.addEventListener("fetch", (e) => {
       const fresh = await fetch(req);
       if (fresh && fresh.status === 200 && fresh.type === "basic") {
         const cache = await caches.open(CORE);
-        cache.put(req, fresh.clone());
+        await cache.put(req, fresh.clone());
       }
       return fresh;
     } catch (err) {

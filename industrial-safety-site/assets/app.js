@@ -21,7 +21,11 @@
     s.textContent = "On this page (" + hs.length + " sections)"; d.appendChild(s);
     var ol = document.createElement("ol");
     hs.forEach(function (h, i) {
-      if (!h.id) h.id = "sec-" + i;
+      if (!h.id) {
+        var n = 0, id;
+        do { id = "toc-" + (++n); } while (document.getElementById(id));
+        h.id = id;
+      }
       var li = document.createElement("li"), a = document.createElement("a");
       a.href = "#" + h.id; a.textContent = h.textContent.trim().slice(0, 90);
       a.addEventListener("click", function (e) {
@@ -132,6 +136,7 @@
   var modBtn=document.querySelector(".moddd-btn");
   var modPanel=document.querySelector(".moddd-panel");
   var modddTimer=null;
+  var openedBy=null;                 // "hover" | "click" | "focus"
   function applyCloseModdd(){ if(moddd){moddd.classList.remove("open"); if(modBtn)modBtn.setAttribute("aria-expanded","false");} }
   function openModdd(){ if(modddTimer){clearTimeout(modddTimer); modddTimer=null;}
     if(moddd){moddd.classList.add("open"); if(modBtn)modBtn.setAttribute("aria-expanded","true");}
@@ -141,11 +146,17 @@
   function closeModddNow(){ if(modddTimer){clearTimeout(modddTimer); modddTimer=null;} applyCloseModdd(); }
   if(moddd && modBtn){
     modBtn.addEventListener("click",function(e){ e.stopPropagation();
-      if(moddd.classList.contains("open")){ closeModddNow(); return; }
-      openModdd(); });
-    moddd.addEventListener("mouseenter",openModdd);
+      if(moddd.classList.contains("open") && openedBy==="click"){ closeModddNow(); return; }
+      openedBy="click"; openModdd(); });          // click pins a hover-opened menu
+    moddd.addEventListener("mouseenter",function(){
+      if(!moddd.classList.contains("open")) openedBy="hover";
+      openModdd();
+    });
     moddd.addEventListener("mouseleave",closeModdd);
-    moddd.addEventListener("focusin",openModdd);
+    moddd.addEventListener("focusin",function(){
+      if(!moddd.classList.contains("open")) openedBy="focus";
+      openModdd();
+    });
     moddd.addEventListener("focusout",closeModdd);
     if(modPanel){
       modPanel.addEventListener("mouseenter",openModdd);
@@ -257,9 +268,15 @@
       var parts = txt.split(/\s*\/\s*/);
       var name = parts[0] || "Study Notes";
       var subj = parts.slice(1).join(" / ");
-      b.innerHTML = '<span class="mark"></span><span class="name">' + name + '</span>' +
-        (subj ? '<span class="sep">/</span><span class="subj">' + subj + '</span>' : '');
+      b.textContent = "";
+      var mark = document.createElement("span"); mark.className = "mark"; b.appendChild(mark);
+      var nm = document.createElement("span"); nm.className = "name"; nm.textContent = name; b.appendChild(nm);
+      if (subj) {
+        var sep = document.createElement("span"); sep.className = "sep"; sep.textContent = "/"; b.appendChild(sep);
+        var sj = document.createElement("span"); sj.className = "subj"; sj.textContent = subj; b.appendChild(sj);
+      }
     }
+  })();
   /* ---------- Motion layer (tasteful micro-animations, Trend 6) ---------- */
   (function () {
     var root = document.documentElement;
@@ -303,8 +320,6 @@
     // Removed: page-transition fade broke the back button.
     // (DOM modifications before navigation prevent bfcache restore.)
     // Links navigate immediately — fast, reliable, back-button-safe.
-  })();
-
   })();
 
   /* ---------- Math typesetting (KaTeX, vendored locally — offline, no CDN) ---------- */

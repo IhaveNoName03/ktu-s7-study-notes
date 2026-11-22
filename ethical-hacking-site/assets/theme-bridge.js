@@ -15,7 +15,8 @@
      • window.name                    – survives same-tab navigation on file://
      • document.cookie                – works on http(s)
      • location.hash handoff          – survives BRAND-NEW tabs: outgoing links
-       get #t=<theme>&m=<mode> appended, which the next page reads and strips
+       with no fragment get #t=<theme>&m=<mode> appended, which the next page
+       reads and strips. Links that already carry a real anchor are left alone.
 
    The hash handoff is the piece that makes a fresh tab inherit the choice,
    because it rides in the URL rather than in any storage partition.
@@ -65,13 +66,17 @@
   }
   function hashStrip() {
     try {
-      if (!/[#&][tm]=/.test(location.hash)) return;
-      var clean = location.hash.replace(/[#&]t=[a-z]+/g, "").replace(/[#&]m=[a-z]+/g, "");
-      clean = clean.replace(/^#&/, "#");
-      if (clean === "#" || clean === "") {
-        history.replaceState(null, "", location.pathname + location.search);
-      } else {
-        history.replaceState(null, "", location.pathname + location.search + clean);
+      var h = location.hash || "";
+      if (!/(^#&?[tm]=|[&][tm]=)/.test(h)) return;
+      var parts = h.replace(/^#/, "").split("&").filter(function (p) {
+        return p && !/^[tm]=[a-z]+$/.test(p);
+      });
+      var clean = parts.length ? "#" + parts.join("&") : "";
+      history.replaceState(null, "", location.pathname + location.search + clean);
+      if (clean) {
+        var id = decodeURIComponent(clean.slice(1));
+        var target = document.getElementById(id);
+        if (target && target.scrollIntoView) target.scrollIntoView();
       }
     } catch (e) {}
   }
@@ -110,13 +115,19 @@
     decorateLinks(v.t, v.m);
   }
 
-  /* Append #t=..&m=.. to same-site links so a NEW TAB inherits the theme. */
+  /* Append #t=..&m=.. to same-site links with NO fragment so a NEW TAB
+     inherits the theme. A real anchor always wins over the handoff. */
   function decorateLinks(theme, mode) {
     var frag = "t=" + theme + "&m=" + mode;
     var links = document.querySelectorAll('a[href$=".html"], a[href*=".html#"], a[href*=".html?"]');
     for (var i = 0; i < links.length; i++) {
       var a = links[i], href = a.getAttribute("href");
       if (!href || /^(?:https?:)?\/\//i.test(href) || href.indexOf("mailto:") === 0) continue;
+      var hash = href.split("#")[1];
+      if (hash) {
+        var parts = hash.split("&").filter(function (p) { return p && !/^[tm]=[a-z]+$/.test(p); });
+        if (parts.length) continue;              // real anchor: never rewrite it
+      }
       var base = href.split("#")[0];
       a.setAttribute("href", base + "#" + frag);
     }

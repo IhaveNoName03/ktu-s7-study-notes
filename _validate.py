@@ -206,6 +206,9 @@ newer = [f for f in PAGES if os.path.getmtime(f) > idx_mtime]
 if newer:
     audit_fail(f"search-index.json older than {len(newer)} content files")
 records = json.load(open(idx_path, encoding="utf-8"))
+if isinstance(records, dict) and records.get("v") == 2:
+    import build_search_index as _bsi
+    records = _bsi.flatten(records)
 for r in records:
     path, _, anchor = r["u"].partition("#")
     target = os.path.join(ROOT, path)

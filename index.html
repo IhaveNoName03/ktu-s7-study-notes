@@ -94,8 +94,6 @@
   /* Motion layer (reduced-motion safe) */
   .motion .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.3,1);transition-delay:var(--rv-delay,0ms)}
   .motion .rv-in{opacity:1;transform:none}
-  .motion body{transition:opacity .18s ease}
-  .motion body.page-out{opacity:0}
   .motion .cta a{position:relative;overflow:hidden}
   .motion .cta a .ripple{position:absolute;border-radius:50%;background:rgba(224,36,27,.25);transform:scale(0);animation:ripple .6s ease-out;pointer-events:none}
   @keyframes ripple{to{transform:scale(2.6);opacity:0}}
@@ -413,7 +411,7 @@ html.theme-vt .theme-panel{display:none !important}
 
   /* ── Cross-subject deep search ──────────────────────────────────────────
      The card filter only matches the four subject cards. This also searches
-     search-index.json (668 indexed sections and answers across 34 content pages) so a query
+     search-index.json (1466 indexed sections and answers across 34 content pages) so a query
      like "naive bayes" jumps straight to the right section.
      Index is fetched lazily on first keystroke; if it cannot load (file://
      without a server) the card filter still works on its own.            */
@@ -422,7 +420,20 @@ html.theme-vt .theme-panel{display:none !important}
     if(idxState!=='idle') return;
     idxState='loading';
     fetch('search-index.json').then(function(r){return r.json();})
-      .then(function(j){IDX=j; idxState='ready'; run();})
+      .then(function(j){
+        if(j && j.v===2){
+          var L=j.l, D=j.d;
+          var M={ 'ethical-hacking-site':['Ethical Hacking','CCT 401'],
+                  'machine-learning-site':['Machine Learning','CST 413'],
+                  'renewable-energy-site':['Renewable Energy Systems','EET 435'],
+                  'industrial-safety-site':['Industrial Safety Engineering','MCN 401'] };
+          IDX=j.r.map(function(a){
+            var u=L[a[0]], meta=M[u.split('/')[0]]||['',''];
+            return {s:meta[0], c:meta[1], m:'', p:'', u:u, t:D[a[1]], x:a[2]};
+          });
+        } else IDX=j;
+        idxState='ready'; run();
+      })
       .catch(function(){idxState='failed';});
   }
   function esc(s){return String(s).replace(/[&<>"']/g,function(c){
@@ -436,11 +447,18 @@ html.theme-vt .theme-panel{display:none !important}
     return (start?'…':'')+String(s).slice(start,start+220)+(String(s).length>start+220?'…':'');
   }
   function hl(s,terms){
-    var out=esc(s);
-    terms.forEach(function(t){
-      if(t.length<2) return;
-      out=out.replace(new RegExp('('+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi'),'<mark>$1</mark>');
+    var list=(terms||[]).filter(function(t){return t && t.length>=2;}).map(function(t){
+      return t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
     });
+    if(!list.length) return esc(s);
+    var re=new RegExp('('+list.join('|')+')','gi'), out='', last=0, m;
+    while((m=re.exec(s))!==null){
+      if(m.index>last) out+=esc(s.slice(last,m.index));
+      out+='<mark>'+esc(m[0])+'</mark>';
+      last=m.index+m[0].length;
+      if(m[0].length===0) re.lastIndex++;
+    }
+    out+=esc(s.slice(last));
     return out;
   }
   function run(){
@@ -535,14 +553,6 @@ html.theme-vt .theme-panel{display:none !important}
     }
     document.querySelectorAll(".go").forEach(function(btn){
       btn.addEventListener("click",function(e){ if(typeof e.clientX!=="number")return; });
-    });
-    document.querySelectorAll('a[href$=".html"]').forEach(function(link){
-      link.addEventListener("click",function(e){
-        if(e.metaKey||e.ctrlKey||e.shiftKey||e.button!==0)return;
-        var href=link.getAttribute("href"); if(!href||href.charAt(0)==="#")return;
-        e.preventDefault(); document.body.classList.add("page-out");
-        setTimeout(function(){window.location.href=link.href;},170);
-      });
     });
   })();
 </script>

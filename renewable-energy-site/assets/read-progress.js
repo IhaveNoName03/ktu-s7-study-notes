@@ -13,10 +13,20 @@
 
   var KEY = "s7-read";
 
+  var SUBJECTS = ["ethical-hacking-site", "machine-learning-site",
+                  "renewable-energy-site", "industrial-safety-site"];
   function subject() {
     var parts = location.pathname.split("/").filter(Boolean);
-    /* .../<subject-folder>/<page>.html  -> the folder */
-    return parts.length >= 2 ? parts[parts.length - 2] : "root";
+    /* Prefer a known subject folder: works for /folder/, /folder/page.html
+       and GitHub Pages pretty URLs without .html. */
+    for (var i = parts.length - 1; i >= 0; i--) {
+      var p = parts[i].replace(/\.html$/, "");
+      if (SUBJECTS.indexOf(p) > -1) return p;
+    }
+    for (var j = parts.length - 1; j >= 0; j--) {
+      if (!/\.html$/.test(parts[j])) return parts[j];
+    }
+    return "root";
   }
   function page() {
     var f = location.pathname.split("/").pop() || "index.html";
@@ -118,6 +128,8 @@
     chip.textContent = done + " of " + total + " revised";
     host.appendChild(chip);
   }
+
+  window.ReadProgress = { subject: subject, page: page };
 
   function init() { mountToggle(); mountIndex(); }
   if (document.readyState === "loading")
