@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Module 3 · Construction Safety</title>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -10,6 +10,12 @@
 <meta name="theme-color" content="#0E0F12">
 <link rel="stylesheet" href="assets/styles.css">
 <link rel="stylesheet" href="assets/layout.css">
+<style>
+  .eq{display:block;background:var(--ink);color:var(--bg);font-family:"SFMono-Regular",Consolas,monospace;font-size:14px;padding:13px 16px;border-radius:var(--r);margin:12px 0;letter-spacing:.2px;overflow-x:auto}
+  .eq b{color:#ff6a60;font-weight:800}
+  .qbox{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:0 var(--r) var(--r) 0;padding:12px 16px;margin:12px 0;font-size:14.5px;color:var(--ink-2);line-height:1.62}
+  .qbox b{color:var(--ink)}
+</style>
 </head>
 <body>
 
@@ -34,15 +40,12 @@
 <section class="hero">
   <span class="kicker">Module 3 · Industrial Safety Engineering</span>
   <h1>Construction Safety</h1>
-  <p class="lede">Construction safety covers the project <b>construction phase</b> — different from
-  operation/maintenance because civil, mechanical, electrical and storage activities happen <i>simultaneously</i>,
-  raising the chance of accidents. This page covers the stages of a project, hazards by stage, scaffolds &amp;
-  ladders, excavation shoring, and ergonomics. Page 2 covers under-water works, tunneling, blasting, demolition,
-  temporary structures, and the relevant Indian Standards &amp; National Building Code.</p>
+  <p class="lede">Construction safety covers the project construction phase — different from operation/maintenance because civil, mechanical, electrical and storage activities happen simultaneously, raising the chance of accidents. Covers project stages, hazards by stage, scaffolds & ladders, excavation/shoring, underpinning, confined space, ergonomics. Page 2 covers under-water works, tunneling, blasting, demolition, temporary structures, and the relevant Indian Standards & National Building Code.</p>
   <div class="meta-row">
     <span class="chip red">Stages</span>
     <span class="chip">Scaffolds</span>
     <span class="chip">Ergonomics</span>
+    <span class="chip">Confined space</span>
     <span class="chip">Page 2 →</span>
   </div>
 </section>
@@ -52,78 +55,72 @@
   <div class="section">
     <div class="head"><span class="num">01</span><h2>Stages of Project Construction</h2><span class="tag">CO3</span></div>
     <div class="card full">
-      <p>Safety is important at <b>every</b> stage. The sequence:</p>
+      <p>Safety is important at every stage because several activities run at once, raising the probability of accidents compared with steady operation.</p>
       <ol>
-        <li>Civil works</li>
-        <li>Receiving &amp; storage of materials / equipment / spares</li>
-        <li>Erection</li>
-        <li>Testing &amp; commissioning</li>
-        <li>First energizing</li>
-        <li>Trial operations</li>
-        <li>Handing over to operating staff</li>
+        <li><b>Civil works</b> — excavation, foundation, structural work.</li>
+        <li><b>Receiving & storage of materials / equipment / spares</b> — material-handling hazards.</li>
+        <li><b>Erection</b> — working at height, cranes, slings, falling objects.</li>
+        <li><b>Testing & commissioning</b> — energised systems, unexpected start-up.</li>
+        <li><b>First energizing</b> — electrical shock, arc flash.</li>
+        <li><b>Trial operations</b> — operating near live systems.</li>
+        <li><b>Handing over to operating staff</b> — transfer of responsibility, documentation.</li>
       </ol>
-      <p>Because several activities run at once, the probability of accidents is higher than in steady operation.</p>
     </div>
   </div>
 
   <div class="section">
     <div class="head"><span class="num">02</span><h2>Hazards by Stage</h2><span class="tag">Where accidents happen</span></div>
     <div class="card full">
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>Activity</th><th>Typical hazards</th></tr></thead>
-          <tbody>
-            <tr><td><b>Civil works</b></td><td>Pit-falls, falling objects, collapse of structures / excavations / trenches.</td></tr>
-            <tr><td><b>Erection</b></td><td>Falling of persons from heights, failure of cranes / slings / ropes / shackles, falling equipment, fires during welding.</td></tr>
-            <tr><td><b>Storage</b></td><td>Collapse of stacked material, manual-handling injury, struck-by falling objects.</td></tr>
-            <tr><td><b>Testing / First energizing</b></td><td>Electrical shock, arc flash, unexpected start-up, striking overhead/underground services.</td></tr>
-            <tr><td><b>Demolition</b></td><td>Falling from height, demolition debris, hazardous substances released, manual handling.</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <table>
+        <thead><tr><th>Activity</th><th>Typical hazards</th></tr></thead>
+        <tbody>
+          <tr><td><b>Civil works</b></td><td>Pit-falls, falling objects, collapse of structures / excavations / trenches.</td></tr>
+          <tr><td><b>Erection</b></td><td>Falling of persons from heights, failure of cranes / slings / ropes / shackles, falling equipment, fires during welding.</td></tr>
+          <tr><td><b>Storage</b></td><td>Collapse of stacked material, manual-handling injury, struck-by falling objects.</td></tr>
+          <tr><td><b>Testing / First energizing</b></td><td>Electrical shock, arc flash, unexpected start-up, striking overhead/underground services.</td></tr>
+          <tr><td><b>Demolition</b></td><td>Falling from height, demolition debris, hazardous substances released, manual handling.</td></tr>
+        </tbody>
+      </table>
       <div class="def"><b>Common construction injuries:</b> falls from height, being struck by falling objects, trench/excavation collapse, crane/sling failure, and fire/explosion during hot work.</div>
     </div>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">03</span><h2>Scaffolds, Temporary Structures &amp; Ladders</h2><span class="tag">Access safety</span></div>
+    <div class="head"><span class="num">03</span><h2>Scaffolds, Temporary Structures & Ladders</h2><span class="tag">Access safety</span></div>
     <div class="card full">
-      <p>A <b>scaffold</b> is a temporary wooden or metal framework/platform that supports workmen or material
-      during construction, erection, repair or painting. Prefer <b>steel scaffolds</b>; they must be competently
-      erected, inspected, and load-rated.</p>
-      <p><b>Scaffold safety:</b> stable base and foundations, proper bracing, guard-rails and toe-boards on working
-      platforms, secure access, and regular inspection by a competent person. Never overload beyond its rated capacity.</p>
-      <p><b>Scaffold parts (know the names):</b> <i>standards</i> (vertical members), <i>ledgers</i> (horizontal members along the face),
-      <i>putlogs/transoms</i> (horizontal members across the width supporting the plank), <i>planks/boards</i> (the working platform),
-      <i>guard rails</i> and <i>toe boards</i> (edge protection), and <i>couplers</i> (the fittings that join the tubes). A competent
-      person inspects and <b>tags</b> scaffolds (green = safe, red = do not use) before use and after any event that could affect stability.</p>
-      <p><b>Ladders:</b> of good construction, sound material and adequate strength. Do not use a ladder with a
-      defective or missing rung, or one whose rung depends solely on nails/spikes. Secure the ladder (tie top and
-      bottom), maintain a safe pitch (~75° / 1:4), and do not over-reach. Use <b>three-point contact</b> (two hands
-      and one foot, or two feet and one hand) when climbing, and extend the top at least ~1 m above the landing.</p>
-      <div class="def"><b>Excavation areas</b> must be adequately lit for night work, and public sidewalks protected
-      with barriers and warning signs. Prevent trench <b>cave-in</b> by sloping/benching the sides, or by <b>shoring</b>
-      (timber/steel supports) or <b>underpinning</b> when close to existing structures — never stand in an unsupported trench.</div>
+      <p>A <b>scaffold</b> is a temporary wooden or metal framework/platform that supports workmen or material during construction, erection, repair or painting. Prefer <b>steel scaffolds</b>; they must be competently erected, inspected, and load-rated.</p>
+      <p><b>Scaffold safety:</b> stable base and foundations, proper bracing, guard-rails and toe-boards on working platforms, secure access, and regular inspection by a competent person. Never overload beyond its rated capacity.</p>
+      <p><b>Scaffold parts (know the names):</b> <i>standards</i> (vertical members), <i>ledgers</i> (horizontal members along the face), <i>putlogs/transoms</i> (horizontal members across the width supporting the plank), <i>planks/boards</i> (the working platform), <i>guard rails</i> and <i>toe boards</i> (edge protection), and <i>couplers</i> (the fittings that join the tubes). A competent person inspects and <b>tags</b> scaffolds (green = safe, red = do not use) before use and after any event that could affect stability.</p>
+      <p><b>Ladders:</b> of good construction, sound material and adequate strength. Do not use a ladder with a defective or missing rung, or one whose rung depends solely on nails/spikes. Secure the ladder (tie top and bottom), maintain a safe pitch (~75° / 1:4), and do not over-reach. Use <b>three-point contact</b> (two hands and one foot, or two feet and one hand) when climbing, and extend the top at least ~1 m above the landing.</p>
+      <div class="def"><b>Excavation areas</b> must be adequately lit for night work, and public sidewalks protected with barriers and warning signs. Prevent trench <b>cave-in</b> by sloping/benching the sides, or by <b>shoring</b> (timber/steel supports) or <b>underpinning</b> when close to existing structures — never stand in an unsupported trench.</div>
     </div>
   </div>
 
   <div class="section">
     <div class="head"><span class="num">04</span><h2>Ergonomics in Construction</h2><span class="tag">Strain injuries</span></div>
     <div class="card full">
-      <p><b>Ergonomics</b> fits the job/task to the worker to reduce injury risk. An <b>ergonomic hazard</b> is a
-      condition that can lead to a Musculoskeletal Disorder (MSD).</p>
-      <p><b>Cumulative Trauma Disorders (CTDs)</b> / repetitive-strain injuries are soft-tissue injuries from repeated
-      exposure to an ergonomic stressor. CTD types include: <b>tendon disorders</b>, <b>nerve disorders</b> (e.g.
-      carpal tunnel syndrome), <b>neuro-vascular disorders</b>, and <b>sprains and strains</b>. Because almost all work
-      uses the arms and hands, most construction WMSDs affect the hands, wrists, elbows and shoulders.</p>
-      <p><b>Major ergonomic risks in construction:</b> heavy / awkward manual lifting, repetitive hand tool use,
-      prolonged awkward postures (stooping, bending, kneeling, overhead work), vibration from power tools,
-      and hand-intensive work.</p>
-      <div class="def"><b>Control:</b> use mechanical aids (hoists, dollies), train lifting technique, rotate tasks,
-      provide antivibration gloves, and design workstations/tool handles to keep wrists neutral. <b>Safe manual lifting:</b>
-      plan the lift and clear the path; stand close to the load with feet apart; bend the knees (not the back); grip
-      firmly; lift smoothly using the legs; keep the load close to the body; avoid twisting — turn by moving the feet;
-      and get help or use aids for heavy or awkward loads.</div>
+      <p><b>Ergonomics</b> fits the job/task to the worker to reduce injury risk. An <b>ergonomic hazard</b> is a condition that can lead to a Musculoskeletal Disorder (MSD).</p>
+      <p><b>Cumulative Trauma Disorders (CTDs)</b> / repetitive-strain injuries are soft-tissue injuries from repeated exposure to an ergonomic stressor. CTD types include: <b>tendon disorders</b>, <b>nerve disorders</b> (e.g. carpal tunnel syndrome), <b>neuro-vascular disorders</b>, and <b>sprains and strains</b>. Because almost all work uses the arms and hands, most construction WMSDs affect the hands, wrists, elbows and shoulders.</p>
+      <p><b>Major ergonomic risks in construction:</b> heavy / awkward manual lifting, repetitive hand tool use, prolonged awkward postures (stooping, bending, kneeling, overhead work), vibration from power tools, and hand-intensive work.</p>
+      <div class="def"><b>Control:</b> use mechanical aids (hoists, dollies), train lifting technique, rotate tasks, provide antivibration gloves, and design workstations/tool handles to keep wrists neutral. <b>Safe manual lifting:</b> plan the lift and clear the path; stand close to the load with feet apart; bend the knees (not the back); grip firmly; lift smoothly using the legs; keep the load close to the body; avoid twisting — turn by moving the feet; and get help or use aids for heavy or awkward loads.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="head"><span class="num">05</span><h2>Confined Space Entry</h2><span class="tag">High risk</span></div>
+    <div class="card full">
+      <p>A confined space is a fully or partially enclosed space that: is <b>not primarily designed for continuous human occupancy</b>; has <b>limited or restricted entrance/exit</b> that can complicate rescue or evacuation; and <b>risks health and safety</b> due to its design, contents, work activities, or mechanical/process/safety hazards. It need not be small — examples include silos, vats, hoppers, tanks, pits, sewers, pipes, boilers, manholes, digesters, rail tank cars and storage bins; ditches/wells/trenches with limited access also count.</p>
+      <div class="def"><b>Hazards:</b> poor air quality (oxygen deficiency below 19.5% — simple asphyxiants such as argon, nitrogen, carbon monoxide — or enrichment above 23%); toxic gases; fire/explosion (flammable liquids/gases, combustible dust); chemical, process, physical (noise, heat/cold, radiation, electrical, lighting), safety (moving parts, engulfment, falls), biological (bacteria, mould) and traffic hazards.</div>
+      <p><b>Procedure before entry:</b></p>
+      <ul>
+        <li>Confirm the confined-space hazard assessment and control programme has been followed; a trained, experienced person identifies and evaluates all existing and potential hazards, inside and outside.</li>
+        <li><b>Air-quality testing</b> from outside, side-to-side and top-to-bottom, by a trained worker with calibrated remote-probe equipment: oxygen within safe limits, no toxic/flammable atmosphere, ventilation operating. Record results on the Entry Permit. Use continuous monitoring where conditions can change.</li>
+        <li><b>Ventilation:</b> natural ventilation is unreliable — mechanical ventilation (blowers/fans) is usually necessary; ensure clean air throughout, watch for trapped pockets, exhaust away from outside workers, and <b>never substitute oxygen for fresh air</b> (it raises fire/explosion risk).</li>
+        <li><b>Energy isolation:</b> all hazardous energy (electrical, mechanical, hydraulic, pneumatic, chemical, thermal) must be de-energised/isolated and locked out; disconnect pipes physically or bolt isolation blanks (closing valves is not enough); use two blocking valves with a bleed between them.</li>
+        <li><b>Fire/explosion control for hot work:</b> remove all flammables first; keep flammable concentration below 10% of the Lower Explosive Limit and oxygen between 19.5% and 23%; clean/shield combustible coatings; spark-resistant, bonded/grounded tools; no fuel containers inside.</li>
+        <li><b>Permit + stand-by attendant + rescue plan;</b> PPE/respirators, hearing protection as needed; beware that PPE can increase heat and reduce mobility.</li>
+      </ul>
+      <div class="def">Never enter a confined space on assumption — determine if it is one, assess hazards, test and ventilate, isolate energy (LOTO), permit, watch and plan rescue.</div>
     </div>
   </div>
 
@@ -135,7 +132,6 @@
 </div>
 
 <a class="backtop" id="backtop" href="#top" aria-label="Back to top">↑</a>
-<script src="assets/theme-bridge.js"></script>
 <footer class="site">
   <div class="inner">
     <div class="ai-note"><span class="ai-badge">AI</span>Written by an AI agent from the student's notes — verify anything exam-critical against the syllabus or your lecturer.</div>
@@ -143,20 +139,18 @@
     <div><a href="index.html">Home</a> · <a href="papers.html">Papers</a></div>
   </div>
 </footer>
+<script src="assets/theme-bridge.js"></script>
 <script>(function(){try{var B={"swiss":{"light":"#f4f5f7","dark":"#0E0F12","amoled":"#000000"},"catppuccin":{"light":"#eff1f5","dark":"#1e1e2e","amoled":"#000000"},"gruvbox":{"light":"#fbf1c7","dark":"#282828","amoled":"#000000"},"nord":{"light":"#ECEFF4","dark":"#2E3440","amoled":"#000000"},"solarized":{"light":"#fdf6e3","dark":"#002b36","amoled":"#000000"},"tokyo":{"light":"#d5d6db","dark":"#1a1b26","amoled":"#000000"}};var h=location.hash||"";var T=(h.match(/[#&]t=([a-z]+)/)||[])[1];var M=(h.match(/[#&]m=([a-z]+)/)||[])[1];function S(k){try{return sessionStorage.getItem(k)}catch(e){return null}}function L(k){try{return localStorage.getItem(k)}catch(e){return null}}T=T||S("theme-name")||L("theme-name")||(document.cookie.match(/(?:^|; )theme-name=([^;]*)/)||[])[1];M=M||S("theme-mode")||L("theme-mode")||(document.cookie.match(/(?:^|; )theme-mode=([^;]*)/)||[])[1];if((!T||!M)&&window.name&&window.name.indexOf("s7theme:")===0){var o=JSON.parse(window.name.slice(8));T=T||o.t;M=M||o.m;}if(!B[T])T="swiss";if(["light","dark","amoled"].indexOf(M)<0)M=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";try{sessionStorage.setItem("theme-name",T);sessionStorage.setItem("theme-mode",M);localStorage.setItem("theme-name",T);localStorage.setItem("theme-mode",M);}catch(e){}var BGC=B[T][M];var r=document.documentElement;r.style.setProperty("--bg",BGC);r.setAttribute("data-mode",M);r.setAttribute("data-theme",T);r.style.background=BGC;}catch(e){}})();</script>
 <script src="assets/theme-config.js"></script>
 <script src="assets/theme-handler.js"></script>
 <script src="assets/app.js"></script>
 <script src="assets/read-progress.js"></script>
 <script>
-/* Offline support: register the root service worker. No-op on file:// where
-   service workers are unsupported, and on browsers without the API. */
 (function(){
   if(!("serviceWorker" in navigator)) return;
   if(location.protocol==="file:") return;
   var root = location.pathname.replace(/\/[^\/]*$/, "/");
-  /* subject pages sit one level down — walk up to the repo root */
-  if(/\/(ethical-hacking-site|renewable-energy-site|industrial-safety-site|machine-learning-site)\/$/.test(root))
+  if(/(ethical-hacking-site|renewable-energy-site|industrial-safety-site|machine-learning-site)\/$/.test(root))
     root = root.replace(/[^\/]+\/$/, "");
   addEventListener("load", function(){
     navigator.serviceWorker.register(root+"sw.js", {scope:root}).catch(function(){});

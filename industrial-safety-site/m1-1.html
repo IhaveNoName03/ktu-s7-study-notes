@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Module 1 · Safety Introduction</title>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -10,6 +10,12 @@
 <meta name="theme-color" content="#0E0F12">
 <link rel="stylesheet" href="assets/styles.css">
 <link rel="stylesheet" href="assets/layout.css">
+<style>
+  .eq{display:block;background:var(--ink);color:var(--bg);font-family:"SFMono-Regular",Consolas,monospace;font-size:14px;padding:13px 16px;border-radius:var(--r);margin:12px 0;letter-spacing:.2px;overflow-x:auto}
+  .eq b{color:#ff6a60;font-weight:800}
+  .qbox{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:0 var(--r) var(--r) 0;padding:12px 16px;margin:12px 0;font-size:14.5px;color:var(--ink-2);line-height:1.62}
+  .qbox b{color:var(--ink)}
+</style>
 </head>
 <body>
 
@@ -34,115 +40,153 @@
 <section class="hero">
   <span class="kicker">Module 1 · Industrial Safety Engineering</span>
   <h1>Safety Introduction</h1>
-  <p class="lede">Why safety matters and how it pays back in productivity, the core definitions every
-  investigator uses, the major <b>theories of accident causation</b>, and how a safety organization is
-  built — management, supervisors, workers, unions, government, and voluntary agencies — plus the safety
-  policy, safety officer, and safety committee.</p>
+  <p class="lede">Why safety matters and how it pays back in productivity; the core definitions every investigator uses; the major theories of accident causation; how a safety organisation is built — management, supervisors, workers, unions, government and voluntary agencies; plus the safety policy, safety officer, safety committee and accident reporting.</p>
   <div class="meta-row">
     <span class="chip red">Definitions</span>
     <span class="chip">Accident theories</span>
     <span class="chip">Safety org</span>
+    <span class="chip">Safety policy</span>
   </div>
 </section>
 
 <div class="wrap">
 
   <div class="section">
-    <div class="head"><span class="num">01</span><h2>Need for Safety &amp; Safety–Productivity</h2><span class="tag">Why</span></div>
+    <div class="head"><span class="num">01</span><h2>Need for Safety</h2><span class="tag">Why</span></div>
     <div class="card full">
-      <p>Every year millions of occupational / industrial accidents occur, losing production time equal to
-      millions of man-hours and machine-hours. About <b>one-fifth</b> of that loss comes from those actually
-      injured (temporary or permanent disablement); the rest is fellow workers helping the injured and dealing
-      with the damage. Deaths make the loss alarming. The conclusion: identify accident causes and act to control them.</p>
-      <p>There are <b>direct</b> costs (machine downtime, damage to equipment, compensation, legal implications)
-      and <b>indirect</b> costs (idle time of nearby equipment, loss of morale, disruption). Safety measures
-      avoid these and meet a moral responsibility toward workmen.</p>
-      <div class="def"><b>Safety and productivity are linked, not competing.</b> Best-in-class performers achieve
-      higher Overall Equipment Effectiveness, less unscheduled downtime, and less than half the injury rate of
-      average performers. A safe workplace is a productive one — accidents drain time, morale, and money; prevention pays.</div>
+      <p>Every year millions of occupational and industrial accidents occur worldwide, resulting in loss of production time equivalent to millions of man-hours and machine-hours. These accidents cause enormous economic loss to industries and human suffering to workers and their families.</p>
+      <p>Statistics show that about <b>one-fifth</b> of production time is lost by those actually injured due to temporary and permanent disablement. The remaining production time is lost by fellow operators who stop work to help the injured and take care of damage caused by the accident. The loss appears much more alarming when fatal accidents are considered — they result in irreversible loss of life and heavy compensation liabilities.</p>
+      <p>It is therefore essential to identify and examine the causes of industrial accidents and take systematic steps to control them. Many disciplines contribute to safety: <b>industrial engineering</b> (design of efficient workplace, equipment and industrial layout design), <b>psychology</b>, <b>sociology</b>, and <b>medicare science</b>.</p>
+      <div class="def"><b>Why safety is needed:</b> (1) every year millions of occupational/industrial accidents occur; (2) millions of man-hours and machine-hours are lost; (3) one-fifth of lost time is borne by injured workers, the rest by co-workers helping them; (4) death cases make the loss alarming; (5) essential to identify causes and control them.</div>
     </div>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">02</span><h2>Core Definitions</h2><span class="tag">Memorise</span></div>
+    <div class="head"><span class="num">02</span><h2>Safety and Productivity</h2><span class="tag">Objective</span></div>
     <div class="card full">
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
-          <tbody>
-            <tr><td><b>Accident</b></td><td>An unplanned event that results in injury, damage, or loss — one factor in a chain that may lead to harm.</td></tr>
-            <tr><td><b>Injury</b></td><td>Physical harm (temporary or permanent disablement) to a person caused by an accident.</td></tr>
-            <tr><td><b>Unsafe act</b></td><td>A human action that deviates from a safe procedure and creates a hazard (e.g. bypassing a guard, not using PPE).</td></tr>
-            <tr><td><b>Unsafe condition</b></td><td>A physical hazard in the workplace (e.g. unguarded machine, slippery floor, faulty wiring) that can cause an accident.</td></tr>
-            <tr><td><b>Dangerous occurrence</b></td><td>A near-miss / specific dangerous event that did not cause injury but had the potential to (e.g. collapse, explosion, release of toxic gas).</td></tr>
-            <tr><td><b>Reportable accident</b></td><td>An accident that, by statute, must be reported to the enforcing authority (factories / mines act) — typically those causing death, serious injury, or dangerous occurrence.</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="def"><b>Note the chain:</b> an <i>unsafe act</i> or <i>unsafe condition</i> + an <i>accident</i> → an <i>injury</i>. Controlling the first two prevents the rest.</div>
-      <div class="def"><b>Where accidents come from:</b> accident data shows the large majority arise from <b>unsafe acts</b> (~60%) and a further large share from <b>unsafe working conditions</b> (~38%), with the small remainder from environmental and personal factors. So behaviour-based control (training, supervision, PPE discipline) plus fixing physical conditions together address most accidents.</div>
+      <p>Safety and productivity are <b>complementary, not competing</b>. Best-in-class performers achieve higher Overall Equipment Effectiveness (OEE), less unscheduled downtime, and less than half the injury rate of average performers. Top manufacturers discredit the age-old notion that safety and productivity have separate and competitive goals.</p>
+      <p>A productive workplace offers: <b>increased performance</b> (performance and productivity go hand in hand); <b>improved employee engagement</b> (engaged employees are more involved, take on new tasks, aim to be the best); and <b>reduced safety-related downtime</b>. When safety is prioritised, workers feel valued and are more committed, leading to higher productivity.</p>
+      <div class="def"><b>Unsafe environment lowers productivity:</b> accidents drain time, morale and money; prevention pays. Increasing safety in the workplace can significantly boost productivity.</div>
     </div>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">03</span><h2>Theories of Accident Causation</h2><span class="tag">CO1</span></div>
+    <div class="head"><span class="num">03</span><h2>Core Definitions</h2><span class="tag">Memorise</span></div>
     <div class="card full">
-      <p>Accident theories guide investigations — they tell you <i>how far back</i> to look for root causes. The major ones:</p>
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>Theory</th><th>Core idea</th></tr></thead>
-          <tbody>
-            <tr><td><b>1. Domino Theory</b> (H. W. Heinrich)</td><td>An accident is one factor in a sequence — visualize dominoes standing on edge. When one falls, the chain reaction proceeds to an injury. Remove any one domino (e.g. the unsafe act) and the injury is prevented. Foundation: social environment / ancestry → personal fault → unsafe act/condition → accident → injury.</td></tr>
-            <tr><td><b>2. Human-Factors / Epidemiological Theory</b></td><td>An accident is a function of a <i>predisposition</i> (personal/background factors) and a <i>triggering</i> factor (the immediate hazard) — analogous to disease causation. Control either the host (person) or the agent (hazard).</td></tr>
-            <tr><td><b>3. Systems Theory</b></td><td>An accident results from failures in a <i>cause–system</i>, not a single bad actor. Safety is a sub-system of the organization; improve the system (design, procedures, feedback) to prevent accidents.</td></tr>
-            <tr><td><b>4. Energy-Release Theory</b> (W. Haddon)</td><td>Injury occurs when harmful energy is transferred to the body faster than it can be absorbed. Control by preventing the release, blocking the transfer path, or strengthening the target (person).</td></tr>
-            <tr><td><b>5. Combination / Behaviour Theory</b></td><td>Accidents arise from a combination of factors (personal + environmental); behaviour-based safety changes the acts that lead to them.</td></tr>
-          <tr><td><b>6. Accident Iceberg Model</b></td><td>For every major injury there are many minor incidents and near-misses hidden below the surface — like an iceberg. Reducing minor incidents and unsafe acts prevents the major accidents lurking below.</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="def"><b>Why it matters in the exam:</b> Heinrich's Domino and Haddon's Energy-Release are the two most-cited. Be ready to explain "remove a domino" and "control the energy transfer path."</div>
+      <table>
+        <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td><b>Accident</b></td><td>An unplanned, uncontrolled event leading to injury, illness, damage, or loss.</td></tr>
+          <tr><td><b>Injury</b></td><td>Physical harm or damage to a person resulting from an accident (cut, fracture, burn, fatality).</td></tr>
+          <tr><td><b>Unsafe act</b></td><td>A human action that violates safety rules (working without PPE, bypassing guards, horseplay).</td></tr>
+          <tr><td><b>Unsafe condition</b></td><td>A hazardous physical state of workplace/equipment (unguarded floor opening, exposed live wiring, defective tools).</td></tr>
+          <tr><td><b>Dangerous occurrence</b></td><td>A near-miss with potential to cause injury/death/damage but no actual harm (scaffold collapse without injury, gas leak detected before ignition). Reportable under Factories Act-type rules.</td></tr>
+          <tr><td><b>Reportable accident</b></td><td>An accident resulting in death or disablement beyond 48 hours — reportable under the Factories Act.</td></tr>
+        </tbody>
+      </table>
+      <div class="def"><b>The chain:</b> unsafe act/condition → accident → injury. Controlling the first two prevents the rest.</div>
+      <div class="def"><b>Where accidents come from:</b> accident data shows the large majority arise from unsafe acts (~60%) and unsafe working conditions (~38%), with the remainder from environmental and personal factors. Behaviour-based control (training, supervision, PPE discipline) plus fixing physical conditions addresses most accidents.</div>
     </div>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">04</span><h2>Safety Organization</h2><span class="tag">Structure</span></div>
+    <div class="head"><span class="num">04</span><h2>Theories of Accident Causation</h2><span class="tag">CO1</span></div>
     <div class="card full">
-      <p>A safety organization has <b>objectives</b> (prevent accidents, comply with law, promote a safety culture),
-      <b>types</b> (line vs staff safety functions), and <b>functions</b> (inspection, training, investigation, standards).
-      Everyone has a role:</p>
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>Role</th><th>Responsibility in safety</th></tr></thead>
-          <tbody>
-            <tr><td><b>Management</b></td><td>Set policy, provide resources, define accountability, lead by example, review performance. Safety is a line-management responsibility.</td></tr>
-            <tr><td><b>Supervisors</b></td><td>Enforce safe practices on the floor, coach workers, report hazards, investigate near-misses, ensure PPE use.</td></tr>
-            <tr><td><b>Workmen</b></td><td>Follow procedures, use PPE, report unsafe conditions, take part in safety suggestions.</td></tr>
-            <tr><td><b>Unions</b></td><td>Represent worker safety interests, participate in committees, promote safe practices.</td></tr>
-            <tr><td><b>Government</b></td><td>Legislate (Factories/Mines Acts), inspect, enforce, publish standards and codes of practice.</td></tr>
-            <tr><td><b>Voluntary agencies</b></td><td>NGOs / professional bodies (e.g. safety councils) that train, publish guidance, and raise awareness.</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="def"><b>Assignment of duties (who does what):</b> safety responsibility is assigned down the line — the <b>project manager</b> owns overall safety and resources; the <b>site engineer</b> implements safe methods; the <b>safety manager / safety officer</b> plans, inspects, trains and investigates; <b>supervisors</b> enforce on the floor; and <b>workmen</b> follow procedures and report hazards. Each level has a written assignment so accountability is clear.</div>
+      <p>Accident theories guide investigations — they tell you how far back to look for root causes. The major ones:</p>
+      <table>
+        <thead><tr><th>Theory</th><th>Core idea</th></tr></thead>
+        <tbody>
+          <tr><td><b>1. Domino Theory</b> (H. W. Heinrich)</td><td>Accidents occur through a chain of five contributory factors, like falling dominos. Remove any one domino (especially the unsafe act/condition) and the chain breaks. Sequence: ancestry/social environment → fault of person → unsafe act/condition → accident → injury.</td></tr>
+          <tr><td><b>2. Multiple Causation Theory</b></td><td>Modern view: accidents result from many interacting causes (human, mechanical, environmental). No single root cause — a combination of factors aligns to produce the event.</td></tr>
+          <tr><td><b>3. Systems Theory</b></td><td>Accidents result from failures in a cause-system, not a single bad actor. Safety is a sub-system of the organisation; improve design, procedures and feedback to prevent accidents.</td></tr>
+          <tr><td><b>4. Energy-Release Theory</b> (W. Haddon)</td><td>Injury occurs when harmful energy is transferred to the body faster than it can be absorbed. Control by preventing the release, blocking the transfer path, or strengthening the target (person).</td></tr>
+          <tr><td><b>5. Accident Proneness Theory</b></td><td>Some individuals are statistically more accident-involved due to personality traits, attitudes or behavioural patterns.</td></tr>
+          <tr><td><b>6. Swiss Cheese Model</b> (James Reason)</td><td>Multiple layers of defence exist in a system, each with "holes" (weaknesses). An accident occurs when holes in all layers temporarily align — a "trajectory of accident opportunity." Strengthen each layer, reduce holes, add redundancy.</td></tr>
+          <tr><td><b>7. Accident Iceberg Model</b></td><td>For every major injury there are many minor incidents and near-misses hidden below the surface. Reducing minor incidents and unsafe acts prevents the major accidents lurking below.</td></tr>
+        </tbody>
+      </table>
+      <div class="def"><b>Exam focus:</b> Heinrich's Domino and Haddon's Energy-Release are the two most-cited. Be ready to explain "remove a domino" and "control the energy transfer path."</div>
     </div>
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">05</span><h2>Safety Policy, Officer &amp; Committee</h2><span class="tag">Governance</span></div>
+    <div class="head"><span class="num">05</span><h2>Safety Organisation</h2><span class="tag">Structure</span></div>
     <div class="card full">
-      <p><b>Safety policy</b> is the organization's documented commitment — it assigns <b>responsibility and authority</b>
-      for safety, defines procedures (measurement, inspection, correction, investigation), and makes clear that
-      safety is a management function, not an afterthought.</p>
-      <p><b>Safety Officer</b> — responsibilities: develop and implement the safety program, inspect workplaces,
-      investigate accidents, train employees, advise management, and <b>supervise</b> everyone working under them
-      to ensure safe performance. Authority: power to stop unsafe work and to require corrective action.</p>
-      <p><b>Safety committee</b> — a joint body (management + workers) that meets regularly to review safety
-      performance, investigate incidents, and recommend improvements. It typically keeps <b>meeting minutes</b> and an
-      <b>attendance register</b>, and follows up on the actions it assigns.</p>
-      <div class="def"><b>Need / types / advantages:</b> a committee gives safety a permanent forum, surfaces floor-level hazards
-      that management misses, improves communication, and builds shared ownership of safety results. Types range from
-      a statutory plant-level committee to departmental or joint (union–management) committees.</div>
+      <p>Safety organisation defines how safety responsibilities are structured and managed within an industry.</p>
+      <p><b>Objectives:</b> hazard identification, accident prevention, compliance, safety promotion, creating a safe work culture.</p>
+      <p><b>Functions:</b> safety inspections, accident investigation, training, PPE management, safety committee coordination.</p>
+      <table>
+        <thead><tr><th>Type</th><th>Description</th><th>Advantages</th><th>Disadvantages</th></tr></thead>
+        <tbody>
+          <tr><td><b>Line Organisation</b></td><td>Safety responsibility flows directly through line hierarchy (manager → supervisor → worker).</td><td>Clear authority; quick decisions; simple.</td><td>Safety may be diluted by production pressure.</td></tr>
+          <tr><td><b>Staff / Functional Organisation</b></td><td>Dedicated safety officer advises line management but lacks direct command over workers.</td><td>Expert safety focus; not diluted by production targets.</td><td>Indirect enforcement power over workers.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="head"><span class="num">06</span><h2>Roles in Safety</h2><span class="tag">Responsibility</span></div>
+    <div class="card full">
+      <table>
+        <thead><tr><th>Role</th><th>Responsibility</th></tr></thead>
+        <tbody>
+          <tr><td><b>Management</b></td><td>Issues safety policy, provides resources, ensures legal compliance (Factories Act), leads by example, reviews safety performance.</td></tr>
+          <tr><td><b>Supervisors</b></td><td>Enforce SOPs and PPE use; conduct tool-box talks; correct hazards immediately; train workers; investigate minor incidents; ensure only authorised personnel operate hazardous equipment.</td></tr>
+          <tr><td><b>Workmen</b></td><td>Follow safety rules; use PPE correctly; report hazards/near-misses; keep work area clean; cooperate with safety programmes.</td></tr>
+          <tr><td><b>Unions</b></td><td>Represent workers' safety concerns; participate in safety committees/inspections; promote safety awareness and training.</td></tr>
+          <tr><td><b>Government</b></td><td>Enacts laws (Factories Act), appoints inspectors, sets standards, enforces penalties for non-compliance.</td></tr>
+          <tr><td><b>Voluntary agencies</b></td><td>Develop and publish safety standards, codes and guidelines; conduct safety training/workshops/certification; carry out safety audits and awareness campaigns; recognise organisations with good safety performance (e.g. National Safety Council).</td></tr>
+        </tbody>
+      </table>
+      <div class="def"><b>Assignment of duties:</b> safety responsibility flows down the line — project manager owns overall safety and resources; site engineer implements safe methods; safety officer plans/inspects/trains/investigates; supervisors enforce on the floor; workmen follow procedures and report hazards. Each level has a written assignment so accountability is clear.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="head"><span class="num">07</span><h2>Safety Policy</h2><span class="tag">Governance</span></div>
+    <div class="card full">
+      <p>A <b>safety policy</b> is a written statement by top management declaring its commitment to workplace safety, setting safety objectives, and defining the organisation, responsibilities and arrangements for implementing safety. It is the foundation of the safety management system.</p>
+      <table>
+        <thead><tr><th>Section</th><th>Content</th></tr></thead>
+        <tbody>
+          <tr><td><b>Statement of intent</b></td><td>Management's commitment to safety.</td></tr>
+          <tr><td><b>Organisation</b></td><td>Roles, responsibilities, safety officer/committee structure.</td></tr>
+          <tr><td><b>Arrangements</b></td><td>Procedures for training, inspections, PPE, emergency response, accident reporting.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="head"><span class="num">08</span><h2>Safety Officer & Safety Committee</h2><span class="tag">Governance</span></div>
+    <div class="card full">
+      <h4>Safety Officer</h4>
+      <ul>
+        <li>Advises management on safety policies and legal compliance (Factories Act).</li>
+        <li>Conducts safety inspections and audits; identifies unsafe acts/conditions.</li>
+        <li>Investigates accidents and near-misses; prepares reports; recommends corrective action.</li>
+        <li>Plans and delivers safety training and induction for new workers.</li>
+        <li>Ensures proper use and maintenance of PPE.</li>
+        <li>Coordinates the safety committee and tool-box talks.</li>
+        <li>Maintains safety records, statistics, and injury/illness logs.</li>
+        <li>Liaises with government inspectors and voluntary safety agencies.</li>
+      </ul>
+      <h4>Safety Committee</h4>
+      <ul>
+        <li><b>Need:</b> institutionalises safety; gives workers a voice; ensures regular hazard review.</li>
+        <li><b>Types:</b> plant-level committee (single factory/unit); departmental committee (specific department/shift); joint management-worker committee (equal representation from both sides).</li>
+        <li><b>Functions:</b> review accidents; inspect workplace; recommend corrective action; promote safety awareness; review safety rules; bridge management and workers.</li>
+        <li><b>Advantages:</b> continuous shared responsibility, better communication, systematic hazard control.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="head"><span class="num">09</span><h2>Reporting of Accidents & Dangerous Occurrences</h2><span class="tag">Compliance</span></div>
+    <div class="card full">
+      <p>Accidents resulting in death or disablement beyond 48 hours are reportable under the Factories Act. Dangerous occurrences (near-misses with serious potential) are also reportable because they reveal serious hazards that must be investigated and controlled before they cause actual harm.</p>
+      <p>Reports feed into safety statistics, frequency/incidence rates, and corrective-action programmes.</p>
     </div>
   </div>
 
@@ -154,7 +198,6 @@
 </div>
 
 <a class="backtop" id="backtop" href="#top" aria-label="Back to top">↑</a>
-<script src="assets/theme-bridge.js"></script>
 <footer class="site">
   <div class="inner">
     <div class="ai-note"><span class="ai-badge">AI</span>Written by an AI agent from the student's notes — verify anything exam-critical against the syllabus or your lecturer.</div>
@@ -162,20 +205,18 @@
     <div><a href="index.html">Home</a> · <a href="papers.html">Papers</a></div>
   </div>
 </footer>
+<script src="assets/theme-bridge.js"></script>
 <script>(function(){try{var B={"swiss":{"light":"#f4f5f7","dark":"#0E0F12","amoled":"#000000"},"catppuccin":{"light":"#eff1f5","dark":"#1e1e2e","amoled":"#000000"},"gruvbox":{"light":"#fbf1c7","dark":"#282828","amoled":"#000000"},"nord":{"light":"#ECEFF4","dark":"#2E3440","amoled":"#000000"},"solarized":{"light":"#fdf6e3","dark":"#002b36","amoled":"#000000"},"tokyo":{"light":"#d5d6db","dark":"#1a1b26","amoled":"#000000"}};var h=location.hash||"";var T=(h.match(/[#&]t=([a-z]+)/)||[])[1];var M=(h.match(/[#&]m=([a-z]+)/)||[])[1];function S(k){try{return sessionStorage.getItem(k)}catch(e){return null}}function L(k){try{return localStorage.getItem(k)}catch(e){return null}}T=T||S("theme-name")||L("theme-name")||(document.cookie.match(/(?:^|; )theme-name=([^;]*)/)||[])[1];M=M||S("theme-mode")||L("theme-mode")||(document.cookie.match(/(?:^|; )theme-mode=([^;]*)/)||[])[1];if((!T||!M)&&window.name&&window.name.indexOf("s7theme:")===0){var o=JSON.parse(window.name.slice(8));T=T||o.t;M=M||o.m;}if(!B[T])T="swiss";if(["light","dark","amoled"].indexOf(M)<0)M=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";try{sessionStorage.setItem("theme-name",T);sessionStorage.setItem("theme-mode",M);localStorage.setItem("theme-name",T);localStorage.setItem("theme-mode",M);}catch(e){}var BGC=B[T][M];var r=document.documentElement;r.style.setProperty("--bg",BGC);r.setAttribute("data-mode",M);r.setAttribute("data-theme",T);r.style.background=BGC;}catch(e){}})();</script>
 <script src="assets/theme-config.js"></script>
 <script src="assets/theme-handler.js"></script>
 <script src="assets/app.js"></script>
 <script src="assets/read-progress.js"></script>
 <script>
-/* Offline support: register the root service worker. No-op on file:// where
-   service workers are unsupported, and on browsers without the API. */
 (function(){
   if(!("serviceWorker" in navigator)) return;
   if(location.protocol==="file:") return;
   var root = location.pathname.replace(/\/[^\/]*$/, "/");
-  /* subject pages sit one level down — walk up to the repo root */
-  if(/\/(ethical-hacking-site|renewable-energy-site|industrial-safety-site|machine-learning-site)\/$/.test(root))
+  if(/(ethical-hacking-site|renewable-energy-site|industrial-safety-site|machine-learning-site)\/$/.test(root))
     root = root.replace(/[^\/]+\/$/, "");
   addEventListener("load", function(){
     navigator.serviceWorker.register(root+"sw.js", {scope:root}).catch(function(){});
