@@ -24,11 +24,20 @@
   --accent-ink:#b01a13;
   --accent-soft:#fdecea;/* faint red tint for hovers */
   --blue:var(--accent-ink, var(--accent, #0b5fd6)); /* link colour follows the active palette */
-  --maxw:1180px;
+  --maxw: min(94vw, 1180px);
   --r:8px;
   --shadow-sm:0 1px 2px rgba(17,20,24,.08), 0 2px 6px rgba(17,20,24,.10);
   --shadow-md:0 6px 16px rgba(17,20,24,.14);
   --shadow-lg:0 14px 38px rgba(17,20,24,.18);
+}
+@media (min-width: 1200px){
+  :root{ --maxw: min(90vw, 1550px); }
+}
+@media (min-width: 1600px){
+  :root{ --maxw: min(88vw, 1700px); }
+}
+@media (min-width: 1920px){
+  :root{ --maxw: min(85vw, 1760px); }
 }
 
 *{box-sizing:border-box}
@@ -142,7 +151,7 @@ a:hover{text-decoration:none}
   font-weight:800;letter-spacing:-.6px;line-height:1.06;
 }
 .hero .lede{
-  max-width:760px;margin:16px auto 0;color:var(--ink-2);font-size:17px;line-height:1.65;
+  max-width:min(90vw, 900px);margin:16px auto 0;color:var(--ink-2);font-size:17px;line-height:1.65;
 }
 .meta-row{
   max-width:var(--maxw);margin:24px auto 0;display:flex;gap:8px;flex-wrap:wrap;
@@ -156,6 +165,9 @@ a:hover{text-decoration:none}
 
 /* ---------- Layout ---------- */
 .wrap{max-width:var(--maxw);margin:0 auto;padding:40px 20px 64px}
+/* keep body text at a readable measure even when the container is wide */
+.card p,.lede,.def,.note,.qbox p,.ans p{ max-width: 72ch; }
+
 
 .section{margin:0 0 52px}
 .head{
@@ -433,7 +445,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
   display:flex;align-items:center;gap:10px;flex-wrap:wrap;
 }
 .qsearch{
-  flex:1 1 260px;max-width:420px;padding:11px 14px;border:1px solid var(--line);
+  flex:1 1 260px;max-width:min(90vw, 620px);padding:11px 14px;border:1px solid var(--line);
   border-radius:var(--r);font-size:15px;background:var(--paper);color:var(--ink);
   box-shadow:var(--shadow-sm);
 }
