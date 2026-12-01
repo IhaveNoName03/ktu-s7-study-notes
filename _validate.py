@@ -39,6 +39,8 @@ def check_file(path):
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 html_files = sorted(glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True))
+# Exclude node_modules and other non-site directories
+html_files = [f for f in html_files if "node_modules" not in f]
 
 print("=== TAG-STACK / WELL-FORMEDNESS ===")
 all_ok = True
