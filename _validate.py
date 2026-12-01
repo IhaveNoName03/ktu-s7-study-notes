@@ -251,6 +251,14 @@ for sub, st in stats.items():
     if f"<span>{st['pages']} pages</span>" not in s:
         audit_fail(f"{sub}: index page count disagrees with stats.json")
 
+# 6b. README counts must match stats.json
+readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
+readme_normalized = readme.replace(",", "").replace("/", " ")
+if f"{stats['total_content_pages']} content pages" not in readme_normalized.lower():
+    audit_fail(f"README count missing/stale: {stats['total_content_pages']} Content Pages")
+if f"{stats['search_records']} indexed sections" not in readme_normalized.lower():
+    audit_fail(f"README count missing/stale: {stats['search_records']} indexed sections")
+
 # 7. service worker page list
 sw = open(os.path.join(ROOT, "sw.js"), encoding="utf-8").read()
 block = re.search(r"const PAGES = \{(.*?)\};", sw, re.S)
@@ -269,6 +277,17 @@ else:
         for name in cached:
             if not os.path.exists(os.path.join(d, name + ".html")):
                 audit_fail(f"sw.js PAGES lists non-existent {sub}/{name}.html")
+
+# 7b. Root assets must be in sw.js precache list (buildList function)
+sw_full = open(os.path.join(ROOT, "sw.js"), encoding="utf-8").read()
+sw_cached = set()
+for m in re.finditer(r'"([\w./?=-]+)"', sw_full):
+    sw_cached.add(m.group(1))
+for required in ["./assets/styles.css", "./assets/theme-config.js", "./assets/theme-handler.js", "./assets/theme-bridge.js"]:
+    # Check with or without query params
+    found = any(r == required or r.startswith(required + "?") for r in sw_cached)
+    if not found:
+        audit_fail(f"sw.js PAGES missing required root asset: {required}")
 
 # 8. search index freshness and anchors
 idx_path = os.path.join(ROOT, "search-index.json")

@@ -159,7 +159,7 @@ def build_index(root=BASE):
                     block = doc[hm.start():end]
                     qh = re.search(r'<h3 class="q-title">(.*?)</h3>', block, re.S)
                     if not qh:
-                        qh = re.search(r'<span class="qtext">(.*?)</span>', block, re.S)
+                        qh = re.search(r'<(?:span|div) class="qtext">(.*?)</(?:span|div)>', block, re.S)
                     title = strip(qh.group(1)) if qh else hm.group(1)
                     add(subject, code, module, page_title,
                         base_url + "#" + hm.group(1), title, strip(block))

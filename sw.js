@@ -68,6 +68,7 @@ function buildList() {
   const out = ["./", "./index.html", "./offline.html", "./manifest.json",
                "./favicon.svg", "./icon-192.png", "./icon-512.png",
                "./search-index.json",
+               "./assets/styles.css",
                "./assets/theme-config.js",
                "./assets/theme-handler.js", "./assets/theme-bridge.js", "./assets/editorial.css?v=53"];
   for (const s of SUBJECTS) {
