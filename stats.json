@@ -9,7 +9,7 @@
     "label": "Machine Learning",
     "pages": 8,
     "modules": 5,
-    "answers": 60
+    "answers": 59
   },
   "renewable-energy-site": {
     "label": "Renewable Energy Systems",
@@ -25,5 +25,5 @@
   },
   "total_content_pages": 34,
   "total_modules": 20,
-  "search_records": 1466
+  "search_records": 1491
 }
