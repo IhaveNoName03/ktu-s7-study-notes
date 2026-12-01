@@ -44,6 +44,16 @@
     </nav>
   </div>
 </header>
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><span aria-current="page">Machine Learning</span></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><a href="exam-guide.html" aria-current="page">Exam Guide</a></li>
+  </ol>
+</nav>
 <main id="main">
 
 <section class="hero">
@@ -83,13 +93,13 @@
     <div class="head"><span class="num">02</span><h2 id="sec-1">How to Answer by Marks</h2><span class="tag">3-mark vs 14-mark</span></div>
     <div class="stack">
       <div class="card">
-        <h3><span class="idx">3 marks</span>Part A — short answers</h3>
+        <h3 id="sec-3-0"><span class="idx">3 marks</span>Part A — short answers</h3>
         <p>Three marks means <b>three distinct points</b>, or a crisp definition + one-line explanation + tiny example. Aim for 4–6 lines.</p>
         <div class="def" style="margin-top:8px"><b>What gets the marks:</b> a correct definition, the key idea stated in one sentence, and one concrete detail (a formula, a property, an example). Do not pad — the marker wants to see you know it, not that you can write about it. For "state", "define", "differentiate", "specify" — give exactly what is asked.</div>
         <div class="def" style="margin-top:6px"><b>Typical 3-mark commands:</b> define, state, differentiate, mention, illustrate (with a one-line example), specify, compare (briefly).</div>
       </div>
       <div class="card">
-        <h3><span class="idx">14 marks</span>Part B — full answers</h3>
+        <h3 id="sec-3-1"><span class="idx">14 marks</span>Part B — full answers</h3>
         <p>Fourteen marks is a <b>structured</b> answer: step-by-step derivation or walkthrough, diagrams where the question asks for "illustrate" or "draw", tables for comparisons, and clearly labelled sub-answers (a, b, c).</p>
         <div class="def" style="margin-top:8px"><b>What gets the marks:</b> the marker looks for <b>steps shown</b> (especially in computation questions), <b>correct final answers</b>, <b>diagrams</b> where asked, <b>comparison tables</b> for "differentiate/compare" questions, and <b>justification</b> for "why"/"discuss" parts. Show your work — even if the final number is wrong, clear steps earn partial marks.</div>
         <div class="def" style="margin-top:6px"><b>Typical 14-mark commands:</b> explain, describe, derive, illustrate, find, compute, apply, compare (in depth), discuss, develop a classifier (case study).</div>
@@ -180,7 +190,7 @@
     <div class="head"><span class="num">05</span><h2 id="sec-4">Practical Exam Tips</h2><span class="tag">What the marker rewards</span></div>
     <div class="stack">
       <div class="card">
-        <h3><span class="idx">Do</span></h3>
+        <h3 id="sec-3-2"><span class="idx">Do</span></h3>
         <ul>
           <li><b>Write the formula first</b> in any computation question, then plug numbers. Marks often go to the formula even if the arithmetic slips.</li>
           <li><b>Show each step</b> in MLE/MAP and k-means and ID3 — the marker awards partial credit per step.</li>
@@ -191,7 +201,7 @@
         </ul>
       </div>
       <div class="card">
-        <h3><span class="idx">Don't</span></h3>
+        <h3 id="sec-3-3"><span class="idx">Don't</span></h3>
         <ul>
           <li><b>Don't leave any Part A blank</b> — 3 marks is the easiest mark on the paper; even a correct definition gets 1–2.</li>
           <li><b>Don't pick a Part B question you can't finish</b> over one you can — the "easiest full question per module" strategy beats the "coolest topic" strategy.</li>
@@ -303,7 +313,7 @@ Q19 TP=620 FP=180 FN=380 TN=8820 → acc 0.944, precision 0.775, recall 0.62, FP
 </ul>
 
 <div class="card full" style="margin-top:34px">
-  <h3>Back to the question bank</h3>
+  <h3 id="sec-3-4">Back to the question bank</h3>
   <p><a href="question-bank.html">← Existing CCT401/CST413 question bank and topic notes</a> · <a href="solved-papers.html">All newly added solved papers</a></p>
 </div>
 </div>
@@ -313,7 +323,7 @@ Q19 TP=620 FP=180 FN=380 TN=8820 → acc 0.944, precision 0.775, recall 0.62, FP
   <p>Every one of the following derivations has appeared in some form in the CST413 papers. The examiner awards marks for the <em>steps</em>, not just the final boxed result: write the objective, differentiate, set to zero, solve, and check the sign of the second derivative (or the inequality that defines the optimum). Work through these until each is automatic.</p>
 
   <div class="card full">
-    <h3>7.1 &nbsp;Maximum Likelihood and MAP — the master derivation</h3>
+    <h3 id="sec-3-5">7.1 &nbsp;Maximum Likelihood and MAP — the master derivation</h3>
     <p><strong>Set-up.</strong> We have independent observations x₁,…,xₙ from a distribution with density or pmf p(x | θ) indexed by an unknown parameter θ. The joint probability of the sample, viewed as a function of θ with the data fixed, is the <em>likelihood</em> L(θ) = ∏ᵢ p(xᵢ | θ). Because a product of many small densities underflows, and because log is monotonic, we maximise the log-likelihood ℓ(θ) = log L(θ) = Σᵢ log p(xᵢ | θ) instead; the maximiser is identical.</p>
     <div class="formula">Step 1  L(θ) = ∏_{i=1..n} p(xᵢ | θ)
 Step 2  ℓ(θ) = Σ_{i=1..n} log p(xᵢ | θ)
@@ -328,7 +338,7 @@ Differentiate: (1/σ²)Σ(xᵢ−µ) − (1/β²)(µ−ν) = 0
   </div>
 
   <div class="card full">
-    <h3>7.2 &nbsp;Least squares and the normal equations</h3>
+    <h3 id="sec-3-6">7.2 &nbsp;Least squares and the normal equations</h3>
     <p><strong>Objective.</strong> Fit ŷ = β₀ + β₁x by minimising the residual sum of squares S(β₀,β₁) = Σᵢ(yᵢ − β₀ − β₁xᵢ)². This is a convex quadratic, so setting both partial derivatives to zero gives a global minimum.</p>
     <div class="formula">∂S/∂β₀ = −2Σ(yᵢ − β₀ − β₁xᵢ) = 0  ⇒  Σy = nβ₀ + β₁Σx
 ∂S/∂β₁ = −2Σxᵢ(yᵢ − β₀ − β₁xᵢ) = 0 ⇒  Σxy = β₀Σx + β₁Σx²
@@ -339,7 +349,7 @@ b₀ = ȳ − b₁x̄</div>
   </div>
 
   <div class="card full">
-    <h3>7.3 &nbsp;Information gain and the ID3 split</h3>
+    <h3 id="sec-3-7">7.3 &nbsp;Information gain and the ID3 split</h3>
     <p><strong>Entropy.</strong> For a target with class probabilities p_c, the impurity of a set S is H(S) = −Σ_c p_c log₂ p_c, measured in bits. A pure node has H = 0; a balanced binary split has H = 1 bit. <strong>Splitting.</strong> If attribute A partitions S into subsets Sᵥ, the expected entropy after splitting is Σᵥ(|Sᵥ|/|S|)H(Sᵥ), and the reduction in uncertainty is</p>
     <div class="formula">Gain(A) = H(S) − Σᵥ (|Sᵥ|/|S|) H(Sᵥ)
 H(Sᵥ) = −Σ_c p(c|Sᵥ) log₂ p(c|Sᵥ)</div>
@@ -348,7 +358,7 @@ H(Sᵥ) = −Σ_c p(c|Sᵥ) log₂ p(c|Sᵥ)</div>
   </div>
 
   <div class="card full">
-    <h3>7.4 &nbsp;SVM margin and the kernel trick</h3>
+    <h3 id="sec-3-8">7.4 &nbsp;SVM margin and the kernel trick</h3>
     <p><strong>Geometry.</strong> A separating hyperplane is w·x + b = 0. The perpendicular distance from a point x to it is |w·x + b|/‖w‖. Because scaling (w,b) does not move the hyperplane, we may fix the functional margin to 1, requiring yᵢ(w·xᵢ + b) ≥ 1 for every labelled point. The closest points then sit at signed distance ±1/‖w‖ from the plane, so the total margin is <strong>2/‖w‖</strong>. Maximising this margin is the same as minimising ½‖w‖² subject to those inequalities — a convex quadratic program.</p>
     <div class="formula">Primal (hard): min ½‖w‖²   s.t.  yᵢ(w·xᵢ + b) ≥ 1
 Lagrangian:   L = ½‖w‖² − Σαᵢ[yᵢ(w·xᵢ+b) − 1],  αᵢ ≥ 0
@@ -360,7 +370,7 @@ Decision:  sign(Σαᵢ yᵢ K(xᵢ,x) + b)</div>
   </div>
 
   <div class="card full">
-    <h3>7.5 &nbsp;K-means: why the centre is the mean</h3>
+    <h3 id="sec-3-9">7.5 &nbsp;K-means: why the centre is the mean</h3>
     <p><strong>Objective.</strong> K-means minimises the within-cluster sum of squares J = Σₖ Σ_{x∈Cₖ} ‖x − μₖ‖² by alternating two steps: assign each point to the cluster with the nearest centre, then update each centre. <strong>The update derivation</strong> (the part examiners want) differentiates the cost for one cluster with assignments held fixed:</p>
     <div class="formula">Jₖ = Σ_{x∈Cₖ} ‖x − μₖ‖²
 ∂Jₖ/∂μₖ = −2 Σ_{x∈Cₖ} (x − μₖ) = 0
@@ -370,7 +380,7 @@ Decision:  sign(Σαᵢ yᵢ K(xᵢ,x) + b)</div>
   </div>
 
   <div class="card full">
-    <h3>7.6 &nbsp;PCA: eigenvectors of the covariance matrix</h3>
+    <h3 id="sec-3-10">7.6 &nbsp;PCA: eigenvectors of the covariance matrix</h3>
     <p><strong>Goal.</strong> Find the direction v (unit length) along which the centred data vary most. Let Z be the data matrix after subtracting each feature's mean, so the covariance matrix is S = ZᵀZ/(n−1), symmetric and positive semi-definite. The variance of the projection onto unit vector v is Var(Zv) = vᵀSv.</p>
     <div class="formula">Maximise  vᵀSv   subject to  vᵀv = 1
 Lagrangian:  L = vᵀSv − λ(vᵀv − 1)
@@ -382,7 +392,7 @@ Projection onto k components:  Y = Z W,  W = [v₁ … vₖ]</div>
   </div>
 
   <div class="card full">
-    <h3>7.7 &nbsp;ROC and AUC: from a confusion matrix to a curve</h3>
+    <h3 id="sec-3-11">7.7 &nbsp;ROC and AUC: from a confusion matrix to a curve</h3>
     <p><strong>Start with the confusion matrix.</strong> For a binary decision at a fixed threshold: TPR (sensitivity, recall) = TP/(TP+FN), FPR = FP/(FP+TN), precision = TP/(TP+FP), accuracy = (TP+TN)/N, F1 = 2·precision·recall/(precision+recall). ROC space puts FPR on the x-axis and TPR on the y-axis; sweeping the classifier's threshold from strict to lax traces the ROC curve.</p>
     <div class="formula">Perfect prediction      (FPR, TPR) = (0, 1)
 Always positive         (1, 1)   — all positives caught, all negatives wrong
@@ -398,19 +408,19 @@ Mann–Whitney: AUC = [R₊ − n₊(n₊+1)/2] / (n₊ n₋)</div>
 <div class="section">
   <div class="head"><span class="num">08</span><h2 id="sec-15">Exam-Day Execution: Templates, Timing and Traps</h2><span class="tag">Mark maximiser</span></div>
   <div class="card full">
-    <h3>8.1 &nbsp;A 3-hour plan that actually fits</h3>
+    <h3 id="sec-3-12">8.1 &nbsp;A 3-hour plan that actually fits</h3>
     <p><strong>First 15 minutes — scan and allocate.</strong> Read the whole paper once. Circle the ten Part A questions you can answer immediately and, for each of the five modules in Part B, tick the option you would rather attempt. Write a rough time budget in the margin: roughly 15–18 minutes for all of Part A (about 90 seconds per 3-mark question) and about 25 minutes per chosen Part B question, leaving 15–20 minutes at the end for checking computations and adding missed points. <strong>Part A is cheapest marks on the paper</strong> — three marks for a definition and one line of explanation — so never leave one blank. If you are stuck, write the definition and the formula you do know; partial credit is awarded for correct fragments.</p>
     <p><strong>Middle 150 minutes — Part B, one module at a time.</strong> Start each full question with a one-sentence statement of the principle, then the formula, then the substitution, then the numeric result with units where applicable, then a one-line interpretation. Examiners mark on a scheme that awards points for each of those stages, so a clean layout turns partial understanding into marks. Draw the requested diagram (neuron network, dendrogram, ROC space, decision tree, cluster plot) early — diagrams earn points on their own and remind you what the question is about. Where a question says 'both options' or asks for an OR pair, answer both; in these papers the second option is often the easier one.</p>
     <p><strong>Final 15 minutes — verify, don't rewrite.</strong> Recompute every numerical answer once using a different route: check a slope from the deviation formula against the Σ form, check a covariance matrix is symmetric with a positive diagonal, check a probability lies in [0,1], check that an entropy is in bits and is non-negative, and check that a distance is non-negative. Verify that information gained equals parent entropy minus the weighted child entropies and never exceeds the parent entropy. A single arithmetic slip can cost an entire sub-part, and these checks take seconds.</p>
   </div>
   <div class="card full">
-    <h3>8.2 &nbsp;Answer templates worth memorising</h3>
+    <h3 id="sec-3-13">8.2 &nbsp;Answer templates worth memorising</h3>
     <p><strong>Three-mark template.</strong> Line 1: definition in one sentence with the key technical word (e.g. 'maximum likelihood chooses the parameter that makes the observed sample most probable'). Line 2: the formula or the mechanism, written correctly with symbols defined. Line 3: one concrete detail — a number, a property, a named algorithm or a one-line example. That is three distinct marks in three lines; rambling past six lines rarely earns more.</p>
     <p><strong>Fourteen-mark template.</strong> (i) Restate the given data in a table or list and state the assumption you are making (i.i.d. sampling, known variance, Manhattan rather than Euclidean, and so on). (ii) State the governing formula or objective. (iii) Show the derivation or substitution step by step with at least one intermediate value. (iv) Box or underline the final number and give it to four decimal places when the paper does. (v) Add one sentence of interpretation or a common-mistake warning. (vi) If the question has a (b) part, repeat the structure. <strong>Assumptions earn marks:</strong> saying 'using the sample covariance, dividing by n−1' or 'with the geometric support starting at 1' protects you if the examiner expected the other convention.</p>
     <p><strong>Compare/contrast template.</strong> Draw a two-column table with rows for: task, output, loss or objective, metric, and one example. Then add one sentence stating the relationship between the two (for example, logistic regression is a classifier despite its name, and MAP reduces to MLE with a flat prior). A labelled table is faster to write and easier for a marker to award points against than prose.</p>
   </div>
   <div class="card full">
-    <h3>8.3 &nbsp;The recurring traps, collected</h3>
+    <h3 id="sec-3-14">8.3 &nbsp;The recurring traps, collected</h3>
     <ul>
       <li><strong>MLE:</strong> differentiate the log-likelihood, not the product; the exponential rate is 1/x̄ while the Poisson mean is x̄; check the second derivative.</li>
       <li><strong>MAP:</strong> add the log-prior; Gaussian prior means L2/ridge, Laplace means L1/lasso; MAP tends to MLE as N grows.</li>
@@ -424,7 +434,7 @@ Mann–Whitney: AUC = [R₊ − n₊(n₊+1)/2] / (n₊ n₋)</div>
     </ul>
   </div>
   <div class="card full">
-    <h3>8.4 &nbsp;Two-minute recall drill</h3>
+    <h3 id="sec-3-15">8.4 &nbsp;Two-minute recall drill</h3>
     <p>Without looking at the tables above, write down: the sigmoid of 0.84 (0.6985); the MLE of a Bernoulli parameter (k/n); the exponential MLE (1/x̄); the Manhattan, Euclidean and Chebyshev formulas; the least-squares slope formula; the entropy formula; the SVM margin (2/‖w‖); the k-means update (mean for L2, median for L1); the PCA eigen equation Sv = λv; and the precision, recall and accuracy formulas. Then check them against Sections 3 and 7. If you can reproduce all ten in under two minutes, the computational half of the paper is largely decided before you enter the hall. <strong>Final advice:</strong> the papers repeat the same core computations in different wrappers — the topic index and 'which numericals recur' table in <a href="solved-papers.html">Solved Papers</a> show exactly which ones. Practise those, and spend the remaining revision time on precise definitions for Part A.</p>
   </div>
 </div>

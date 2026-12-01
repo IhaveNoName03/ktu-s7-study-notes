@@ -57,6 +57,16 @@
     </nav>
   </div>
 </header>
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><span aria-current="page">Machine Learning</span></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><a href="module-4.html" aria-current="page">Clustering, EM &amp; Dimensionality Reduction</a></li>
+  </ol>
+</nav>
 <main id="main">
 
 <section class="hero">
@@ -78,14 +88,14 @@
 
       <div class="stack" style="margin-top:12px">
         <div class="card">
-          <h3><span class="idx">|x − y|<sub>1</sub></span>Manhattan distance</h3>
+          <h3 id="sec-3-0"><span class="idx">|x − y|<sub>1</sub></span>Manhattan distance</h3>
           <p>Also called <b>L1 distance</b> or <b>city-block distance</b>. For two points <b>a = (x₁, y₁)</b> and <b>b = (x₂, y₂)</b> it is</p>
           <p class="eq">\[D(a,b) = |x_2-x_1| + |y_2-y_1|\]</p>
           <p>It measures distance along a grid — like walking city blocks. It is <b>robust to outliers</b> because it does not square the coordinate differences, so a single large
           coordinate difference does not dominate.</p>
         </div>
         <div class="card">
-          <h3><span class="idx">|x − y|<sub>2</sub></span>Euclidean distance</h3>
+          <h3 id="sec-3-1"><span class="idx">|x − y|<sub>2</sub></span>Euclidean distance</h3>
           <p>The straight-line distance — the <b>L2 norm</b>. For <b>a = (x₁, y₁)</b> and <b>b = (x₂, y₂)</b>:</p>
           <p class="eq">\[D(a,b) = \sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}\]</p>
           <p>This is the most common default. It is sensitive to large differences (because of the square) and to the <b>scale</b> of each feature, so features are often normalised
@@ -95,12 +105,12 @@
 
       <div class="stack" style="margin-top:12px">
         <div class="card">
-          <h3><span class="idx">(Σ |xᵢ − yᵢ|<sup>p</sup>)<sup>1/p</sup></span>Minkowski distance</h3>
+          <h3 id="sec-3-2"><span class="idx">(Σ |xᵢ − yᵢ|<sup>p</sup>)<sup>1/p</sup></span>Minkowski distance</h3>
           <p>A family that includes Manhattan (p=1) and Euclidean (p=2) as special cases. For general <b>p</b>:</p>
           <p class="eq">\[D_p(a,b)=\Bigl(\sum_i|x_i-y_i|^{p}\Bigr)^{1/p}\]</p>
         </div>
         <div class="card">
-          <h3><span class="idx">cosine similarity</span></h3>
+          <h3 id="sec-3-3"><span class="idx">cosine similarity</span></h3>
           <p>Measures the <b>angle</b> between two vectors rather than their absolute distance. For vectors <b>x</b> and <b>y</b>:</p>
           <p class="eq">\[\cos\theta = \frac{x\cdot y}{\lVert x\rVert\cdot\lVert y\rVert}\]</p>
           <p>Two vectors pointing the same direction have cosine similarity 1 even if they are far apart in magnitude. This is useful when <b>magnitude is not important</b> — e.g.
@@ -123,14 +133,14 @@
       <p>Two broad families appear in this syllabus:</p>
       <div class="stack" style="margin-top:10px">
         <div class="card">
-          <h3><span class="idx">HAC</span>Hierarchical Agglomerative Clustering</h3>
+          <h3 id="sec-3-4"><span class="idx">HAC</span>Hierarchical Agglomerative Clustering</h3>
           <p>Builds a <b>hierarchy</b> of clusters, bottom-up. Each point starts as its own cluster; the two closest clusters are merged repeatedly until one cluster remains (or until a
           desired number is reached). The result can be drawn as a <b>dendrogram</b> — a tree showing the merge sequence and at what distance each merge happened.</p>
           <p class="def" style="margin-top:6px">"Agglomerative" = bottom-up (merge). "Divisive" = top-down (split), less common. HAC does not need the number of clusters <b>k</b> up front — you
           can cut the dendrogram at any level to get a clustering.</p>
         </div>
         <div class="card">
-          <h3><span class="idx">k-means</span>Partitional (k-means) Clustering</h3>
+          <h3 id="sec-3-5"><span class="idx">k-means</span>Partitional (k-means) Clustering</h3>
           <p>Divides the data into exactly <b>k</b> clusters in <b>one level</b> (no hierarchy). It is iterative: start with k initial centroids, assign each point to the nearest centroid,
           recompute each centroid as the mean of its assigned points, repeat until stable.</p>
           <p class="def" style="margin-top:6px">Fast and simple, but you must choose <b>k</b> in advance, the result depends on the initial centroids, and it tends to find <b>spherical</b> clusters
@@ -148,19 +158,19 @@
 
       <div class="stack" style="margin-top:12px">
         <div class="card">
-          <h3><span class="idx">Single</span>Single linkage</h3>
+          <h3 id="sec-3-6"><span class="idx">Single</span>Single linkage</h3>
           <p>The distance between two clusters is the <b>minimum</b> distance between any point in one and any point in the other.</p>
           <p class="def" style="margin-top:6px"><b>Strength:</b> can find clusters of <b>arbitrary shape</b> — clusters can be chained together by a thin path of close points.</p>
           <p class="def" style="margin-top:4px"><b>Weakness:</b> sensitive to noise and outliers (a single stray point can bridge two clusters), and can produce long, straggly clusters.</p>
         </div>
         <div class="card">
-          <h3><span class="idx">Complete</span>Complete linkage</h3>
+          <h3 id="sec-3-7"><span class="idx">Complete</span>Complete linkage</h3>
           <p>The distance between two clusters is the <b>maximum</b> distance between any point in one and any point in the other.</p>
           <p class="def" style="margin-top:6px"><b>Strength:</b> tends to produce <b>compact, tight</b> clusters — the merge distance is the worst-case distance, so clusters stay close together.</p>
           <p class="def" style="margin-top:4px"><b>Weakness:</b> can be sensitive to outliers; may split natural large clusters.</p>
         </div>
         <div class="card">
-          <h3><span class="idx">Average</span>Average linkage</h3>
+          <h3 id="sec-3-8"><span class="idx">Average</span>Average linkage</h3>
           <p>The distance between two clusters is the <b>average</b> of all pairwise distances between their points.</p>
           <p class="def" style="margin-top:6px"><b>Strength:</b> a compromise between single and complete — less sensitive to outliers than single, less rigid than complete.</p>
           <p class="def" style="margin-top:4px"><b>Weakness:</b> more computation than single (all pairwise distances), but generally a robust, balanced choice.</p>
@@ -179,7 +189,7 @@
       cluster) and the assignment of points to the nearest centroid.</p>
       <div class="stack" style="margin-top:12px">
         <div class="card">
-          <h3><span class="idx">Algorithm</span>The k-means steps</h3>
+          <h3 id="sec-3-9"><span class="idx">Algorithm</span>The k-means steps</h3>
           <ol>
             <li><b>Choose k initial centroids</b> — often by picking k points that are far apart (a better start than random).</li>
             <li><b>Assign</b> each point to the cluster whose centroid is nearest (by the chosen distance measure).</li>
@@ -190,7 +200,7 @@
           Since this value can only decrease and is bounded below by zero, the algorithm must eventually stop.</div>
         </div>
         <div class="card">
-          <h3><span class="idx">Tip</span>Choosing initial centroids</h3>
+          <h3 id="sec-3-10"><span class="idx">Tip</span>Choosing initial centroids</h3>
           <p>A poor start can lead to a bad local optimum. A good heuristic: pick the first centroid randomly, then pick each next centroid as the point <b>farthest</b> from the already-chosen
           centroids. This spreads the initial centres out and usually leads to a better final clustering.</p>
           <div class="def" style="margin-top:8px"><b>Tip from the syllabus model paper:</b> "Try using initial cluster centers as far apart as possible" — this is exactly the far-apart initialisation heuristic.</div>
@@ -228,12 +238,12 @@
 
       <div class="stack" style="margin-top:12px">
         <div class="card">
-          <h3><span class="idx">E-step</span>Expectation</h3>
+          <h3 id="sec-3-11"><span class="idx">E-step</span>Expectation</h3>
           <p>Given the current guess of the model parameters (the means, covariances, and mixing weights of the Gaussians), compute the <b>probability</b> (responsibility) that each point
           belongs to each cluster. This is the "expected" cluster membership, given what we currently believe about the model.</p>
         </div>
         <div class="card">
-          <h3><span class="idx">M-step</span>Maximisation</h3>
+          <h3 id="sec-3-12"><span class="idx">M-step</span>Maximisation</h3>
           <p>Given the responsibilities from the E-step, <b>re-estimate</b> the model parameters — update the means, covariances, and mixing weights to maximise the likelihood of the data
           under the current soft assignments. This is the "maximisation" of the expected complete-data log-likelihood.</p>
         </div>
@@ -259,14 +269,14 @@
 
       <div class="stack" style="margin-top:12px">
         <div class="card">
-          <h3><span class="idx">What PCA does</span></h3>
+          <h3 id="sec-3-13"><span class="idx">What PCA does</span></h3>
           <p>PCA finds the directions (principal components) in which the data varies the most, and projects the data onto those directions. The <b>first principal component</b> is the direction of
           <b>largest variance</b>; the second is the direction of largest variance <b>orthogonal</b> to the first; and so on.</p>
           <div class="def" style="margin-top:8px"><b>Which eigenvalue indicates the direction of largest variance?</b> The <b>largest</b> eigenvalue. Each principal component has an associated eigenvalue that
           measures how much variance that component captures. The component with the largest eigenvalue is the first principal component — the direction along which the data is most spread out.</div>
         </div>
         <div class="card">
-          <h3><span class="idx">How to use it</span></h3>
+          <h3 id="sec-3-14"><span class="idx">How to use it</span></h3>
           <p>(1) Standardise the features (so scale does not dominate). (2) Compute the covariance matrix of the data. (3) Find its <b>eigenvalues and eigenvectors</b>. (4) Sort components by
           eigenvalue, largest first. (5) Keep the top k components and project the data onto them. The kept components are your reduced-dimension representation.</p>
           <div class="def" style="margin-top:8px"><b>Why it helps:</b> reduces storage and computation, removes redundant/correlated features, can reduce overfitting, and lets you visualise high-dimensional data
@@ -334,7 +344,7 @@
       <div class="formula">\[\text{Minkowski }p=3:\;(3^{3}+4^{3})^{1/3}=(27+64)^{1/3}=91^{1/3}\approx 4.498\]</div>
       <div class="formula">\[\text{Cosine: }\frac{a\cdot b}{\lVert a\rVert\lVert b\rVert}=\frac{1\cdot4+2\cdot6}{\sqrt{5}\,\sqrt{52}}=\frac{16}{16.125}=0.9923\]</div>
       <p>As p increases, Minkowski distance is increasingly dominated by the largest coordinate difference; as p → ∞ it becomes the Chebyshev (max) distance. Cosine similarity ignores magnitude: scaling a by 10 leaves 0.9923 unchanged, whereas Euclidean distance becomes 50. That is precisely why cosine is used for document vectors — a long document is not automatically more similar than a short one — and Euclidean for dense normalised embeddings where magnitude carries information.</p>
-      <h3>Why scaling changes the clustering</h3>
+      <h3 id="sec-3-15">Why scaling changes the clustering</h3>
       <p>Suppose feature 1 is height in metres (range 1.5–2.0) and feature 2 is annual income in rupees (range 150,000–2,000,000). Euclidean distance is dominated by income; the height feature effectively disappears. Standardising each feature to z = (x − μ)/σ gives every feature unit variance and a fair contribution. An <i>un-normalised</i> k-means on such data is essentially clustering on income alone — a concrete answer to "what assumptions does k-means make?".</p>
       <div class="def"><b>Rule of thumb for exam answers:</b> Euclidean for compact, spherical clusters of comparable scale; Manhattan when outliers should not dominate; cosine for direction-based data (text, normalised embeddings); Minkowski when you want a tunable family. State the reason in one sentence — "cosine is invariant to magnitude, which matters for term-frequency vectors" — rather than just naming the metric.</div>
     </div>
@@ -375,7 +385,7 @@ finish: one cluster containing all five points</code></pre>
     <div class="head"><span class="num">12</span><h2 id="sec-11">K-Means — Objective, Worked Iterations and Failure Modes</h2><span class="tag">Partitional clustering</span></div>
     <div class="card full">
       <p>K-means alternates two steps that both decrease the same objective: the within-cluster sum of squares J = Σₖ Σ<sub>x∈Cₖ</sub> ‖x − μₖ‖². Assignment reduces J for fixed centroids; the update μₖ = mean(Cₖ) is the exact minimiser of Σ<sub>x∈Cₖ</sub> ‖x − μ‖² for fixed assignments (differentiate and set to zero). Since J ≥ 0 and decreases monotonically, the algorithm must converge — but to a <i>local</i> optimum.</p>
-      <h3>Worked run</h3>
+      <h3 id="sec-3-16">Worked run</h3>
       <p>Points {1, 2, 4, 8, 9, 10}, k = 2, initial centroids μ₁ = 2, μ₂ = 9.</p>
       <pre><code>assign:  -&gt; 2 : {1,2,4} (distances 1,0,2)
         -&gt; 9 : {8,9,10} (distances 1,0,1)
@@ -396,7 +406,7 @@ J = (1-2.333)^2 + (2-2.333)^2 + (4-2.333)^2 + (8-9)^2 + 0 + (10-9)^2
       <p>A Gaussian Mixture Model assumes each datum came from one of K normal components with mean μₖ, covariance Σₖ and mixing weight πₖ. The density is p(x) = Σₖ πₖ N(x | μₖ, Σₖ). The difficulty is that the component label zᵢ of each point is unobserved (a latent variable), so the log-likelihood log Πᵢ Σₖ πₖ N(xᵢ | μₖ, Σₖ) has a sum inside a log and cannot be maximised directly. EM handles this by treating the missing labels as parameters to be estimated in the E-step and then re-estimating the model in the M-step.</p>
       <div class="formula">\[\text{E-step: }\quad \gamma(z_{ik})=P(z_i=k\mid x_i,\theta)=\frac{\pi_k\,\mathcal N(x_i\mid\mu_k,\Sigma_k)}{\sum_{j=1}^{K}\pi_j\,\mathcal N(x_i\mid\mu_j,\Sigma_j)}\]</div>
       <div class="formula">\[\text{M-step: }\quad N_k=\sum_i\gamma_{ik},\qquad \pi_k=\frac{N_k}{n},\qquad \mu_k=\frac{\sum_i\gamma_{ik}x_i}{N_k},\qquad \Sigma_k=\frac{\sum_i\gamma_{ik}(x_i-\mu_k)(x_i-\mu_k)^T}{N_k}\]</div>
-      <h3>Two iterations with four data points</h3>
+      <h3 id="sec-3-17">Two iterations with four data points</h3>
       <p>Data x = {0.0, 0.1, 5.0, 5.1}, K = 2, initial μ = (0, 5), σ = 1 for both components and π = (0.5, 0.5). At x = 0.0 the likelihood under component 1 is N(0 | 0, 1) = 0.3989 while under component 2 it is N(0 | 5, 1) = 1.49 × 10⁻⁶, so γ(z₁₁) ≈ 1.0. Similarly γ ≈ 1.0 for x = 0.1 and γ ≈ 0 for the two points near 5. The M-step then gives N₁ = 2, N₂ = 2, π = (0.5, 0.5), μ₁ = (0.0 + 0.1)/2 = <b>0.05</b> and μ₂ = (5.0 + 5.1)/2 = <b>5.05</b>. The second E-step gives the same responsibilities (even more confidently) and the algorithm has converged. Soft clustering differs from hard k-means when points are ambiguous: a point at x = 2.5 would receive γ ≈ 0.5 for each component and would contribute half of itself to each mean — something k-means cannot express.</p>
       <div class="def"><b>Why EM always improves the likelihood:</b> Jensen's inequality applied to log Σₖ πₖ N(xᵢ | θₖ) produces a lower bound that equals the true log-likelihood at the current parameters. The E-step constructs this bound (it is tight at the current θ); the M-step maximises it. Therefore log L(θ<sup>(t+1)</sup>) ≥ log L(θ<sup>(t)</sup>). Because the likelihood is bounded above, EM converges — to a <b>local</b> maximum, not necessarily the global one. Multiple random restarts and choosing the run with the highest final likelihood are standard.</div>
       <div class="def"><b>EM vs k-means:</b> k-means assigns each point hard to one cluster and uses Euclidean distance to a mean; EM assigns soft responsibilities and uses a full probabilistic density with covariance. If all covariances are forced equal and spherical (Σₖ = σ²I) and responsibilities are hardened to 0/1, EM reduces essentially to k-means. So k-means is the limiting special case — a useful unifying statement for exams.</div>
@@ -407,7 +417,7 @@ J = (1-2.333)^2 + (2-2.333)^2 + (4-2.333)^2 + (8-9)^2 + 0 + (10-9)^2
     <div class="head"><span class="num">14</span><h2 id="sec-13">Principal Component Analysis — Full Eigen-Decomposition of a 2-D Dataset</h2><span class="tag">Dimensionality reduction</span></div>
     <div class="card full">
       <p>PCA finds orthogonal directions of maximum variance. For centred data X (each column has mean zero), the covariance matrix is S = XᵀX/(n − 1). Its eigenvectors vⱼ (ordered by eigenvalue λⱼ) are the principal components, and the coordinates in the new basis are Z = XV. The fraction of total variance retained by the first k components is Σⱼ≤ₖλⱼ / Σⱼλⱼ.</p>
-      <h3>Worked 2-D example</h3>
+      <h3 id="sec-3-18">Worked 2-D example</h3>
       <p>Four points: (1, 2), (2, 1), (3, 4), (4, 3). The mean is (2.5, 2.5); centred points are (−1.5, −0.5), (−0.5, −1.5), (0.5, 1.5), (1.5, 0.5). Using the 1/n convention for simplicity,</p>
       <div class="formula">\[S=\frac{1}{4}\sum_i x_i^{c}(x_i^{c})^{T}=\begin{bmatrix}1.25&amp;0.75\\0.75&amp;1.25\end{bmatrix}\]</div>
       <p>Solve det(S − λI) = (1.25 − λ)² − 0.5625 = 0, giving λ = 1.25 ± 0.75, so λ₁ = <b>2.0</b> and λ₂ = <b>0.5</b>. For λ₁ = 2, (S − 2I)v = 0 gives −0.75v₁ + 0.75v₂ = 0 → v₁ = v₂, so v₁ = (1, 1)/√2 = (0.7071, 0.7071). For λ₂ = 0.5 the eigenvector is (1, −1)/√2. The first component explains 2/(2 + 0.5) = <b>80%</b> of the variance; the second only 20%.</p>
@@ -458,7 +468,7 @@ J = (1-2.333)^2 + (2-2.333)^2 + (4-2.333)^2 + (8-9)^2 + 0 + (10-9)^2
       <p>Because clustering is unsupervised, we cannot score it against labels. Internal validation asks whether clusters are compact (points close to their own centroid) and well separated (far from other clusters). The elbow method plots J(k) and looks for the bend; the silhouette coefficient is more quantitative. For point i, let a(i) be its mean distance to other points in its own cluster and b(i) the mean distance to the nearest other cluster; then</p>
       <div class="formula">\[s(i)=\frac{b(i)-a(i)}{\max\{a(i),b(i)\}},\qquad \overline{s}=\frac{1}{n}\sum_i s(i)\]</div>
       <p>s near +1 means well clustered, near 0 means on a boundary, negative means probably assigned to the wrong cluster. Sweep k and choose the value with the largest mean silhouette.</p>
-      <h3>Worked one-point calculation</h3>
+      <h3 id="sec-3-19">Worked one-point calculation</h3>
       <p>One-dimensional points clustered as C₁ = {1, 2, 3} and C₂ = {8, 9, 10}. For point x = 2, a = (|2−1| + |2−3|)/2 = (1 + 1)/2 = 1. The nearest other cluster's mean distance is b = (|2−8| + |2−9| + |2−10|)/3 = (6 + 7 + 8)/3 = 7. So s = (7 − 1)/max(1, 7) = 6/7 ≈ <b>0.857</b> — a well-clustered point. If the two clusters were {1,2,3} and {4,5,6}, b = (2+3+4)/3 = 3 and s = (3−1)/3 = 0.667, still positive but weaker. A point exactly between two clusters would have a ≈ b and s ≈ 0.</p>
       <div class="def"><b>External validation when labels exist:</b> homogeneity/completeness, adjusted Rand index (chance-corrected pair-counting agreement) and normalised mutual information compare cluster assignments with known classes. Never use these to choose k during an unsupervised task — they require the very labels you do not have; they are only for post-hoc evaluation in a benchmark.</div>
     </div>
@@ -508,9 +518,9 @@ J = (1-2.333)^2 + (2-2.333)^2 + (4-2.333)^2 + (8-9)^2 + 0 + (10-9)^2
       <p>Both GMM/EM and PCA require choosing a model order: the number of mixture components K or the number of principal components k. Cross-validation is awkward for unsupervised learning because there are no labels to predict; instead we use information criteria or variance-based heuristics.</p>
       <div class="formula">\[\mathrm{AIC}=2p-2\ln \hat L,\qquad \mathrm{BIC}=p\ln n-2\ln \hat L\]</div>
       <p>Here p is the number of free parameters and L̂ the maximised likelihood. Both penalise complexity; BIC's penalty grows with log n and is consistent (it selects the true model as n → ∞ under regularity conditions), while AIC targets predictive accuracy.</p>
-      <h3>Worked GMM selection</h3>
+      <h3 id="sec-3-20">Worked GMM selection</h3>
       <p>Suppose fitting K = 1, 2, 3 one-dimensional Gaussians to n = 200 points gives log-likelihoods −412, −355 and −350. Each component has a mean and a variance (2 parameters) plus one mixing weight that sums to one (K − 1 free), so p = 3K − 1. Then BIC(1) = 2·ln200 + 824 = 10.6 + 824 = 834.6; BIC(2) = 5·ln200 + 710 = 26.5 + 710 = 736.5; BIC(3) = 8·ln200 + 700 = 42.4 + 700 = 742.4. The minimum is at K = 2 — the third component improves the fit by only 5 log-units while costing 3·ln200 ≈ 15.9. Without the penalty one would wrongly take K = 3.</p>
-      <h3>Worked PCA elbow</h3>
+      <h3 id="sec-3-21">Worked PCA elbow</h3>
       <p>For a dataset the first six eigenvalues are 8.1, 3.4, 0.9, 0.4, 0.2 and 0.1, summing to <b>13.1</b>. The cumulative variance retained is 8.1/13.1 = 61.8% after one component, (8.1 + 3.4)/13.1 = 87.8% after two, and (8.1 + 3.4 + 0.9)/13.1 = 94.7% after three, reaching 97.7% at four. To hit a 95% target we keep four components, or three if 94.7% is accepted as close enough. The scree plot drops steeply for the first two eigenvalues and flattens afterwards, suggesting an elbow around k = 2 or 3; the exact cutoff depends on the application's tolerance for information loss.</p>
       <div class="def"><b>Why the penalty works:</b> adding parameters always increases the likelihood, even on pure noise, because the model can memorise sampling fluctuations. BIC charges p·ln n for that freedom, so an added component must buy a likelihood improvement larger than the charge. This is the same philosophy as Ridge/Lasso in supervised learning (Module 2) and pruning in decision trees (Module 2): prefer the simplest model that explains the data adequately — Occam's razor made quantitative.</div>
       <div class="def"><b>Exam writing tip:</b> for "how many clusters/components?", mention three routes — domain knowledge, an internal index (silhouette / elbow / BIC), and stability across resamples — and state that the answer is a modelling decision rather than a fact handed down by the data. That nuance typically earns the top band.</div>

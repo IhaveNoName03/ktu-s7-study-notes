@@ -35,10 +35,11 @@ a phone bookmark, or GitHub Pages, online or offline.
 stubs. There are **34 content pages**, **4 subject indexes**, **1 home page** and
 **36 redirect stubs** (75 HTML files total). The v2 subjects use `module-1.html` …
 `module-5.html`, `exam-guide.html`, `question-bank.html` and `solved-papers.html`;
-the old short URLs still redirect so saved links keep working. RES and ISE have not
-been migrated and do not have an Exam Guide or a separate Solved Papers page.
+the old short URLs still redirect so saved links keep working. All four subjects
+now have Exam Guide / Exam Techniques and Question Bank pages (Solved Papers exists
+for Ethical Hacking and Machine Learning).
 
-**4 subjects · 20 modules · 34 content pages · 668 indexed sections/answers ·
+**4 subjects · 20 modules · 34 content pages · 1,518 indexed sections/answers ·
 0 external dependencies.**
 
 ---
@@ -47,9 +48,9 @@ been migrated and do not have an Exam Guide or a separate Solved Papers page.
 
 | | |
 |---|---|
-| **Offline** | Service worker precaches 38 HTML pages plus assets — works with no signal, not just from a local folder |
-| **Themes** | 6 palettes × light / dark / AMOLED, animated radial switch, persists across every page |
-| **Search** | One box over 668 generated records (full section text + one record per question), deep-linked and highlighted |
+| **Offline** | Service worker precaches 71 HTML pages plus assets — works with no signal, not just from a local server |
+| **Themes** | 8 palettes × light / dark / AMOLED, animated radial switch, persists across every page |
+| **Search** | One box over 1,518 generated records (full section text + one record per question), deep-linked and highlighted |
 | **Maths** | 58 equation blocks in true KaTeX display style |
 | **Mobile** | Verified 375–768 px, zero overflow; installable to the home screen |
 | **Print** | Dedicated stylesheet — chrome stripped, answers expanded, no mid-equation breaks |
@@ -59,7 +60,7 @@ been migrated and do not have an Exam Guide or a separate Solved Papers page.
 **No dependencies, no network calls.** No CDN, no remote fonts, no analytics, no
 telemetry. KaTeX is vendored locally. Double-click `index.html` and it runs off the disk.
 
-**Themes.** Swiss Red, Catppuccin, Gruvbox, Tokyo Night, Nord, Solarized — each in
+**Themes.** Swiss Red, Catppuccin, Gruvbox, Tokyo Night, Nord, Solarized, Slate Blue, Graphite Teal — each in
 light / dark / AMOLED, from one dropdown. The choice follows you across pages *and*
 subjects, persisted through a three-tier store (`localStorage` + cookie + a URL-fragment
 bridge) because Chrome isolates storage per file on `file://`. Applied before first
@@ -97,20 +98,21 @@ only the four subject cards are filtered.
 ├── favicon.svg, icon-192.png, icon-512.png
 ├── site.json                   # single source of truth: version, CSS query, nav labels
 ├── stats.json                  # generated: page/module/answer/search counts
-├── search-index.json           # generated: 668 records, full section text + questions
+├── search-index.json           # generated: 1,518 records, full section text + questions
 ├── build_search_index.py       # regenerates search-index.json
 ├── build_stats.py              # regenerates stats.json and injects counts into pages
 ├── sync_meta.py                # pushes site.json version/CSS query into sw.js + pages
 ├── sync_shared.py              # copies/checks canonical theme scripts into subjects
-├── fix_nav.py                  # regenerates nav + pager from site.json
-├── _validate.py                # HTML well-formedness + 11 audit regression checks
+├── _validate.py                # HTML well-formedness + audit regression checks
+├── scripts/                    # one-off maintenance scripts (moved out of root)
+│   └── fix_nav.py, fix_*.py, add_heading_ids.py, repair_main.py
 ├── .github/workflows/validate.yml
 ├── assets/                     # canonical theme + read-progress scripts
 │
-├── ethical-hacking-site/       # CCT 401 — v2
-├── machine-learning-site/      # CST 413 — v2
-├── renewable-energy-site/      # EET 435 — legacy layout
-└── industrial-safety-site/     # MCN 401 — legacy layout
+├── ethical-hacking-site/       # CCT 401
+├── machine-learning-site/      # CST 413
+├── renewable-energy-site/      # EET 435
+└── industrial-safety-site/     # MCN 401
 ```
 
 Each subject folder is **fully self-contained** — its own `assets/styles.css`,

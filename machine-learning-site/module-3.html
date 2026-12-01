@@ -59,6 +59,16 @@
     </nav>
   </div>
 </header>
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><span aria-current="page">Machine Learning</span></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><a href="module-3.html" aria-current="page">Perceptron, MLP, Backpropagation &amp; Support Vector Machines</a></li>
+  </ol>
+</nav>
 <main id="main">
 
 <section class="hero">
@@ -81,7 +91,7 @@
 
       <div class="stack" style="margin-top:12px">
         <div class="card">
-          <h3><span class="idx">Structure</span></h3>
+          <h3 id="sec-3-0"><span class="idx">Structure</span></h3>
           <p>A perceptron has <b>n</b> inputs <b>x₁ … xₙ</b>, each with a weight <b>w₁ … wₙ</b>, a <b>bias</b> <b>b</b>, and an output. The net input is</p>
           <p class="eq">\[z = w_1x_1 + w_2x_2 + \dots + w_nx_n + b\]</p>
           <p>The output is a step (threshold) function of <b>z</b>:</p>
@@ -89,13 +99,13 @@
           <div class="def" style="margin-top:8px"><b>Intuition:</b> each weight says how important its input is; the bias is a threshold adjuster. The perceptron fires when the weighted evidence for "1" is strong enough.</div>
         </div>
         <div class="card">
-          <h3><span class="idx">Decision boundary</span></h3>
+          <h3 id="sec-3-1"><span class="idx">Decision boundary</span></h3>
           <p>Because the output is decided by <b>w·x + b ≥ 0</b>, the perceptron separates the input space with a <b>linear</b> boundary — a line (in 2-D), a plane (in 3-D), a hyperplane (in higher dimensions).</p>
           <div class="def" style="margin-top:8px"><b>Key limitation:</b> a single perceptron can only learn <b>linearly separable</b> problems. It cannot learn XOR, for example. This limitation is what motivated multilayer networks and, later, SVMs.</div>
         </div>
       </div>
 
-      <h3>Perceptron Learning</h3>
+      <h3 id="sec-3-2">Perceptron Learning</h3>
       <p>The perceptron learns by <b>correcting its mistakes</b>. For each training example, if the perceptron's prediction is wrong, the weights are updated in the direction that would have made the correct prediction. The rule is simple and incremental — one pass over the data at a time, repeated until no mistakes remain (if the data is linearly separable).</p>
       <p class="eq">\[w_j \leftarrow w_j + \eta\,(\text{target}-\text{output})\,x_j,\qquad b\leftarrow b+\eta\,(\text{target}-\text{output})\] &nbsp;&nbsp; , &nbsp;&nbsp; b ← b + η · (target − output)</p>
       <div class="def"><b>How to read the rule:</b> if the target is 1 and the perceptron output 0 (missed a positive), the error <b>(target − output)</b> is +1, so each weight moves toward the input values — making it more likely to fire next time. If the target is 0 and output is 1 (false alarm), the error is −1, so weights move away from the inputs — making it less likely to fire. The <b>learning rate η</b> controls the step size.</div>
@@ -115,12 +125,12 @@
 
       <div class="stack" style="margin-top:12px">
         <div class="card">
-          <h3><span class="idx">Architecture</span></h3>
+          <h3 id="sec-3-3"><span class="idx">Architecture</span></h3>
           <p>Each neuron in a hidden or output layer receives inputs from <b>all</b> neurons in the previous layer. A network with <b>L</b> layers has weights connecting each layer to the next. The first layer holds the raw inputs; the last layer produces the output (one neuron per class for classification, one or more for regression).</p>
           <div class="def" style="margin-top:8px"><b>Why "feedforward":</b> there are no cycles — connections go only forward from one layer to the next. This is what makes backpropagation (the training algorithm) a clean, layer-by-layer computation.</div>
         </div>
         <div class="card">
-          <h3><span class="idx">Universal approximation</span></h3>
+          <h3 id="sec-3-4"><span class="idx">Universal approximation</span></h3>
           <p>A network with at least one hidden layer and a non-linear activation can approximate <b>any</b> continuous function to arbitrary accuracy, given enough hidden neurons. This is the theoretical reason multilayer networks are so powerful — they are not limited to linear boundaries the way a single perceptron is.</p>
           <div class="def" style="margin-top:8px"><b>The catch:</b> "enough hidden neurons" can be a lot, and training such a network is non-trivial — which is where <b>backpropagation</b> comes in.</div>
         </div>
@@ -205,21 +215,21 @@
 
       <div class="stack" style="margin-top:8px">
         <div class="card">
-          <h3><span class="idx">Sigmoid</span></h3>
+          <h3 id="sec-3-5"><span class="idx">Sigmoid</span></h3>
           <p>Smooth and differentiable everywhere — nice for gradient-based learning. But it <b>saturates</b>: for large positive z it approaches 1, for large negative z it approaches 0, and in both cases the gradient is near zero. This <b>vanishing gradient</b> slows learning deep in a network.</p>
         </div>
         <div class="card">
-          <h3><span class="idx">Tanh</span></h3>
+          <h3 id="sec-3-6"><span class="idx">Tanh</span></h3>
           <p>Like sigmoid but <b>zero-centred</b> (mean of outputs near 0), so the 다음 layer receives inputs centred around zero — this tends to make optimisation easier than with sigmoid, whose outputs are all positive. Still saturates at the extremes.</p>
         </div>
       </div>
       <div class="stack" style="margin-top:10px">
         <div class="card">
-          <h3><span class="idx">ReLU</span></h3>
+          <h3 id="sec-3-7"><span class="idx">ReLU</span></h3>
           <p>The most popular activation today. For z &gt; 0 it is just the identity (f(z)=z), so the gradient is 1 — no vanishing gradient for positive signals. It is <b>sparse</b> (many neurons output exactly 0), and very cheap to compute.</p>
         </div>
         <div class="card">
-          <h3><span class="idx">ReLU — the downside</span></h3>
+          <h3 id="sec-3-8"><span class="idx">ReLU — the downside</span></h3>
           <p>A "dead ReLU" is a neuron that, due to its weights, always receives z ≤ 0 — it outputs 0 forever and never updates (gradient is 0 on the negative side). Also, ReLU is not smooth at z=0 (the derivative jumps), though in practice this rarely matters.</p>
         </div>
       </div>
@@ -236,7 +246,7 @@
 
       <div class="def"><b>The basic idea (CO3, Part B Q16a — 10 marks):</b> backpropagation is gradient descent applied to a network, where the gradient of the error with respect to each weight is computed efficiently by the <b>chain rule</b> of calculus, working backward from the output layer to the input layer. For each weight, we compute how the total error changes if we nudge that weight — and step the weight in the opposite direction. The "backward" part is the chain-rule pass: the error at a neuron is the weighted sum of the errors at the neurons it feeds into, multiplied by the derivative of its activation.</div>
 
-      <h3>The algorithm in words</h3>
+      <h3 id="sec-3-9">The algorithm in words</h3>
       <ol>
         <li><b>Forward pass:</b> feed an input through the network, layer by layer, to get the output prediction.</li>
         <li><b>Compute the error:</b> compare the output to the true target using a loss function (e.g. squared error for regression, cross-entropy for classification).</li>
@@ -247,7 +257,7 @@
 
       <div class="def"><b>Why it works:</b> the chain rule lets us reuse computations. The gradient for a weight in an early layer depends on the gradients of all the later layers — backpropagation computes all of these in one backward sweep, rather than estimating each gradient separately. That is what makes training a network with thousands or millions of weights feasible.</div>
 
-      <h3>Illustrative example — a tiny network</h3>
+      <h3 id="sec-3-10">Illustrative example — a tiny network</h3>
       <p>Consider a network with 1 input <b>x</b>, 1 hidden neuron <b>h</b>, and 1 output <b>y</b>. Weights: input→hidden = w₁, hidden→output = w₂; biases b₁, b₂; activation f (say sigmoid) at the hidden neuron, and identity at the output. Given a training input x and target t:</p>
       <p class="eq">\[h = f(w_1x + b_1),\quad y = w_2h + b_2,\quad \text{error } E = \tfrac{1}{2}(y-t)^2\] &nbsp; , &nbsp; y = w₂h + b₂ &nbsp; , &nbsp; error E = ½(y − t)²</p>
       <p>The backpropagation steps compute:</p>
@@ -265,12 +275,12 @@
 
       <div class="stack" style="margin-top:12px">
         <div class="card">
-          <h3><span class="idx">Maximum margin</span></h3>
+          <h3 id="sec-3-11"><span class="idx">Maximum margin</span></h3>
           <p>Imagine two clouds of points, one labelled +1, one labelled −1, separated by a gap. A line right down the middle of the gap is the <b>maximum-margin hyperplane</b>. The margin is the perpendicular distance from the hyperplane to the nearest point of either class. Maximising this margin gives the classifier the best chance of handling new, unseen points correctly.</p>
           <div class="def" style="margin-top:8px"><b>Why maximise the margin:</b> a wider margin means the boundary is farther from the data points, so small errors or noise in new data are less likely to flip the prediction. It is a formal way of preferring a <b>simple, robust</b> separator over one that threads the needle between the points.</div>
         </div>
         <div class="card">
-          <h3><span class="idx">Support vectors</span></h3>
+          <h3 id="sec-3-12"><span class="idx">Support vectors</span></h3>
           <p>The <b>support vectors</b> are the training points that lie on (or inside, for soft margin) the margin boundaries. They are the "critical" points — if you removed any other point, the max-margin hyperplane would not change. The whole classifier is built from (and named after) these few support vectors.</p>
           <div class="def" style="margin-top:8px"><b>Three properties of the SVM solution (CO3-Q1):</b> (1) <b>sparsity</b> — the solution depends only on the support vectors, not on the other training points; (2) <b>maximum margin</b> — the hyperplane is the one that maximises the margin; (3) the solution is <b>the unique maximum-margin separator</b> for a given kernel and soft-margin parameter (under the standard convex formulation).</div>
         </div>
@@ -420,12 +430,12 @@
       <p>The perceptron computes z = Σⱼ wⱼxⱼ + b = w·x + b and fires y = 1 if z ≥ 0, else 0. Its decision boundary w·x + b = 0 is a hyperplane, so the model can only represent <b>linearly separable</b> functions. The training rule corrects each mistake:</p>
       <div class="formula">\[w\leftarrow w+\eta\,(t-y)\,x,\qquad b\leftarrow b+\eta\,(t-y)\]</div>
       <p>When t = y nothing changes. When t = 1, y = 0 the error is +1 and weights move toward the input; when t = 0, y = 1 the error is −1 and weights move away. This is a stochastic gradient step on the perceptron criterion.</p>
-      <h3>Worked trace — learning the AND function</h3>
+      <h3 id="sec-3-13">Worked trace — learning the AND function</h3>
       <p>Inputs (0,0), (0,1), (1,0), (1,1) with targets 0, 0, 0, 1. Initialise w = (0, 0), b = 0, η = 1, and use the convention y = 1 when z ≥ 0. Epoch 1: (0,0) gives z = 0 → y = 1, target 0, error −1, so b becomes −1; (0,1) gives z = −1 → y = 0 (correct); (1,0) gives z = −1 → y = 0 (correct); (1,1) gives z = −1 → y = 0, target 1, error +1, so w becomes (1, 1) and b becomes 0. Two mistakes were made.</p>
       <p>Epoch 2: (0,0): z = 0 → y = 1, error −1 → b = −1, w = (1,1). (0,1): z = 1 − 1 = 0 → y = 1, error −1 → w = (1,0), b = −2. (1,0): z = 1 − 2 = −1 → y = 0 (correct). (1,1): z = 1 − 2 = −1 → y = 0, error +1 → w = (2,1), b = −1. Continuing in this way (three mistakes in epoch 3, two in epoch 4, one in epoch 5) we reach w = (2, 1), b = −3 at the start of epoch 6 and make <b>zero</b> mistakes: (0,0) → −3, (0,1) → −2, (1,0) → −1, (1,1) → 0 → fires. The boundary 2x₁ + x₂ − 3 = 0 separates AND correctly.</p>
       <div class="formula">\[\text{Perceptron convergence theorem: if the data is linearly separable with margin }\gamma,\ \text{the number of mistakes is bounded by }\Bigl(\frac{R}{\gamma}\Bigr)^{2}\]</div>
       <p>where R bounds the norm of every input vector. The guarantee is finite but can be enormous for a tiny margin — the bound explains why a large margin (Module 3's SVM) is desirable.</p>
-      <h3>Why XOR cannot be learned</h3>
+      <h3 id="sec-3-14">Why XOR cannot be learned</h3>
       <p>XOR has outputs 0 for (0,0) and (1,1), and 1 for (0,1) and (1,0). For a linear model y = 1[w₁x₁ + w₂x₂ + b ≥ 0] the four inequalities are b &lt; 0, w₁ + w₂ + b &lt; 0, w₂ + b ≥ 0, and w₁ + b ≥ 0. Adding the last two gives w₁ + w₂ + 2b ≥ 0, but the first two give w₁ + w₂ + 2b &lt; 0 — a contradiction. No choice of (w₁, w₂, b) works, so the function is not linearly separable. Historically this observation (Minsky &amp; Papert, 1969) stalled neural-network research until hidden layers and backpropagation showed that a two-layer network <i>can</i> represent XOR by combining two linear splits.</p>
       <div class="def"><b>Exam tip:</b> a one-sentence proof of the XOR limitation — "the positive points (0,1),(1,0) and negative points (0,0),(1,1) are not linearly separable because their convex hulls intersect at (0.5, 0.5)" — is a compact, high-scoring answer.</div>
     </div>
@@ -436,13 +446,13 @@
     <div class="card full">
       <p>In a fully connected layer l, the pre-activation of unit j is zⱼ<sup>(l)</sup> = Σᵢ wⱼᵢ<sup>(l)</sup> aᵢ<sup>(l−1)</sup> + bⱼ<sup>(l)</sup>, and the activation is aⱼ<sup>(l)</sup> = f(zⱼ<sup>(l)</sup>). Writing it in matrix form, a<sup>(l)</sup> = f(W<sup>(l)</sup>a<sup>(l−1)</sup> + b<sup>(l)</sup>). A network with one hidden layer and sigmoid activations therefore computes</p>
       <div class="formula">\[\hat y=\sigma\bigl(W^{[2]}\,\sigma(W^{[1]}x+b^{[1]})+b^{[2]}\bigr)\]</div>
-      <h3>Worked 2 → 2 → 1 network</h3>
+      <h3 id="sec-3-15">Worked 2 → 2 → 1 network</h3>
       <p>Input x = (1, 2). Hidden layer: w<sup>[1]</sup> = [[0.5, −0.5], [1.0, 0.0]], b<sup>[1]</sup> = (0, 0). Output layer: w<sup>[2]</sup> = (1.0, −1.0), b<sup>[2]</sup> = 0. Sigmoid at every unit.</p>
       <div class="formula">\[z^{[1]}_1=0.5(1)+(-0.5)(2)=-0.5\;\Rightarrow\;a^{[1]}_1=\sigma(-0.5)=0.3775\]</div>
       <div class="formula">\[z^{[1]}_2=1.0(1)+0(2)=1.0\;\Rightarrow\;a^{[1]}_2=\sigma(1.0)=0.7311\]</div>
       <div class="formula">\[z^{[2]}=1.0(0.3775)-1.0(0.7311)=-0.3536\;\Rightarrow\;\hat y=\sigma(-0.3536)=0.4125\]</div>
       <p>Every hidden neuron is a soft feature detector: the first responds to the difference x₁ − x₂, the second to x₁. The output neuron subtracts them. A threshold at 0.5 classifies this input as class 0.</p>
-      <h3>Counting parameters</h3>
+      <h3 id="sec-3-16">Counting parameters</h3>
       <p>A layer with n inputs and m neurons has m·n weights and m biases. A 784 → 64 → 10 network has 64·784 + 64 = 50,240 parameters in the first layer and 10·64 + 10 = 650 in the second, for 50,890 total. More layers and more neurons increase capacity (the ability to represent complicated functions) but also variance and the data needed to train — the familiar bias–variance trade-off.</p>
       <div class="def"><b>Universal approximation theorem (state it carefully):</b> a feedforward network with one hidden layer, a non-linear activation, and sufficiently many units can approximate any continuous function on a compact domain to arbitrary accuracy. It is an <i>existence</i> theorem: it says such a network exists, not that gradient descent will find it, nor how wide the layer must be. Deep networks often represent the same function with far fewer units than a shallow one — this is the practical reason for depth.</div>
       <div class="def"><b>Architecture checklist:</b> number of input units = number of features; number of output units = 1 for binary classification/regression, K with softmax for K-class problems; hidden-layer size chosen by validation; activation ReLU (or a variant) in hidden layers; sigmoid/softmax at the output for probabilities. Always normalise inputs — large input scales blow up the pre-activations and saturate sigmoid/tanh units.</div>
@@ -464,7 +474,7 @@
           </tbody>
         </table>
       </div>
-      <h3>Numerical derivative check</h3>
+      <h3 id="sec-3-17">Numerical derivative check</h3>
       <p>At z = 1: sigmoid = 0.7311 and f′ = 0.7311 × 0.2689 = <b>0.1966</b>; tanh = 0.7616 and f′ = 1 − 0.7616² = <b>0.4200</b>; ReLU = 1 and f′ = <b>1</b>. At z = −5: sigmoid ≈ 0.0067 and f′ ≈ 0.0067 — nearly zero: the unit is saturated and learning stalls. At z = 5, sigmoid ≈ 0.9933 and f′ ≈ 0.0067 for the same reason. ReLU at z = 5 still has derivative 1, which is why it trains deep networks faster.</p>
       <div class="def"><b>Vanishing gradients:</b> in a deep network the gradient of an early layer is a product of many activation derivatives. If each sigmoid derivative is around 0.1, after ten layers the product is 10⁻¹⁰ — effectively zero. ReLU (derivative 1 for positive inputs) avoids this on the positive path; residual/skip connections and careful initialisation are the other standard remedies.</div>
       <div class="def"><b>Dead ReLU:</b> if a unit's weights always produce z ≤ 0, its output and its gradient are both zero forever — it can never recover. Leaky ReLU and variants (PReLU, ELU) give a small nonzero negative gradient. ReLU is nonetheless the default because it is cheap and works well in practice.</div>
@@ -478,7 +488,7 @@
       <p>Backpropagation is gradient descent plus the chain rule, organised so that each gradient is computed once and reused. Define the error signal δⱼ<sup>(l)</sup> = ∂E/∂zⱼ<sup>(l)</sup>. For an output layer with squared error E = ½(y − t)², δ<sup>(L)</sup> = (y − t) f′(z<sup>(L)</sup>); for a hidden layer, δ<sup>(l)</sup> = (W<sup>(l+1)ᵀ</sup>δ<sup>(l+1)</sup>) ⊙ f′(z<sup>(l)</sup>). Then</p>
       <div class="formula">\[\frac{\partial E}{\partial W^{[l]}_{ji}}=\delta^{[l]}_j\,a^{[l-1]}_i,\qquad \frac{\partial E}{\partial b^{[l]}_j}=\delta^{[l]}_j\]</div>
       <p>i.e. <i>gradient = error signal at the neuron × input arriving through that weight</i> — the same "delta rule" shape as the perceptron and logistic updates.</p>
-      <h3>Full numerical example</h3>
+      <h3 id="sec-3-18">Full numerical example</h3>
       <p>One input x = 0.5, one hidden neuron, one output. w₁ = 0.4, b₁ = 0.1, w₂ = 0.6, b₂ = 0.2; sigmoid at both units; target t = 0.8.</p>
       <pre><code>1) Forward:
    z1 = 0.4*0.5 + 0.1 = 0.3 ;  h = sigmoid(0.3) = 0.574443
@@ -511,7 +521,7 @@
       <p>A hyperplane is w·x + b = 0. The signed perpendicular distance from a point x₀ to it is (w·x₀ + b)/‖w‖ — derived by projecting the vector from the plane to x₀ onto the unit normal w/‖w‖. Scale the canonical constraint so the closest points of each class satisfy w·x + b = +1 and −1. The two margin planes are therefore separated by</p>
       <div class="formula">\[\text{margin}=\frac{(+1)-(-1)}{\lVert w\rVert}=\frac{2}{\lVert w\rVert}\]</div>
       <p>Maximising 2/‖w‖ is the same as minimising ‖w‖, and minimising ½‖w‖² is mathematically equivalent while giving a clean derivative w. The ½ is a pure convenience, exactly like the ½ in least squares.</p>
-      <h3>Worked geometry</h3>
+      <h3 id="sec-3-19">Worked geometry</h3>
       <p>Let the separating line be 3x₁ + 4x₂ − 5 = 0. Then ‖w‖ = √(9 + 16) = 5, the margin is 2/5 = <b>0.4</b>, and the distance from the origin to the line is |−5|/5 = 1. If we multiply every coefficient by 10 the line is unchanged but the constraint values scale too, so the canonical rescaling w ← w/5 restores w = (0.6, 0.8), b = −1, with ‖w‖ = 1 and margin 2. This demonstrates why the scale of w must be fixed by the constraint yᵢ(w·xᵢ + b) ≥ 1 — otherwise the same geometric hyperplane has infinitely many parameter representations.</p>
       <p>From the primal problem, form the Lagrangian L(w, b, α) = ½‖w‖² − Σᵢ αᵢ[yᵢ(w·xᵢ + b) − 1]. Setting ∂L/∂w = 0 gives w = Σᵢ αᵢyᵢxᵢ; setting ∂L/∂b = 0 gives Σᵢ αᵢyᵢ = 0. Substituting back removes w and b entirely and yields the dual:</p>
       <div class="formula">\[\max_{\alpha\ge 0}\;\sum_i\alpha_i-\frac{1}{2}\sum_i\sum_j\alpha_i\alpha_j y_i y_j(x_i\cdot x_j)\quad\text{s.t.}\quad\sum_i\alpha_i y_i=0\]</div>
@@ -526,9 +536,9 @@
       <p>Real data overlaps, so hard constraints are relaxed with slack variables ξᵢ ≥ 0: yᵢ(w·xᵢ + b) ≥ 1 − ξᵢ and the objective becomes min ½‖w‖² + CΣξᵢ. C is the cost of a unit violation: C → ∞ recovers the hard margin; small C tolerates violations and widens the margin. In the dual the only change is the box constraint 0 ≤ αᵢ ≤ C. Since C trades margin width against training errors it directly controls bias–variance — select it by cross-validation, typically on a logarithmic grid.</p>
       <p>The dual contains data only through inner products. Replacing xᵢ·xⱼ by a kernel K(xᵢ, xⱼ) = φ(xᵢ)·φ(xⱼ) gives a linear separator in the feature space of φ without ever computing φ — the <b>kernel trick</b>. This is possible because the optimisation and the final decision function need nothing but dot products. The three standard kernels are:</p>
       <div class="formula">\[\text{linear }K(x,y)=x\cdot y;\qquad \text{polynomial }K(x,y)=(x\cdot y+c)^{d};\qquad \text{RBF }K(x,y)=e^{-\gamma\lVert x-y\rVert^{2}}\]</div>
-      <h3>Worked polynomial kernel — explicit feature space</h3>
+      <h3 id="sec-3-20">Worked polynomial kernel — explicit feature space</h3>
       <p>With c = 1, d = 2, x = (1, 2) and y = (3, 4): x·y = 1·3 + 2·4 = 11, so K = (11 + 1)² = <b>144</b>. To verify that this really is a dot product in a lifted space, use φ(x₁, x₂) = (x₁², x₂², √2 x₁x₂, √2 x₁, √2 x₂, 1). Then φ(x) = (1, 4, 2√2, √2, 2√2, 1) and φ(y) = (9, 16, 12√2, 3√2, 4√2, 1). Their dot product is 9 + 64 + 48 + 6 + 16 + 1 = <b>144</b>. The kernel saved us from constructing six-dimensional vectors — and for the RBF kernel the feature space is infinite-dimensional, where explicit construction is impossible.</p>
-      <h3>Worked RBF kernel</h3>
+      <h3 id="sec-3-21">Worked RBF kernel</h3>
       <p>With γ = 1, x = (0, 0) and y = (1, 1): ‖x − y‖² = 1 + 1 = 2, so K = e<sup>−2</sup> = <b>0.1353</b>. Points a distance 0 apart give K = 1; far apart they give K ≈ 0. Each support vector therefore contributes a local "bump" around itself, and the decision surface is a sum of such bumps. Small γ (large σ) gives broad bumps and a smooth boundary — high bias; large γ gives narrow bumps and a wiggly boundary — high variance.</p>
       <div class="tablewrap">
         <table>

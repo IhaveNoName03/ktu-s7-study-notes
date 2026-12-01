@@ -57,6 +57,16 @@
     </nav>
   </div>
 </header>
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><span aria-current="page">Machine Learning</span></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><a href="module-5.html" aria-current="page">Performance Measures, Cross-Validation, Ensembles &amp; Bias–Variance</a></li>
+  </ol>
+</nav>
 <main id="main">
 
 <section class="hero">
@@ -88,21 +98,21 @@
 
       <div class="stack" style="margin-top:12px">
         <div class="card">
-          <h3><span class="idx">TP</span>True Positive</h3>
+          <h3 id="sec-3-0"><span class="idx">TP</span>True Positive</h3>
           <p>The classifier said YES and the truth is YES. A correct positive prediction — the classifier caught a real positive case.</p>
         </div>
         <div class="card">
-          <h3><span class="idx">FP</span>False Positive</h3>
+          <h3 id="sec-3-1"><span class="idx">FP</span>False Positive</h3>
           <p>The classifier said YES but the truth is NO. A "false alarm" — the classifier raised an alert on a negative case. Also called a <b>Type I error</b>.</p>
         </div>
       </div>
       <div class="stack" style="margin-top:10px">
         <div class="card">
-          <h3><span class="idx">FN</span>False Negative</h3>
+          <h3 id="sec-3-2"><span class="idx">FN</span>False Negative</h3>
           <p>The classifier said NO but the truth is YES. A "miss" — the classifier failed to catch a real positive case. Also called a <b>Type II error</b>.</p>
         </div>
         <div class="card">
-          <h3><span class="idx">TN</span>True Negative</h3>
+          <h3 id="sec-3-3"><span class="idx">TN</span>True Negative</h3>
           <p>The classifier said NO and the truth is NO. A correct negative prediction — correctly ignored a negative case.</p>
         </div>
       </div>
@@ -141,7 +151,7 @@
 
       <div class="stack" style="margin-top:12px">
         <div class="card">
-          <h3><span class="idx">ROC space</span></h3>
+          <h3 id="sec-3-4"><span class="idx">ROC space</span></h3>
           <p>The ROC plot has <b>FPR on the x-axis</b> (0 to 1) and <b>TPR on the y-axis</b> (0 to 1). Each point on the curve is one threshold setting. The diagonal line from (0,0) to (1,1) is the
           line of <b>random guessing</b> — a classifier that guesses at chance falls on this line.</p>
           <div class="def" style="margin-top:8px"><b>Points in ROC space:</b>
@@ -154,7 +164,7 @@
           The farther a point is toward the top-left corner (0,1), the better the classifier.</div>
         </div>
         <div class="card">
-          <h3><span class="idx">AUC</span>Area Under the Curve</h3>
+          <h3 id="sec-3-5"><span class="idx">AUC</span>Area Under the Curve</h3>
           <p><b>AUC</b> summarises the ROC curve as a single number — the area under it. AUC = 1 means a perfect classifier. AUC = 0.5 means random guessing (the diagonal). AUC < 0.5 means the
           classifier is worse than random (and you could flip its predictions to get > 0.5).</p>
           <div class="def" style="margin-top:8px"><b>Interpretation:</b> AUC is the probability that the classifier ranks a randomly chosen positive example higher than a randomly chosen negative example.
@@ -186,14 +196,14 @@
 
       <div class="stack" style="margin-top:12px">
         <div class="card">
-          <h3><span class="idx">k-fold</span>Cross Validation</h3>
+          <h3 id="sec-3-6"><span class="idx">k-fold</span>Cross Validation</h3>
           <p>Split the data into <b>k</b> equal folds. Train on k−1 folds, test on the held-out fold; repeat k times so every fold is the test set once. Average the k test scores. This uses all the
           data for both training and testing (just at different times) and gives a more stable estimate than a single random split.</p>
           <div class="def" style="margin-top:8px"><b>Common choice:</b> 10-fold CV is standard. <b>Leave-one-out</b> (k = n) uses a single example as the test set each time — very expensive but uses almost all
           data for training each time. CV reduces the variance of the performance estimate and is the default tool for model selection and evaluation.</div>
         </div>
         <div class="card">
-          <h3><span class="idx">Bootstrap</span></h3>
+          <h3 id="sec-3-7"><span class="idx">Bootstrap</span></h3>
           <p>Draw <b>n</b> samples <b>with replacement</b> from the original dataset of size n to form a "bootstrap sample" (about 63% of distinct original points appear, on average). Train on the
           bootstrap sample, test on the points <b>not</b> drawn (the "out-of-bag" data). Repeat many times.</p>
           <div class="def" style="margin-top:8px"><b>Why it helps:</b> bootstrapping lets us estimate the <b>distribution</b> of a statistic (e.g. accuracy) and its variance, by simulating many possible training
@@ -215,14 +225,14 @@
 
       <div class="stack" style="margin-top:12px">
         <div class="card">
-          <h3><span class="idx">Bagging</span>Bootstrap Aggregation</h3>
+          <h3 id="sec-3-8"><span class="idx">Bagging</span>Bootstrap Aggregation</h3>
           <p>Train many base learners, each on a different <b>bootstrap sample</b> of the data (sampled with replacement). At prediction time, average the regression outputs or take a majority vote
           for classification.</p>
           <div class="def" style="margin-top:8px"><b>What it does:</b> bagging primarily <b>reduces variance</b>. By averaging many models trained on different samples, the fluctuations of any one model average out.
           It is especially effective for high-variance, low-bias models like deep decision trees. A single tree overfits; a <b>bag of trees</b> (Random Forest) generalises much better.</div>
         </div>
         <div class="card">
-          <h3><span class="idx">Boosting</span></h3>
+          <h3 id="sec-3-9"><span class="idx">Boosting</span></h3>
           <p>Train base learners <b>sequentially</b>, each one focusing on the examples the previous ones got wrong. Early learners are weak (slightly better than random); later ones concentrate on
           the hard cases. The final prediction weights the learners (often by their accuracy).</p>
           <div class="def" style="margin-top:8px"><b>What it does:</b> boosting primarily <b>reduces bias</b> (and can also reduce variance). By successively correcting errors, boosting turns many weak learners into
@@ -337,7 +347,7 @@
       <p>For a binary classifier, all evaluation metrics derive from four counts. The convention is that the <i>positive</i> class is the one you care about detecting (cancer, fraud, face). A true positive (TP) is a correct alert; a false positive (FP) is a false alarm (Type I error); a false negative (FN) is a miss (Type II error); a true negative (TN) is a correct rejection.</p>
       <div class="formula">\[\text{Accuracy}=\frac{TP+TN}{N},\quad \text{Precision}=\frac{TP}{TP+FP},\quad \text{Recall (TPR)}=\frac{TP}{TP+FN}\]</div>
       <div class="formula">\[F_1=\frac{2PR}{P+R}=\frac{2TP}{2TP+FP+FN},\quad \text{FPR}=\frac{FP}{FP+TN},\quad \text{Specificity}=1-\text{FPR}=\frac{TN}{FP+TN}\]</div>
-      <h3>Worked example — imbalanced screening</h3>
+      <h3 id="sec-3-10">Worked example — imbalanced screening</h3>
       <p>A screening test on N = 1000 people yields TP = 50, FN = 10, FP = 30, TN = 910. (There are 60 true positives and 940 negatives.) Then:</p>
       <div class="formula">\[\text{Accuracy}=\frac{50+910}{1000}=0.960,\qquad \text{Precision}=\frac{50}{50+30}=0.625,\qquad \text{Recall}=\frac{50}{50+10}=0.833\]</div>
       <div class="formula">\[F_1=\frac{2(0.625)(0.833)}{0.625+0.833}=0.714,\qquad \text{FPR}=\frac{30}{30+910}=0.0319,\qquad \text{Specificity}=0.968\]</div>
@@ -351,7 +361,7 @@
     <div class="head"><span class="num">12</span><h2 id="sec-11">ROC Curves and AUC — Construction, Trapezoid Arithmetic and Interpretation</h2><span class="tag">Threshold-free evaluation</span></div>
     <div class="card full">
       <p>A classifier producing a score s(x) can be thresholded at any t. Each threshold yields one (FPR, TPR) pair; plotting all of them gives the ROC curve. The diagonal from (0,0) to (1,1) is random guessing. The perfect classifier passes through the top-left corner (0,1).</p>
-      <h3>Worked AUC from five operating points</h3>
+      <h3 id="sec-3-11">Worked AUC from five operating points</h3>
       <p>Suppose sweeping the threshold gives these (FPR, TPR) points, already sorted by FPR: (0, 0), (0.1, 0.5), (0.3, 0.7), (0.6, 0.9), (1, 1). Approximate the area under the curve by trapezoids:</p>
       <pre><code>segment 1: (0.1-0.0) * (0.0+0.5)/2 = 0.1 * 0.25 = 0.025
 segment 2: (0.3-0.1) * (0.5+0.7)/2 = 0.2 * 0.60 = 0.120
@@ -370,9 +380,9 @@ AUC = 0.025 + 0.120 + 0.240 + 0.380 = 0.765</code></pre>
     <div class="card full">
       <p>A single hold-out split is a random estimate: a lucky split inflates performance. Cross-validation averages over splits to reduce that variance. The golden rule: the <b>test set is touched once</b>, after all model and hyperparameter choices are made; the validation set is used for those choices; the training set is used to fit parameters. Nesting these loops avoids leaking information.</p>
       <div class="formula">\[\widehat{\mathrm{CV}}=\frac{1}{k}\sum_{j=1}^{k}\mathrm{err}\bigl(h^{(-j)},D_j\bigr),\qquad h^{(-j)}=\text{model trained without fold }j\]</div>
-      <h3>Worked k-fold calculation</h3>
+      <h3 id="sec-3-12">Worked k-fold calculation</h3>
       <p>Five-fold CV on a dataset yields fold errors 0.12, 0.10, 0.14, 0.11, 0.13. Mean = 0.60/5 = <b>0.12</b>; the sample standard deviation is √[(0² + 0.02² + 0.02² + 0.01² + 0.01²)/4] = √(0.001/4) = <b>0.0158</b>. Report the mean as the performance estimate and the standard deviation (or a standard error = s/√k = 0.0071) as its uncertainty. k = 5 or 10 is standard; leave-one-out (k = n) has low bias but high computational cost and high variance of the estimate because the training sets differ by only one example.</p>
-      <h3>Bootstrap — where 63.2% comes from</h3>
+      <h3 id="sec-3-13">Bootstrap — where 63.2% comes from</h3>
       <p>Drawing n samples with replacement from a set of size n, the probability a particular original point is never chosen is (1 − 1/n)<sup>n</sup> → e⁻¹ ≈ 0.368 as n grows. Hence about <b>63.2%</b> of distinct points appear in a bootstrap sample and 36.8% are out-of-bag. For n = 10 the in-bag fraction is 1 − 0.9¹⁰ = 0.651, already close to the limit. The out-of-bag points provide a free test set — the basis of bagging's out-of-bag error estimate.</p>
       <div class="def"><b>Data leakage to watch for:</b> scaling or feature selection must be fitted on the training fold only, then applied to the validation fold; fitting them on all data leaks information and inflates the CV score. The same applies to hyperparameter tuning: choosing λ using the test set turns it into a training set. Nested CV (outer loop for evaluation, inner loop for tuning) is the rigorous fix.</div>
     </div>
@@ -408,7 +418,7 @@ AUC = 0.025 + 0.120 + 0.240 + 0.380 = 0.765</code></pre>
       <p>For a fixed test input x, let the true value be f(x) = E[y | x] and the observed target be y = f(x) + ε with E[ε] = 0, Var(ε) = σ². For a model ŷ trained on a random sample, the expected squared error decomposes as</p>
       <div class="formula">\[\mathbb E\bigl[(y-\hat y)^2\bigr]=\underbrace{\bigl(f(x)-\mathbb E[\hat y]\bigr)^2}_{\text{Bias}^2}+\underbrace{\mathbb E\bigl[(\hat y-\mathbb E[\hat y])^2\bigr]}_{\text{Variance}}+\underbrace{\sigma^2}_{\text{irreducible}}\]</div>
       <p>To derive it, write y − ŷ = (f − E[ŷ]) + (E[ŷ] − ŷ) − ε; squaring gives the three squared terms plus cross terms. Taking expectations kills the cross terms: E[E[ŷ] − ŷ] = 0 and ε is independent of ŷ with mean zero. What remains is exactly the expression above.</p>
-      <h3>Two contrasting predictors</h3>
+      <h3 id="sec-3-14">Two contrasting predictors</h3>
       <p>Suppose the true value at x is f(x) = 5 and noise variance is σ² = 0.5. Model A is a very flexible fit whose predictions on five repeated training samples are 4, 5, 6, 5, 5 — mean 5, bias 0, variance [(−1)²+0²+1²+0²+0²]/5 = 0.4, expected error ≈ 0 + 0.4 + 0.5 = <b>0.9</b>. Model B is a rigid predictor that always answers 4.3 — bias² = (5 − 4.3)² = 0.49, variance 0, expected error ≈ 0.49 + 0 + 0.5 = <b>0.99</b>. In this case the flexible model wins; if its spread were larger (predictions 2, 8, 5, 4, 6 → variance 4.4) the rigid one would win. The optimum sits where the sum of the two controllable terms is smallest.</p>
       <div class="def"><b>Diagnostic → remedy table:</b> high training error and high validation error → high bias → add features, increase model complexity, reduce regularisation, train longer. Low training error and much higher validation error → high variance → gather more data, regularise, simplify, use bagging, apply early stopping. Look at the <i>gap</i> and the <i>level</i> separately — this is the single most useful exam diagnostic.</div>
       <div class="def"><b>Consistency with earlier modules:</b> Ridge/Lasso (Module 2) raise bias to cut variance; C and γ in SVMs (Module 3) do the same; tree pruning and depth limits (Module 2) control variance; ensembling (this module) attacks whichever term dominates. EM's covariance constraints and PCA's component count (Module 4) are further examples. The bias–variance decomposition is the unifying language of the entire course.</div>
@@ -430,7 +440,7 @@ AUC = 0.025 + 0.120 + 0.240 + 0.380 = 0.765</code></pre>
    target detection rate and FPR, measured with ROC/AUC and k-fold CV (M5).
 5) Scan: run the cascade over all positions and scales, merge overlapping
    detections.</code></pre>
-      <h3>Cascade arithmetic</h3>
+      <h3 id="sec-3-15">Cascade arithmetic</h3>
       <p>Suppose each of 5 stages rejects 50% of non-face windows and passes 95% of real faces. The overall detection rate is 0.95⁵ = <b>0.774</b> (77.4% of faces survive) and the overall false-positive rate is 0.5⁵ = <b>0.0313</b> (about 3% of background windows survive). Early stages are cheap and reject most of the background, which is why the cascade is fast even with many features. Adding a sixth stage would push FPR to 1.56% but lower detection to 73.5% — a direct illustration of the precision/recall trade-off quantified in the first section.</p>
       <div class="def"><b>Integral image trick:</b> building a summed-area table lets the sum of pixels in any axis-aligned rectangle be computed with four array lookups, independent of the rectangle's size. This is what makes thousands of Haar features evaluable in real time — a reminder that feature engineering and algorithmic engineering matter as much as the learning algorithm.</div>
       <div class="def"><b>Module map of this case study:</b> features and normalisation (Module 4 distance/scaling ideas), supervised label generation (Module 1 supervised paradigm), weak learners as decision stumps (Module 2 trees), boosting (Module 5 ensembles), false-positive-budget thresholding (Module 5 ROC), and honest performance estimates (Module 5 CV). In an exam, use this case study as a concrete example whenever asked to "tie the course together".</div>
@@ -479,7 +489,7 @@ AUC = 0.025 + 0.120 + 0.240 + 0.380 = 0.765</code></pre>
           </tbody>
         </table>
       </div>
-      <h3>Worked reading of a curve</h3>
+      <h3 id="sec-3-16">Worked reading of a curve</h3>
       <p>At 100 training examples a model scores 8% training error and 26% validation error; at 500 examples it scores 14% training and 18% validation. The gap has closed from 18 points to 4 while the validation error dropped from 26% to 18%. This is a high-variance learner that benefits from data; collecting more examples is the highest-value next step. If instead the numbers were 22%/24% at 100 and 21%/23% at 500, the gap is small but both errors are high — more data will not help; the model is too simple and needs richer features or lower regularisation.</p>
       <div class="def"><b>Complete model-selection workflow:</b> (1) reserve a test set and never touch it during tuning; (2) choose a metric and an operating threshold from the application's error costs; (3) run nested k-fold CV over model families and hyperparameters; (4) read the learning curves to decide whether to invest in data or in features; (5) refit the selected configuration on all training data; (6) evaluate once on the test set and report the metric with a confidence interval; (7) monitor performance after deployment for covariate or concept drift. Each step corresponds to a distinct marking point in a long-answer question.</div>
     </div>

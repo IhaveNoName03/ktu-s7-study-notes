@@ -21,12 +21,12 @@ SUBJECTS = {
     "industrial-safety-site": ("Industrial Safety Engineering", "MCN 401"),
     "machine-learning-site": ("Machine Learning", "CST 413"),
 }
-QUESTION_PAGES = {"question-bank.html", "solved-papers.html"}
+QUESTION_PAGES = {"question-bank.html", "solved-papers.html", "papers.html"}
 CHROME_CLASSES = ("topbar", "pagenav", "readmark", "progressbar", "backtop",
                   "toc", "navtoggle", "theme-panel", "searchwrap", "site")
 CHUNK = 1200
 OVERLAP = 0
-MAX_BYTES = 1_500_000
+MAX_BYTES = 3_000_000
 
 
 def serialise(payload):

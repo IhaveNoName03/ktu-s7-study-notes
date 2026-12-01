@@ -9,42 +9,45 @@
       "modules": [
         {
           "file": "module-1.html",
-          "short": "M1 \u00b7 Paradigms",
+          "short": "M1 · Paradigms",
           "title": "ML Paradigms, Bayesian Thinking & Parameter Estimation"
         },
         {
           "file": "module-2.html",
-          "short": "M2 \u00b7 Supervised",
+          "short": "M2 · Supervised",
           "title": "Regression, Classification, Naive Bayes & Decision Trees"
         },
         {
           "file": "module-3.html",
-          "short": "M3 \u00b7 NN & SVM",
+          "short": "M3 · NN & SVM",
           "title": "Perceptron, MLP, Backpropagation & Support Vector Machines"
         },
         {
           "file": "module-4.html",
-          "short": "M4 \u00b7 Unsupervised",
+          "short": "M4 · Unsupervised",
           "title": "Clustering, EM & Dimensionality Reduction"
         },
         {
           "file": "module-5.html",
-          "short": "M5 \u00b7 Classification",
-          "title": "Performance Measures, Cross-Validation, Ensembles & Bias\u2013Variance"
+          "short": "M5 · Classification",
+          "title": "Performance Measures, Cross-Validation, Ensembles & Bias–Variance"
         }
       ],
       "resources": [
         {
           "file": "exam-guide.html",
-          "short": "Exam Guide"
+          "short": "Exam Guide",
+          "title": "Exam Guide"
         },
         {
           "file": "question-bank.html",
-          "short": "Question Bank"
+          "short": "Question Bank",
+          "title": "Question Bank"
         },
         {
           "file": "solved-papers.html",
-          "short": "Solved Papers"
+          "short": "Solved Papers",
+          "title": "Solved Papers"
         }
       ]
     },
@@ -55,42 +58,133 @@
       "modules": [
         {
           "file": "module-1.html",
-          "short": "M1 \u00b7 Foundations",
+          "short": "M1 · Foundations",
           "title": "Information Security Foundations, Hackers & Penetration Testing"
         },
         {
           "file": "module-2.html",
-          "short": "M2 \u00b7 Recon & Malware",
+          "short": "M2 · Recon & Malware",
           "title": "Reconnaissance, Malware & Social Engineering"
         },
         {
           "file": "module-3.html",
-          "short": "M3 \u00b7 Sniffing & MITM",
+          "short": "M3 · Sniffing & MITM",
           "title": "Vulnerability Resources, Sniffing, MITM & Network Attacks"
         },
         {
           "file": "module-4.html",
-          "short": "M4 \u00b7 Defence & Web",
+          "short": "M4 · Defence & Web",
           "title": "Network & System Defense"
         },
         {
           "file": "module-5.html",
-          "short": "M5 \u00b7 Tracks & PrivEsc",
+          "short": "M5 · Tracks & PrivEsc",
           "title": "Covering Tracks, Logging & Privilege Escalation"
         }
       ],
       "resources": [
         {
           "file": "exam-guide.html",
-          "short": "Exam Guide"
+          "short": "Exam Guide",
+          "title": "Exam Guide"
         },
         {
           "file": "question-bank.html",
-          "short": "Question Bank"
+          "short": "Question Bank",
+          "title": "Question Bank"
         },
         {
           "file": "solved-papers.html",
-          "short": "Solved Papers"
+          "short": "Solved Papers",
+          "title": "Solved Papers"
+        }
+      ]
+    },
+    "renewable-energy-site": {
+      "name": "Renewable Energy Systems",
+      "code": "EET 435",
+      "home_file": "index.html",
+      "modules": [
+        {
+          "file": "m1-1.html",
+          "short": "M1 · Energy Resources",
+          "title": "Classification of Energy Resources"
+        },
+        {
+          "file": "m2-1.html",
+          "short": "M2 · OTEC",
+          "title": "Ocean Thermal Energy Conversion (OTEC)"
+        },
+        {
+          "file": "m3-1.html",
+          "short": "M3 · Wind Energy",
+          "title": "Wind Energy"
+        },
+        {
+          "file": "m4-1.html",
+          "short": "M4 · Biomass",
+          "title": "Biomass Energy"
+        },
+        {
+          "file": "m5-1.html",
+          "short": "M5 · Hydro, Fuel Cells & H2",
+          "title": "Small Hydro, Fuel Cells & Hydrogen Energy"
+        }
+      ],
+      "resources": [
+        {
+          "file": "m-t1.html",
+          "short": "Exam Techniques",
+          "title": "Exam Techniques"
+        },
+        {
+          "file": "papers.html",
+          "short": "Question Bank",
+          "title": "Question Bank"
+        }
+      ]
+    },
+    "industrial-safety-site": {
+      "name": "Industrial Safety Engineering",
+      "code": "MCN 401",
+      "home_file": "index.html",
+      "modules": [
+        {
+          "file": "m1-1.html",
+          "short": "M1 · Intro",
+          "title": "Safety Introduction"
+        },
+        {
+          "file": "m2-1.html",
+          "short": "M2 · PPE",
+          "title": "Personal Protection in the Work Environment"
+        },
+        {
+          "file": "m3-1.html",
+          "short": "M3 · Construction",
+          "title": "Construction Safety"
+        },
+        {
+          "file": "m4-1.html",
+          "short": "M4 · Machines",
+          "title": "Safety Hazards in Machines & Material Handling"
+        },
+        {
+          "file": "m5-1.html",
+          "short": "M5 · Hazards",
+          "title": "Hazard Identification & Analysis"
+        }
+      ],
+      "resources": [
+        {
+          "file": "m-t1.html",
+          "short": "Exam Techniques",
+          "title": "Exam Techniques"
+        },
+        {
+          "file": "papers.html",
+          "short": "Question Bank",
+          "title": "Question Bank"
         }
       ]
     }

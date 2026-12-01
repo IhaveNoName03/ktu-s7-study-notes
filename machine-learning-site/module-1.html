@@ -54,6 +54,16 @@
     </nav>
   </div>
 </header>
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><span aria-current="page">Machine Learning</span></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><a href="module-1.html" aria-current="page">ML Paradigms, Bayesian Thinking &amp; Parameter Estimation</a></li>
+  </ol>
+</nav>
 <main id="main">
 
 <section class="hero">
@@ -94,14 +104,14 @@
     <div class="head"><span class="num">02</span><h2 id="sec-1">The Three Core Types of Machine Learning</h2><span class="tag">Paradigms at a glance</span></div>
     <div class="stack">
       <div class="card">
-        <h3><span class="idx">S</span>Supervised Learning</h3>
+        <h3 id="sec-3-0"><span class="idx">S</span>Supervised Learning</h3>
         <p>Trains models on <b>labelled</b> data to predict or classify new, unseen data. Each training example
         comes with the correct answer (the label), so the model learns a mapping from inputs to outputs.</p>
         <p class="def" style="margin-top:6px">Sub-types: <b>Classification</b> (predict discrete labels/categories) and
         <b>Regression</b> (predict continuous numerical values).</p>
       </div>
       <div class="card">
-        <h3><span class="idx">U</span>Unsupervised Learning</h3>
+        <h3 id="sec-3-1"><span class="idx">U</span>Unsupervised Learning</h3>
         <p>Finds patterns or groups in <b>unlabelled</b> data — there is no "correct answer" provided. The model
         looks for structure on its own, such as clusters of similar items or ways to reduce many features to a
         smaller set.</p>
@@ -109,7 +119,7 @@
         <b>Dimensionality Reduction</b>.</p>
       </div>
       <div class="card">
-        <h3><span class="idx">R</span>Reinforcement Learning</h3>
+        <h3 id="sec-3-2"><span class="idx">R</span>Reinforcement Learning</h3>
         <p>Learns through <b>trial and error</b> to maximise a reward. An agent takes actions in an environment,
         receives feedback in the form of rewards or penalties, and gradually learns which actions lead to the best
         long-term outcome.</p>
@@ -133,21 +143,21 @@
     <div class="head"><span class="num">03</span><h2 id="sec-2">Unsupervised Learning — Three Categories</h2><span class="tag">Structure without labels</span></div>
     <div class="stack">
       <div class="card">
-        <h3><span class="idx">C</span>Clustering</h3>
+        <h3 id="sec-3-3"><span class="idx">C</span>Clustering</h3>
         <p>Groups similar data points together so that items in the same group (cluster) are more alike than items
         in other groups. There is no "correct" label — the grouping emerges from the data itself.</p>
         <p class="def" style="margin-top:6px">Example: grouping customers by purchasing behaviour, or grouping
         documents by topic. Common algorithms: k-means, hierarchical clustering, EM.</p>
       </div>
       <div class="card">
-        <h3><span class="idx">A</span>Association Rule Mining</h3>
+        <h3 id="sec-3-4"><span class="idx">A</span>Association Rule Mining</h3>
         <p>Discovers <b>rules</b> that describe how items tend to appear together in data. An association rule says
         "if X happens, Y tends to happen too" — useful for finding co-occurrence patterns.</p>
         <p class="def" style="margin-top:6px">Classic example: market-basket analysis — "customers who buy bread
         often also buy butter." Metrics: support, confidence, lift.</p>
       </div>
       <div class="card">
-        <h3><span class="idx">D</span>Dimensionality Reduction</h3>
+        <h3 id="sec-3-5"><span class="idx">D</span>Dimensionality Reduction</h3>
         <p>Reduces the number of features (dimensions) in a dataset while trying to preserve the important
         information. High-dimensional data is hard to work with and often contains redundant or correlated
         features.</p>
@@ -233,22 +243,22 @@
       <p style="text-align:center;font-size:16px;font-weight:700;margin:14px 0;color:var(--accent-ink)">P(H | D) = P(D | H) · P(H) / P(D)</p>
       <div class="stack" style="margin-top:6px">
         <div class="card">
-          <h3><span class="idx">P(H | D)</span>Posterior</h3>
+          <h3 id="sec-3-6"><span class="idx">P(H | D)</span>Posterior</h3>
           <p>The probability of the hypothesis <b>H</b> after observing the data <b>D</b>. This is what we want to
           compute — our updated belief after seeing the evidence.</p>
         </div>
         <div class="card">
-          <h3><span class="idx">P(D | H)</span>Likelihood</h3>
+          <h3 id="sec-3-7"><span class="idx">P(D | H)</span>Likelihood</h3>
           <p>The probability of observing the data <b>D</b> if the hypothesis <b>H</b> were true. It measures how
           well the hypothesis explains the data.</p>
         </div>
         <div class="card">
-          <h3><span class="idx">P(H)</span>Prior</h3>
+          <h3 id="sec-3-8"><span class="idx">P(H)</span>Prior</h3>
           <p>The probability of the hypothesis <b>before</b> seeing the data — our initial belief, based on prior
           knowledge or assumptions.</p>
         </div>
         <div class="card">
-          <h3><span class="idx">P(D)</span>Evidence</h3>
+          <h3 id="sec-3-9"><span class="idx">P(D)</span>Evidence</h3>
           <p>The probability of the data overall. It acts as a normalising constant so the posterior sums to 1. In
           many ML settings it does not depend on the hypothesis and can be treated as a constant.</p>
         </div>
@@ -286,7 +296,7 @@
     <div class="card full">
       <p><b>MLE</b> finds the parameter values that maximise the probability of the observed data. <b>MAP</b> additionally multiplies by a prior and maximises the posterior.</p>
       <div class="qbox">
-        <h3>Posterior (Bayes)</h3>
+        <h3 id="sec-3-10">Posterior (Bayes)</h3>
         <p class="eq">\[P(\theta \mid D) = \frac{P(D \mid \theta)\,P(\theta)}{P(D)}\]</p>
         <h4>Estimators</h4>
         <p class="eq">\[\hat{\theta}_{\text{MLE}}=\arg\max_{\theta}P(D\mid\theta)\cdot\hat{\theta}_{\text{MAP}}=\arg\max_{\theta}P(\theta\mid D)=\arg\max_{\theta}P(D\mid\theta)\,P(\theta)\]</p>
@@ -423,12 +433,12 @@
       <p>Unsupervised learning receives only x — no y. Since there is no external "correct answer" to optimise against, we must define an internal notion of what counts as a good structure. Every unsupervised algorithm is therefore <b>an objective function plus a search procedure</b>, and the objective encodes our subjective idea of what "structure" means.</p>
       <div class="formula">\[\text{k-means: } J=\sum_{k=1}^{K}\sum_{x_i\in C_k}\lVert x_i-\mu_k\rVert^{2}\qquad \text{GMM/EM: } \max_\theta\prod_{i=1}^{n}\sum_{k=1}^{K}\pi_k\,\mathcal N(x_i\mid\mu_k,\Sigma_k)\]</div>
       <p>The first objective rewards tight, spherical groups measured by squared distance; the second rewards data that is likely under a mixture of Gaussians. Change the objective and you change what the algorithm "discovers" — this is why the choice of similarity measure in Module 4 matters so much.</p>
-      <h3>Association rules — the metrics worked out</h3>
+      <h3 id="sec-3-11">Association rules — the metrics worked out</h3>
       <p>An association rule has the form X ⇒ Y, read "if a transaction contains itemset X it tends also to contain Y". Given N transactions, the three standard metrics are:</p>
       <div class="formula">\[\operatorname{supp}(X\Rightarrow Y)=\frac{\#(X\cup Y)}{N},\qquad \operatorname{conf}(X\Rightarrow Y)=\frac{\#(X\cup Y)}{\#(X)},\qquad \operatorname{lift}=\frac{\operatorname{conf}(X\Rightarrow Y)}{P(Y)}=\frac{P(Y\mid X)}{P(Y)}\]</div>
       <p><b>Worked example.</b> In N = 1000 transactions, bread appears 300 times, butter 200 times, and both appear 120 times. Then support(bread ⇒ butter) = 120/1000 = 0.12 (12% of all baskets contain both); confidence = 120/300 = 0.40 (40% of bread buyers also buy butter); lift = 0.40 / (200/1000) = 0.40 / 0.20 = <b>2.0</b>. A lift of 2 means buying bread doubles the tendency to buy butter relative to the baseline — a genuine association. Lift = 1 means independence; lift &lt; 1 means the items actually discourage each other. Confidence alone can mislead: if butter were in 90% of baskets, a confidence of 0.9 might simply reflect a popular item, and lift would reveal that.</p>
       <div class="def"><b>Edge cases for association rules:</b> very low support rules are usually noise and are discarded with a <i>minimum support</i> threshold; the number of candidate itemsets grows exponentially (2ᵈ for d items), which is why Apriori uses the downward-closure property — any frequent itemset must have all of its subsets frequent. Rare-item rules with high confidence are often artefacts of a tiny denominator, so always report support alongside confidence.</div>
-      <h3>Dimensionality reduction — the geometry</h3>
+      <h3 id="sec-3-12">Dimensionality reduction — the geometry</h3>
       <p>If d features are highly correlated, the data effectively lives on a lower-dimensional surface embedded in ℝᵈ. Principal Component Analysis (Module 4) finds the directions of largest variance and projects onto them; the projection keeps the geometry that matters and discards the redundancy. Formally, with centred data matrix X (n × d) and covariance S = XᵀX/(n − 1), PCA solves</p>
       <div class="formula">\[\max_{\lVert w\rVert=1} w^{T}Sw \quad\Longrightarrow\quad Sw=\lambda w\]</div>
       <p>so the optimal directions are eigenvectors of S and the variance captured by each is the corresponding eigenvalue. This is a clean example of the "objective + search" pattern: the objective is variance retained, the search is eigendecomposition.</p>
@@ -480,7 +490,7 @@ return h</code></pre>
       <p><b>Q-learning</b> turns the optimality equation into a stochastic, model-free update. After observing (s, a, r, s′):</p>
       <div class="formula">\[Q(s,a)\;\leftarrow\;Q(s,a)+\alpha\Bigl[\underbrace{r+\gamma\max_{a'}Q(s',a')}_{\text{target}}\;-\;Q(s,a)\Bigr]\]</div>
       <p>The bracket is the <b>temporal-difference error</b>: the difference between the new estimate and the old one. α is the learning rate. Notice the structural similarity to the perceptron and to logistic-regression updates seen later: <i>new = old + learning-rate × (target − current)</i>. All three are instances of stochastic approximation.</p>
-      <h3>Worked Q-value update</h3>
+      <h3 id="sec-3-13">Worked Q-value update</h3>
       <p>Two states, s₁ and s₂. From s₁, action a₁ gives r = 2 and lands in s₂; from s₂, action a₂ gives r = 5 and terminates. Let γ = 0.8, α = 0.5, and initialise all Q = 0. First update the terminal transition: Q(s₂, a₂) ← 0 + 0.5[5 + 0.8·0 − 0] = <b>2.5</b>. Then the s₁ transition: Q(s₁, a₁) ← 0 + 0.5[2 + 0.8·max(2.5, 0) − 0] = 0.5[2 + 2.0] = <b>2.0</b>. Repeating these updates with many samples drives Q toward the true discounted returns; the greedy policy then picks the action with the largest Q.</p>
       <div class="def"><b>Exploration vs exploitation:</b> always taking the current best action (<i>exploitation</i>) can lock the agent into a suboptimal policy because untried actions may be better. ε-greedy chooses a random action with probability ε and the greedy action otherwise. Decaying ε from, say, 1.0 to 0.05 explores early and exploits later. This is the RL counterpart of the bias–variance trade-off: exploration reduces the bias caused by insufficient experience; exploitation reduces the variance of the learned policy.</div>
       <div class="def"><b>How RL differs from supervised learning — exam version:</b> supervised learning receives the correct output for every example and is given a fixed dataset; RL receives only a scalar reward, often delayed, and the data is generated by the agent's own actions (the training distribution depends on the current policy). This is why RL must handle credit assignment and exploration, and why it is used for sequential decisions (games, robotics, scheduling) rather than one-shot prediction.</div>
@@ -495,7 +505,7 @@ return h</code></pre>
       <p>Substituting the second line into the first gives the form used all semester, with the hypothesis H and data D:</p>
       <div class="formula">\[P(H\mid D)=\frac{P(D\mid H)\,P(H)}{\sum_{h'}P(D\mid h')P(h')}\;\propto\;P(D\mid H)\,P(H)\]</div>
       <p>The denominator does not depend on H, so when we only need to <i>compare</i> hypotheses we can drop it and work with the unnormalised product likelihood × prior. This single observation is why Naive Bayes (Module 2) and MAP estimation need no evidence term.</p>
-      <h3>Worked example — a medical screening test</h3>
+      <h3 id="sec-3-14">Worked example — a medical screening test</h3>
       <p>A disease has prevalence P(D⁺) = 0.01. A test has sensitivity P(T⁺ | D⁺) = 0.99 and specificity P(T⁻ | D⁻) = 0.95, so the false-positive rate is P(T⁺ | D⁻) = 0.05. A patient tests positive. What is P(diseased | positive)?</p>
       <div class="formula">\[P(T^{+})=0.99(0.01)+0.05(0.99)=0.0099+0.0495=0.0594\]</div>
       <div class="formula">\[P(D^{+}\mid T^{+})=\frac{0.0099}{0.0594}=0.1\overline{6}\approx 16.7\%\]</div>
@@ -509,13 +519,13 @@ return h</code></pre>
     <div class="head"><span class="num">22</span><h2 id="sec-21">MLE Derivation Recipes — Bernoulli, Binomial and the Shape of Likelihood</h2><span class="tag">Worked estimation</span></div>
     <div class="card full">
       <p>The likelihood principle says: given data, prefer the parameter value under which that data was most probable. Formally L(θ) = Πᵢ p(xᵢ | θ) for i.i.d. observations, and the MLE is θ̂ = argmax L(θ). Maximising L is equivalent to maximising ℓ(θ) = log L(θ) because log is strictly increasing; the log converts products into sums and powers into coefficients, which is what makes the derivatives tractable.</p>
-      <h3>Bernoulli / binomial — full derivation</h3>
+      <h3 id="sec-3-15">Bernoulli / binomial — full derivation</h3>
       <p>A coin comes up heads with probability θ. Code heads as x = 1, tails as x = 0, so p(x | θ) = θˣ(1 − θ)¹⁻ˣ. For n independent tosses with h heads and n − h tails:</p>
       <div class="formula">\[L(\theta)=\binom{n}{h}\theta^{h}(1-\theta)^{n-h},\qquad \ell(\theta)=\text{const}+h\ln\theta+(n-h)\ln(1-\theta)\]</div>
       <div class="formula">\[\frac{d\ell}{d\theta}=\frac{h}{\theta}-\frac{n-h}{1-\theta}=0\;\Longrightarrow\;h(1-\theta)=(n-h)\theta\;\Longrightarrow\;h=n\theta\;\Longrightarrow\;\hat\theta_{\mathrm{MLE}}=\frac{h}{n}\]</div>
       <div class="formula">\[\frac{d^{2}\ell}{d\theta^{2}}=-\frac{h}{\theta^{2}}-\frac{n-h}{(1-\theta)^{2}}&lt;0\]\]</div>
       <p>The negative second derivative confirms a maximum (the log-likelihood is concave). <b>Worked:</b> 7 heads in 10 tosses gives θ̂ = 7/10 = 0.7. The log-likelihood at 0.7 is 10·? — more precisely 7 ln 0.7 + 3 ln 0.3 + ln(120) ≈ 7(−0.3567) + 3(−1.2040) + 4.7875 = −2.4969 − 3.6120 + 4.7875 = <b>−1.3214</b> (including the binomial coefficient), versus −1.665 at θ = 0.5, confirming the maximum sits at 0.7.</p>
-      <h3>MAP with a Beta prior</h3>
+      <h3 id="sec-3-16">MAP with a Beta prior</h3>
       <p>Put a Beta(α, β) prior on θ, whose density is proportional to θᵅ⁻¹(1 − θ)ᵝ⁻¹. Multiplying likelihood by prior and taking logs gives ℓ + (α − 1)ln θ + (β − 1)ln(1 − θ), so</p>
       <div class="formula">\[\hat\theta_{\mathrm{MAP}}=\frac{h+\alpha-1}{n+\alpha+\beta-2}\qquad\text{and the posterior mean}=\frac{h+\alpha}{n+\alpha+\beta}\]</div>
       <p><b>Worked:</b> with a symmetric Beta(2, 2) prior (which gently prefers a fair coin), h = 7, n = 10: θ̂<sub>MAP</sub> = (7 + 1)/(10 + 2) = 8/12 = <b>0.6667</b>; the posterior mean is (7 + 2)/(10 + 4) = 9/14 ≈ <b>0.6429</b>. As n grows the data term dominates and MAP, MLE and the posterior mean converge; when n is tiny the prior dominates. This is the same shrinkage behaviour as Ridge regression, with the prior playing the role of the penalty.</p>
@@ -526,13 +536,13 @@ return h</code></pre>
   <div class="section">
     <div class="head"><span class="num">23</span><h2 id="sec-22">Poisson, Exponential and Gaussian — Derivations with Second Derivatives and Checks</h2><span class="tag">Worked estimation</span></div>
     <div class="card full">
-      <h3>Poisson — count data</h3>
+      <h3 id="sec-3-17">Poisson — count data</h3>
       <p>p(x | λ) = e<sup>−λ</sup>λˣ/x!, so ℓ(λ) = −nλ + (Σxᵢ)ln λ − Σ ln(xᵢ!). Differentiating gives dℓ/dλ = −n + (Σxᵢ)/λ and d²ℓ/dλ² = −(Σxᵢ)/λ² &lt; 0 (for positive counts): a maximum at λ̂ = x̄. <b>Worked:</b> counts 3, 5, 4, 6, 2 give Σx = 20, n = 5, λ̂ = 4 events/hour. The model assumes mean = variance (equidispersion); if the sample variance greatly exceeds the mean the Poisson model is inadequate and a negative-binomial model is preferred — a classic assumption check.</p>
-      <h3>Exponential — waiting times</h3>
+      <h3 id="sec-3-18">Exponential — waiting times</h3>
       <p>p(x | λ) = λe<sup>−λx</sup> for x ≥ 0, so ℓ(λ) = n ln λ − λΣxᵢ, dℓ/dλ = n/λ − Σxᵢ, d²ℓ/dλ² = −n/λ² &lt; 0, giving λ̂ = 1/x̄. <b>Worked:</b> a mean wait of 5 minutes gives λ̂ = 0.2 per minute. Notice the contrast with Poisson: the rate is the mean count but the <i>reciprocal</i> of the mean waiting time. A common exam slip is to write λ̂ = x̄ for the exponential — do not.</p>
       <div class="formula">\[P(X&gt;s+t\mid X&gt;s)=\frac{e^{-\lambda(s+t)}}{e^{-\lambda s}}=e^{-\lambda t}=P(X&gt;t)\]</div>
       <p>This is the <b>memorylessness</b> property: the probability of waiting another t minutes does not depend on how long you have already waited. It is unique to the exponential among continuous distributions and is the reason the exponential is the natural model for inter-arrival times in a Poisson process.</p>
-      <h3>Gaussian — two parameters and the bias of σ̂²</h3>
+      <h3 id="sec-3-19">Gaussian — two parameters and the bias of σ̂²</h3>
       <p>For N(μ, σ²):</p>
       <div class="formula">\[\ell(\mu,\sigma^{2})=-\frac{n}{2}\ln(2\pi\sigma^{2})-\frac{1}{2\sigma^{2}}\sum_{i}(x_i-\mu)^{2}\]</div>
       <div class="formula">\[\frac{\partial\ell}{\partial\mu}=\frac{1}{\sigma^{2}}\sum_i(x_i-\mu)=0\Rightarrow\hat\mu=\bar x;\qquad \frac{\partial\ell}{\partial\sigma^{2}}=-\frac{n}{2\sigma^{2}}+\frac{1}{2\sigma^{4}}\sum_i(x_i-\bar x)^{2}=0\Rightarrow\hat\sigma^{2}=\frac{1}{n}\sum_i(x_i-\bar x)^{2}\]</div>

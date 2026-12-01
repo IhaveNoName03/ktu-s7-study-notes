@@ -43,6 +43,16 @@
     </nav>
   </div>
 </header>
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><span aria-current="page">Ethical Hacking</span></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><a href="module-5.html" aria-current="page">Covering Tracks, Logging &amp; Privilege Escalation</a></li>
+  </ol>
+</nav>
 <main id="main">
 
 <section class="hero">
@@ -64,7 +74,7 @@
       <p>After gaining access, an attacker erases evidence — disables auditing, clears logs, modifies
       logs/registry, removes created files/folders. This extends the "maintaining access" phase.</p>
       <div class="stack">
-        <div class="card"><h3>Hiding malicious processes</h3><p>Run under genuine OS process names; Task Manager shows disproportionate resource use. <b>Covert channels</b> tunnel traffic in overlooked protocols (DNS/ICMP) — indicator = large ICMP/DNS volumes, zone transfers.</p></div>
+        <div class="card"><h3 id="sec-3-0">Hiding malicious processes</h3><p>Run under genuine OS process names; Task Manager shows disproportionate resource use. <b>Covert channels</b> tunnel traffic in overlooked protocols (DNS/ICMP) — indicator = large ICMP/DNS volumes, zone transfers.</p></div>
         <div class="card"><h4>Why it matters</h4><p>Anti-forensics slows incident response and lets the attacker keep access. Defenders rely on logging integrity (see §04).</p></div>
       </div>
     </div>
@@ -99,7 +109,7 @@
     <div class="head"><span class="num">03</span><h2 id="sec-2">Defenses Against Log &amp; Accounting Attacks</h2>
       <span class="tag">Hardening</span></div>
     <div class="stack">
-      <div class="card"><h3>Activate logging</h3><p>Turn on auditing so events are actually captured.</p></div>
+      <div class="card"><h3 id="sec-3-1">Activate logging</h3><p>Turn on auditing so events are actually captured.</p></div>
       <div class="card"><h4>Proper permissions</h4><p>Restrict who can read/modify logs.</p></div>
       <div class="card"><h4>Separate logging server</h4><p>Ship logs off-box (SIEM) so local tampering loses the copy.</p></div>
       <div class="card"><h4>Encrypt log files</h4><p>Prevent casual reading/modification.</p></div>
@@ -116,7 +126,7 @@
       <p>A <b>covert channel</b> hides data while it moves. <b>Data-hiding techniques:</b> hidden partitions,
       file extensions, hidden attribute, bit-shifting, encryption, password protection.</p>
       <div class="stack">
-        <div class="card"><h3>File manipulation</h3><p>Names/extensions/hidden attribute (e.g. common with FAT systems; place sensitive info on free space).</p></div>
+        <div class="card"><h3 id="sec-3-2">File manipulation</h3><p>Names/extensions/hidden attribute (e.g. common with FAT systems; place sensitive info on free space).</p></div>
         <div class="card"><h4>Disk manipulation</h4><p>Hidden partitions; mark a good cluster bad using Norton Disk Edit — type <code>B</code> in the FAT entry for that cluster.</p></div>
         <div class="card"><h4>Bit-shifting</h4><p>Old technique: shift bit patterns to alter byte values so files look like binary executable code. Tool: Hex Workshop.</p></div>
         <div class="card"><h4>Steganography</h4><p>"Hidden writing" — insert data into images/text docs (S-Tools, DPEnvelope, jpgx). Very hard to spot without prior knowledge.</p></div>
@@ -147,7 +157,7 @@
         </table>
       </div>
       <p>Passwords by character class: letters only · numbers only · special only · letters+numbers · letters+special · special+numbers · all three.</p>
-      <h3 style="margin:14px 0 6px;font-size:14.5px">Administrator password guessing</h3>
+      <h3 style="margin:14px 0 6px;font-size:14.5px" id="sec-3-3">Administrator password guessing</h3>
       <ul>
         <li>If <b>NetBIOS TCP/139</b> is open, the most effective break-in is password guessing.</li>
         <li>Connect to an enumerated share (<code>IPC$</code> or <code>C$</code>) and try username/password.</li>
@@ -174,8 +184,8 @@
       control. <b>Five primary methods:</b> Credential exploitation · Vulnerabilities &amp; exploits ·
       Misconfigurations · Malware · Social engineering.</p>
       <div class="stack">
-        <div class="card"><h3><span class="idx">H</span>Horizontal</h3><p>Access rights of another account with <b>similar</b> privileges ("account takeover"). Lower-level accounts broaden the attacker's sphere — basic lateral movement.</p></div>
-        <div class="card"><h3><span class="idx">V</span>Vertical</h3><p>Move from low to <b>higher</b> privilege (e.g. via a buffer overflow) to gain admin/root. Also called a privilege-elevation attack.</p></div>
+        <div class="card"><h3 id="sec-3-4"><span class="idx">H</span>Horizontal</h3><p>Access rights of another account with <b>similar</b> privileges ("account takeover"). Lower-level accounts broaden the attacker's sphere — basic lateral movement.</p></div>
+        <div class="card"><h3 id="sec-3-5"><span class="idx">V</span>Vertical</h3><p>Move from low to <b>higher</b> privilege (e.g. via a buffer overflow) to gain admin/root. Also called a privilege-elevation attack.</p></div>
       </div>
       <div class="def">Attack chain: gain entry → surveil → <b>escalate</b> → clean up (mask source IP, delete logs). Any evidence of presence = an Indicator of Compromise (IoC).</div>
     </div>
@@ -186,7 +196,7 @@
       <span class="tag">Techniques</span></div>
     <div class="card full">
       <div class="stack">
-        <div class="card"><h3>NTFS Alternate Data Streams</h3><p><code>type secret.txt &gt; legit.exe:hidden.txt</code> hides data in a file's stream — invisible in normal dir listings.</p></div>
+        <div class="card"><h3 id="sec-3-6">NTFS Alternate Data Streams</h3><p><code>type secret.txt &gt; legit.exe:hidden.txt</code> hides data in a file's stream — invisible in normal dir listings.</p></div>
         <div class="card"><h4>Timestomping</h4><p>Altering file MAC times to match legit files and dodge "recently changed" filters.</p></div>
         <div class="card"><h4>Hiding evidence by altering event logs</h4><p>Attackers target Windows event logs (anti-forensic, MITRE T1070) to slow response — clearing them (<code>wevtutil cl &lt;log&gt;</code>) or editing events to erase their own IOAs. This is the syllabus's "hiding evidence by altering event log."</p></div>
         <div class="card"><h4>Rootkits</h4><p>Kernel/user-mode code that hides processes, files, and network connections from the OS.</p></div>
@@ -199,7 +209,7 @@
     <div class="head"><span class="num">08</span><h2 id="sec-7">Privilege Escalation — Concrete Paths</h2>
       <span class="tag">Linux / Windows</span></div>
     <div class="stack">
-      <div class="card"><h3>Linux</h3><ul>
+      <div class="card"><h3 id="sec-3-7">Linux</h3><ul>
         <li>Misconfigured <code>sudo</code> (NOPASSWD on shells)</li>
         <li>SUID binaries (<code>find / -perm -4000</code>)</li>
         <li>Writable cron / service files</li>
@@ -259,7 +269,7 @@
       </table>
     </div>
     <div class="card full">
-      <h3>Worked event sequence</h3>
+      <h3 id="sec-3-8">Worked event sequence</h3>
       <pre><code>4625  failed logon for user "a.sharma" x 40 from 10.0.0.9
 4624  successful logon, same user, LogonType 10 (remote interactive)
 4688  process created: powershell.exe -enc ...   (encoded command)
@@ -346,7 +356,7 @@ Because logs were forwarded, the first four events survive on the collector.</co
       <p>Detection uses specialised tools. Alternate-stream scanners list named streams; file-integrity monitoring catches unexpected changes; timeline analysis finds files whose timestamps contradict the activity around them; steganalysis looks for statistical anomalies in images; and entropy measurement flags files that look random. The practical lesson is that hiding raises the cost of discovery but rarely removes it, so layered logging and integrity monitoring remain valuable.</p>
     </div>
     <div class="card full">
-      <h3>Worked alternate-data-stream example</h3>
+      <h3 id="sec-3-9">Worked alternate-data-stream example</h3>
       <pre><code>C:\&gt; type secret.txt &gt; holiday.jpg:hidden.txt
 
   Directory listing shows:  holiday.jpg    245,760 bytes
@@ -401,7 +411,7 @@ Because logs were forwarded, the first four events survive on the collector.</co
       <p>Administrator password guessing is a classic version of the second step. If NetBIOS over TCP port 139 is open, an attacker can attempt logins against the administrative shares — <code>IPC$</code>, <code>C$</code>, <code>Admin$</code>, and the system drive — and a default or unchanged password gives immediate access. Manual guessing starts with a valid account such as Administrator or Guest, builds a prioritised list, and tries entries in order. Automated tools perform the same process with dictionaries. The defensive lessons are to rename or disable default accounts, enforce strong unique passwords, close unnecessary ports, and alert on repeated failures against administrative shares.</p>
     </div>
     <div class="card full">
-      <h3>Worked end-to-end scenario</h3>
+      <h3 id="sec-3-10">Worked end-to-end scenario</h3>
       <pre><code>1 ENUMERATE   SMB null session -> users: a.sharma, svc_backup; share "Finance"
 2 CRACK       Offline NTLM hashes -> svc_backup = "Summer2019!" (dictionary rule)
 3 ESCALATE    svc_backup is a local admin; token theft yields SYSTEM
@@ -515,7 +525,7 @@ Detections along the way:
       </table>
     </div>
     <div class="card full">
-      <h3>Module glossary</h3>
+      <h3 id="sec-3-11">Module glossary</h3>
       <p><b>Anti-forensics</b> — techniques that remove or falsify evidence. <b>Covert channel</b> — communication through an unintended mechanism. <b>Alternate data stream</b> — hidden data attached to an NTFS file. <b>Timestomping</b> — altering file timestamps. <b>Steganography</b> — hiding the existence of a message. <b>Salt</b> — random data added before hashing a password. <b>Vertical escalation</b> — moving to higher privilege; <b>horizontal</b> — moving to another account at the same level. <b>Persistence</b> — a mechanism that survives reboot. <b>IoC</b> — an indicator of compromise. <b>Order of volatility</b> — collecting fragile evidence first.</p>
     </div>
     <div class="def"><b>Final exam tip:</b> End every Module 5 answer with the defender's architectural answer — centralised, append-only logging with synchronised clocks and endpoint telemetry — because it defeats hiding, escalation concealment, and track removal at the same time.</div>
@@ -524,7 +534,7 @@ Detections along the way:
   <div class="section">
     <div class="head"><span class="num">E13</span><h2 id="sec-20">Investigation Scenarios</h2><span class="tag">Worked practice</span></div>
     <div class="card full">
-      <h3>Scenario A — the cleared log that did not disappear</h3>
+      <h3 id="sec-3-12">Scenario A — the cleared log that did not disappear</h3>
       <p>An administrator notices that the Security log on a file server ends abruptly at 02:14. The local log shows no events after that time, and the maximum size has not been reached. Rather than assuming the server simply stopped logging, the analyst checks the collector. It holds hundreds of events from the same host after 02:14, including a 4688 process creation for a script interpreter and a 4624 logon with an unusual account. The timeline from the collector shows that someone ran <code>wevtutil cl Security</code> moments after the suspicious process started. Because forwarding was configured, the attacker wiped only the local copy. The investigation proceeds from the surviving central records, the host is isolated, and the account is disabled. <b>Lesson:</b> a gap in a local log is an indicator, not the end of the evidence.</p>
       <h4>Scenario B — the password that was never cracked</h4>
       <p>A user reports that files in a shared folder were encrypted overnight. The obvious suspicion is that an attacker cracked the user's password, but the authentication logs show only normal logins from the usual device. Further analysis finds that the user had authenticated to a compromised workstation earlier in the day, and a high-privilege token from that session was reused to access the share. No offline cracking was required; the attacker rode an existing authenticated session. The response therefore includes revoking all tokens, rebuilding the workstation, reviewing where privileged accounts are allowed to log on, and training users not to enter credentials on shared systems. <b>Lesson:</b> not every credential attack involves guessing passwords; token reuse bypasses the whole cracking problem.</p>

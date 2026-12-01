@@ -45,12 +45,16 @@ const SUBJECTS = [
 ];
 
 const PAGES = {
-  "ethical-hacking-site": ["index", "exam-guide", "question-bank", "solved-papers", "module-1", "module-2", "module-3", "module-4", "module-5"],
+  "ethical-hacking-site": ["index", "exam-guide", "question-bank", "solved-papers", "module-1", "module-2", "module-3", "module-4", "module-5",
+    "exam-a", "exam-b", "exam-cheatsheet", "exam-c", "exam-coverage", "exam-d", "exam-hub", "exam-syllabus",
+    "m1-1", "m1-2", "m1-3", "m2-1", "m2-2", "m2-3", "m3-1", "m4-1", "m5-1", "m-t1", "papers"],
   "renewable-energy-site":
     ["index", "m-t1", "m1-1", "m1-2", "m1-3", "m2-1", "m2-2", "m3-1", "m4-1", "m5-1", "papers"],
   "industrial-safety-site":
     ["index", "m-t1", "m1-1", "m2-1", "m3-1", "m3-2", "m4-1", "m5-1", "papers"],
-  "machine-learning-site": ["index", "exam-guide", "question-bank", "solved-papers", "module-1", "module-2", "module-3", "module-4", "module-5"]
+  "machine-learning-site": ["index", "exam-guide", "question-bank", "solved-papers", "module-1", "module-2", "module-3", "module-4", "module-5",
+    "exam-a", "exam-b", "exam-cheatsheet", "exam-c", "exam-hub",
+    "m1-1", "m1-2", "m2-1", "m2-2", "m3-1", "m3-2", "m4-1", "m4-2", "m5-1", "m5-2", "m-t1", "papers"]
 };
 
 const FONTS = [

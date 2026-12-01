@@ -57,6 +57,16 @@
     </nav>
   </div>
 </header>
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><span aria-current="page">Machine Learning</span></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><a href="module-2.html" aria-current="page">Regression, Classification, Naive Bayes &amp; Decision Trees</a></li>
+  </ol>
+</nav>
 <main id="main">
 
 <section class="hero">
@@ -82,13 +92,13 @@
 
       <div class="stack" style="margin-top:14px">
         <div class="card">
-          <h3><span class="sym">+</span>Linear Regression — One Variable</h3>
+          <h3 id="sec-3-0"><span class="sym">+</span>Linear Regression — One Variable</h3>
           <p>The model is a straight line: <b>h(x) = θ₀ + θ₁x</b>. There are two parameters — the intercept <b>θ₀</b> (where the line crosses the y-axis) and
           the slope <b>θ₁</b> (how steep the line is). We choose the θ's so that the line is as close as possible to all the training points.</p>
           <p>For one input, the fit is a line. For <b>θ₀ = 0, θ₁ = 1.5</b>, the prediction at <b>x = 2</b> is <b>h(2) = 0 + 1.5·2 = 3.0</b>.</p>
         </div>
         <div class="card">
-          <h3><span class="sym">+</span>Linear Regression — Multiple Variables</h3>
+          <h3 id="sec-3-1"><span class="sym">+</span>Linear Regression — Multiple Variables</h3>
           <p>With <b>D</b> input features the model becomes <b>h(x) = θ₀ + θ₁x₁ + θ₂x₂ + ... + θ<sub>D</sub>x<sub>D</sub></b>. Each feature gets its own weight, and the fit
           is now a <b>plane</b> (one feature), a <b>hyperplane</b> (many features), not a line. The learning problem is the same in structure — find θ that
           minimises the prediction error — but the number of parameters grows with <b>D</b>.</p>
@@ -123,12 +133,12 @@
       better fit.</p>
       <p class="eq">\[J(\theta_0,\theta_1)=\frac{1}{2m}\sum_{i=1}^{m}\bigl(h(x^{(i)})-y^{(i)}\bigr)^{2}\]</p>
       <div class="card">
-        <h3>Why this form</h3>
+        <h3 id="sec-3-2">Why this form</h3>
           <p>The <b>1/m</b> averages the error over all <b>m</b> examples, so the score does not grow with dataset size. The <b>1/2</b> is a convenience: when we take
           the derivative to minimise J, the square's factor of 2 cancels the 1/2, leaving clean expressions. It does not change where the minimum is.</p>
         </div>
         <div class="card">
-          <h3><span class="idx">Squared</span>Why square the error</h3>
+          <h3 id="sec-3-3"><span class="idx">Squared</span>Why square the error</h3>
           <p>Squaring makes every error positive (a prediction above and below the truth do not cancel), and it penalises large errors more heavily. It also gives a
           smooth, differentiable function that gradient-based methods can optimise easily.</p>
         </div>
@@ -141,7 +151,7 @@
     <div class="head"><span class="num">03</span><h2 id="sec-2">Solution Methods — Gradient Descent &amp; Closed Form</h2><span class="tag">Finding the best θ</span></div>
     <div class="stack">
       <div class="card">
-        <h3><span class="sym">▼</span>Gradient Descent</h3>
+        <h3 id="sec-3-4"><span class="sym">▼</span>Gradient Descent</h3>
         <p>An iterative method: start with some θ (often zeros), then repeatedly take a small step in the direction that <b>reduces</b> J the fastest — that is, opposite
         to the gradient. Repeat until J stops improving. The size of each step is the <b>learning rate α</b>.</p>
         <p class="eq">\[\theta_j := \theta_j - \alpha\,\frac{\partial J}{\partial\theta_j}\]</p>
@@ -149,18 +159,18 @@
         step the opposite way, a little at a time. Eventually you reach a low point.</div>
       </div>
       <div class="card">
-        <h3><span class="sym">=</span>Closed-Form (Normal Equation)</h3>
+        <h3 id="sec-3-5"><span class="sym">=</span>Closed-Form (Normal Equation)</h3>
         <p>A direct formula that gives the optimal θ in one step, without iterating. It solves ∂J/∂θ = 0 analytically. The price is computation: it requires inverting a
         <b>D×D</b> matrix.</p>
         <p class="eq">\[\theta=(X^{T}X)^{-1}X^{T}y\]</p>
       <div class="stack" style="margin-top:10px">
         <div class="card">
-          <h3><span class="idx">Underfitting</span></h3>
+          <h3 id="sec-3-6"><span class="idx">Underfitting</span></h3>
           <p>The model is too simple to capture the pattern — high error on both training and test data. A straight line fit to clearly curved data underfits. The model has <b>high
           bias</b>: its assumptions are wrong for the data.</p>
         </div>
         <div class="card">
-          <h3><span class="idx">Overfitting</span></h3>
+          <h3 id="sec-3-7"><span class="idx">Overfitting</span></h3>
           <p>The model is too flexible — near-zero error on training data but high error on test data. A high-degree polynomial through every point overfits. The model has <b>high
           variance</b>: small changes in the training data produce very different fits.</p>
         </div>
@@ -181,13 +191,13 @@
       <p class="eq">J<sub>regularized</sub> =\[J_{\text{reg}}=J(\theta)+\lambda\cdot(\text{penalty on }\theta)\]) + λ · (penalty on θ)</p>
       <div class="stack" style="margin-top:6px">
         <div class="card">
-          <h3><span class="idx">Ridge</span>L2 regularization</h3>
+          <h3 id="sec-3-8"><span class="idx">Ridge</span>L2 regularization</h3>
           <p>Adds <b>λ Σ θⱼ²</b> — the sum of squared parameters — to the cost. It gently shrinks all weights toward zero but rarely makes them exactly zero. It is the default
           regularizer for most regression tasks and works well when many features each contribute a little.</p>
           <p class="eq">\[J = \frac{1}{2m}\sum(h-y)^{2} + \lambda\sum\theta_j^{2}\]</p>
         </div>
         <div class="card">
-          <h3><span class="idx">Lasso</span>L1 regularization</h3>
+          <h3 id="sec-3-9"><span class="idx">Lasso</span>L1 regularization</h3>
           <p>Adds <b>λ Σ |θⱼ|</b> — the sum of absolute parameter values. Because the penalty is on the absolute value, it tends to drive some weights to <b>exactly zero</b>. This
           performs <b>feature selection</b>: irrelevant features get zero weight and disappear from the model.</p>
           <p class="eq">\[J = \frac{1}{2m}\sum(h-y)^{2} + \lambda\sum|\theta_j|\]</p>
@@ -269,10 +279,10 @@
       <div class="def"><b>Start with your best guess. Then let the evidence shift it.</b> That is Bayes' theorem in plain English. Your "guess before evidence" is the <b>prior</b>; "how strongly this evidence points at each answer" is the <b>likelihood</b>; your "updated guess after evidence" is the <b>posterior</b>.</div>
       <p><b>An example you already do.</b> You wake up and guess "probably not raining" — it's usually dry (that's your prior). You look outside and see <b>dark clouds</b> (evidence). Dark clouds are far more common on rainy days than dry days, so the evidence <b>shifts</b> your belief toward "it will rain" (posterior). Naïve Bayes just does this counting-and-shifting maths formally, for any number of features at once.</p>
 
-      <h3>Why "naïve"?</h3>
+      <h3 id="sec-3-10">Why "naïve"?</h3>
       <p>It assumes each feature is <b>independent</b> of the others <i>once you know the class</i> — e.g. "given that an email is spam, the words 'free' and 'click' don't influence each other." That is usually <b>false</b> in real life (words do correlate). But the naïve shortcut works surprisingly well and needs <b>much less data</b>, because it estimates each feature on its own instead of every possible combination. That trade-off is the entire reason the method exists.</p>
 
-      <h3>Bayes' theorem, slowly</h3>
+      <h3 id="sec-3-11">Bayes' theorem, slowly</h3>
       <div class="qbox">
         <h4>Bayes' theorem</h4>
         <p class="eq">\[P(\text{class} \mid \text{evidence}) = \dfrac{P(\text{evidence} \mid \text{class}) \cdot P(\text{class})}{P(\text{evidence})}\]</p>
@@ -293,7 +303,7 @@
     <div class="card full">
       <p>A <b>decision tree</b> is a non-linear model (uses supervised learning) that splits data at each internal node by the attribute that best separates the classes; leaf nodes hold the predicted class. <b>ID3</b> picks the split using <b>entropy</b> (impurity) and <b>information gain</b>.</p>
       <div class="qbox">
-        <h3>Entropy of a set S (binary)</h3>
+        <h3 id="sec-3-12">Entropy of a set S (binary)</h3>
         <p class="eq">\[\text{Entropy}(S) = -P_{+}\log_2 P_{+} - P_{-}\log_2 P_{-}\]</p>
       </div>
       <div class="qbox">
@@ -372,7 +382,7 @@
       <p>To minimise, use two matrix-calculus identities: ∇<sub>θ</sub>(θᵀAθ) = (A + Aᵀ)θ and ∇<sub>θ</sub>(bᵀθ) = b. Expanding J = (1/2m)(θᵀXᵀXθ − 2yᵀXθ + yᵀy) and differentiating gives</p>
       <div class="formula">\[\nabla_\theta J=\frac{1}{m}\bigl(X^{T}X\theta-X^{T}y\bigr)=0\quad\Longrightarrow\quad \boxed{\theta=(X^{T}X)^{-1}X^{T}y}\]</div>
       <p>These are the <b>normal equations</b>. Two practical caveats: XᵀX is singular if features are linearly dependent (perfect multicollinearity) or if m &lt; D+1 — use the pseudoinverse or regularisation; and forming the inverse costs O(D³), which is why gradient descent wins for D ≈ 10⁴ or more.</p>
-      <h3>Worked numerical example</h3>
+      <h3 id="sec-3-13">Worked numerical example</h3>
       <p>Three observations: (x, y) = (1, 2), (2, 3), (3, 5). Then</p>
       <div class="formula">\[X=\begin{bmatrix}1&amp;1\\1&amp;2\\1&amp;3\end{bmatrix},\quad y=\begin{bmatrix}2\\3\\5\end{bmatrix},\quad X^{T}X=\begin{bmatrix}3&amp;6\\6&amp;14\end{bmatrix},\quad X^{T}y=\begin{bmatrix}10\\23\end{bmatrix}\]</div>
       <p>The determinant is 3·14 − 6·6 = 42 − 36 = 6, so (XᵀX)⁻¹ = (1/6)[[14, −6], [−6, 3]] and</p>
@@ -388,7 +398,7 @@
       <p>For the one-variable model h(x) = θ₀ + θ₁x the partial derivatives are</p>
       <div class="formula">\[\frac{\partial J}{\partial\theta_0}=\frac{1}{m}\sum_{i=1}^{m}\bigl(h(x^{(i)})-y^{(i)}\bigr),\qquad \frac{\partial J}{\partial\theta_1}=\frac{1}{m}\sum_{i=1}^{m}\bigl(h(x^{(i)})-y^{(i)}\bigr)x^{(i)}\]</div>
       <p>and the simultaneous update is θⱼ ← θⱼ − α ∂J/∂θⱼ. Note the update must use the <i>old</i> values of all parameters — compute both derivatives first, then update both weights.</p>
-      <h3>Worked first iteration</h3>
+      <h3 id="sec-3-14">Worked first iteration</h3>
       <p>Using the same three points, start at θ₀ = θ₁ = 0 with α = 0.1. Predictions are all 0, so residuals are h − y = −2, −3, −5. Then ∂J/∂θ₀ = (−2 − 3 − 5)/3 = −10/3 = −3.333 and ∂J/∂θ₁ = (−2·1 − 3·2 − 5·3)/3 = (−2 − 6 − 15)/3 = −23/3 = −7.667. The update gives θ₀ = 0 − 0.1(−3.333) = <b>+0.333</b>, θ₁ = 0 − 0.1(−7.667) = <b>+0.767</b>. After one step we are already at θ₀ = 1/3 (the optimal intercept!) and θ₁ is about half of its optimum 1.5; further iterations refine the slope. (With larger α the steps overshoot; with smaller α convergence is slower but steadier.)</p>
       <pre><code># Batch gradient descent
 initialise theta = 0 (or small random values), learning rate alpha
@@ -413,7 +423,7 @@ return theta</code></pre>
       <div class="formula">\[\text{Ridge (L2): } J=\frac{1}{2m}\sum_i(h_i-y_i)^2+\lambda\sum_{j=1}^{D}\theta_j^{2}\;\Longrightarrow\;\theta=(X^TX+m\lambda I)^{-1}X^Ty\]</div>
       <div class="formula">\[\text{Lasso (L1): } J=\frac{1}{2m}\sum_i(h_i-y_i)^2+\lambda\sum_{j=1}^{D}|\theta_j|\]</div>
       <p>For ridge, adding λI to XᵀX makes the matrix invertible even under multicollinearity and shrinks every weight toward zero, with an analytic solution. For Lasso the absolute-value penalty has a corner at zero, so the optimum frequently lands exactly on a coordinate axis — some θⱼ = 0 — giving <b>sparse</b> models and automatic feature selection. Elastic Net combines both penalties and is preferred when many correlated features should be kept or dropped together.</p>
-      <h3>Worked shrinkage calculation</h3>
+      <h3 id="sec-3-15">Worked shrinkage calculation</h3>
       <p>Take a one-feature problem (after standardising) with XᵀX = 100 I and Xᵀy = (80, 60)ᵀ for two weights. Ordinary least squares gives θ = (0.8, 0.6). Ridge with mλI added, taking mλ = 100 so the effective denominator becomes 200, gives θ = (0.4, 0.3): every coefficient is halved. With a stronger penalty mλ = 900 the denominator is 1000 and θ = (0.08, 0.06), nearly zero — an underfit model. Choose λ by k-fold cross-validation: try λ ∈ {10⁻³, 10⁻², …, 10³}, compute mean validation error for each, and take the smallest.</p>
       <div class="tablewrap">
         <table>
@@ -441,7 +451,7 @@ return theta</code></pre>
       <p>Maximising ℓ (equivalently minimising cross-entropy −ℓ) with gradient descent yields the remarkably simple update</p>
       <div class="formula">\[\frac{\partial \ell}{\partial w_j}=\sum_t (r_t-y_t)\,x_{tj}\qquad\Longrightarrow\qquad \Delta w_j=\eta\sum_t(r_t-y_t)x_{tj}\]</div>
       <p>The gradient is the input multiplied by the <i>error</i> (desired minus actual). Compare the perceptron rule: identical form, but there the "actual" is a hard 0/1 step; here it is a smooth probability, so the update is graded rather than all-or-nothing.</p>
-      <h3>Worked prediction and loss</h3>
+      <h3 id="sec-3-16">Worked prediction and loss</h3>
       <p>Let b = −3, w = 2 and x = 2. Then z = −3 + 2·2 = 1, and y = σ(1) = 1/(1 + e<sup>−1</sup>) = 1/(1 + 0.3679) = <b>0.7311</b>. The odds are 0.7311/0.2689 = 2.718 = e¹. With a threshold of 0.5 the case is classified positive. If the true label is r = 1, the per-example cross-entropy is −ln(0.7311) = <b>0.3133</b>; if the true label is 0 it is −ln(1 − 0.7311) = −ln(0.2689) = <b>1.3133</b>. The gradient contribution for a positive example is (1 − 0.7311)·x = 0.2689·2 = 0.5378, nudging w upward.</p>
       <div class="def"><b>Decision boundary:</b> the boundary is where y = 0.5, i.e. z = 0, i.e. wᵀx + b = 0 — a straight line/plane/hyperplane even though the output is curved. Adding polynomial features makes the boundary non-linear in the original space while remaining linear in parameters. This is the same "linear in parameters" trick as polynomial regression.</div>
       <div class="def"><b>Multiclass extension:</b> softmax generalises the sigmoid: P(Cₖ | x) = e<sup>zₖ</sup>/Σⱼ e<sup>zⱼ</sup>, with one score zₖ = wₖᵀx + bₖ per class. The scores sum to 1 after exponentiation and normalisation; the loss is the multiclass cross-entropy −Σₖ rₖ ln pₖ. One-vs-rest trains K binary classifiers instead; softmax is preferred when the classes are mutually exclusive because it models competition directly.</div>
@@ -454,7 +464,7 @@ return theta</code></pre>
     <div class="card full">
       <p>Naive Bayes applies Bayes' theorem with the conditional-independence assumption P(x₁ … x<sub>d</sub> | C) = Πᵢ P(xᵢ | C). The classifier is ŷ = argmax<sub>C</sub> P(C) Πᵢ P(xᵢ | C). Because the evidence P(x) is the same for every class it is dropped, and because we compare products of many small numbers it is numerically safer to work with log-probabilities and sums:</p>
       <div class="formula">\[\hat y=\arg\max_C\Bigl[\ln P(C)+\sum_i \ln P(x_i\mid C)\Bigr]\]</div>
-      <h3>Worked spam example with add-one smoothing</h3>
+      <h3 id="sec-3-17">Worked spam example with add-one smoothing</h3>
       <p>Training set: 20 emails, 8 spam and 12 ham, so P(spam) = 0.4 and P(ham) = 0.6. The word "free" appears in 8 of the 8 spam mails and 2 of the 12 ham mails; the word "click" appears in 6 spam and 1 ham. A new email contains both words. Without smoothing P(free | ham) = 2/12, but a zero count anywhere would destroy an entire product. Add-one (Laplace) smoothing therefore adds one to every count:</p>
       <div class="formula">\[P(\text{free}\mid\text{spam})=\frac{8+1}{8+2}=0.75,\quad P(\text{click}\mid\text{spam})=\frac{6+1}{8+2}=0.583\]</div>
       <div class="formula">\[P(\text{free}\mid\text{ham})=\frac{2+1}{12+2}=0.214,\quad P(\text{click}\mid\text{ham})=\frac{1+1}{12+2}=0.143\]</div>
@@ -468,7 +478,7 @@ return theta</code></pre>
     <div class="head"><span class="num">17</span><h2 id="sec-16">ID3 Worked End-to-End — Entropy, Gains, the 0.9544 Example and Pruning</h2><span class="tag">Decision trees</span></div>
     <div class="card full">
       <p>Entropy measures impurity: H(S) = −Σᶜ pᶜ log₂ pᶜ, with H = 0 for a pure set and H = 1 for a balanced binary set. Information gain is the reduction in entropy achieved by a split: Gain(S, A) = H(S) − Σᵥ (|Sᵥ|/|S|) H(Sᵥ). ID3 chooses the attribute with the largest gain at each node. Gain is equivalent to mutual information between the attribute and the target.</p>
-      <h3>Full calculation — the "attractiveness" dataset</h3>
+      <h3 id="sec-3-18">Full calculation — the "attractiveness" dataset</h3>
       <p>Eight examples, target Attractiveness with 3 Yes and 5 No:</p>
       <div class="formula">Entropy(S) = −(3/8)log₂(3/8) − (5/8)log₂(5/8) = <b>0.9544</b>
 
@@ -491,7 +501,7 @@ Eyes: blue → (3Y, 2N), brown → (0Y, 3N)
         if Sv is empty: attach a leaf labelled with majority value of S
         else:           attach subtree ID3(Sv, attributes - {best}, target)
     return the node</code></pre>
-      <h3>Alternative impurity measures</h3>
+      <h3 id="sec-3-19">Alternative impurity measures</h3>
       <div class="formula">\[\text{Entropy: }-p\log_2 p-(1-p)\log_2(1-p)\qquad \text{Gini: }2p(1-p)\qquad \text{Misclassification: }1-\max(p,1-p)\]</div>
       <p>All three are maximal at p = 0.5 and zero at p = 0 or 1; empirically they rarely change the chosen split much. Gini avoids the logarithm (faster) and is used by CART; entropy is used by ID3/C4.5. <b>Gain ratio</b> = Gain(S, A)/SplitInfo(A) corrects entropy's bias toward attributes with many values; SplitInfo = −Σᵥ (|Sᵥ|/|S|) log₂(|Sᵥ|/|S|).</p>
       <div class="def"><b>Pruning — controlling variance:</b> a fully grown tree has zero training error and high variance. <b>Prepruning</b> stops growth early (e.g. no split if a node has fewer than 5% of examples or impurity below a threshold). <b>Postpruning</b> grows the full tree, then uses a separate pruning set to replace a subtree by a leaf whenever the leaf does no worse. Postpruning usually wins because it avoids stopping a split that becomes useful after a different split. Tree depth, minimum samples per leaf and maximum leaves are the knobs a practitioner cross-validates.</div>
@@ -578,7 +588,7 @@ Eyes: blue → (3Y, 2N), brown → (0Y, 3N)
       <p>Convexity matters because it guarantees that any local minimum is global. Linear regression, logistic regression and SVM all have convex objectives, so their training is reproducible and examinable in closed form or by a well-understood quadratic program. Trees and networks are non-convex and rely on greedy search or random initialisation; multiple restarts and cross-validation are essential.</p>
       <div class="formula">\[\text{hinge loss: }\ell(y,f(x))=\max\bigl(0,\,1-y f(x)\bigr),\qquad \text{objective: }\frac{1}{2}\lVert w\rVert^{2}+C\sum_i\max(0,1-y_i(w\cdot x_i+b))\]</div>
       <p>The hinge loss is zero for any correctly classified point beyond the margin, so SVM training is driven only by points near or inside the margin — the algebraic counterpart of sparsity. Logistic regression's cross-entropy, by contrast, is never exactly zero, so every point contributes a small gradient; this is why logistic regression is slower on very large datasets but yields calibrated probabilities.</p>
-      <h3>Worked model-selection decision</h3>
+      <h3 id="sec-3-20">Worked model-selection decision</h3>
       <p>Imagine a dataset with 500 labelled examples and 200 features, of which only 5 are informative. Cross-validated results: ordinary linear regression (with a threshold) scores 0.78 accuracy; Lasso-regularised logistic regression scores 0.89 with 7 non-zero coefficients; a decision tree scores 0.84; an unregularised network scores 0.81. Since Lasso is both the most accurate and selects a sparse model consistent with the known structure, it is the right choice. Note that the comparison is only valid if every model was tuned inside the same folds — otherwise the reported numbers are not comparable.</p>
       <div class="def"><b>Nested cross-validation in one paragraph:</b> the outer loop splits data into (say) 5 folds and produces an unbiased estimate of generalisation; within each outer training set, an inner loop chooses hyperparameters; the chosen model is retrained on the entire outer training set and evaluated on the outer test fold. Averaging the outer fold scores gives the final estimate. This prevents the optimism that comes from tuning λ on the same data used to report performance, and is the rigorous version of the train/validation/test split.</div>
       <div class="def"><b>Exam writing template for "how would you build and validate a classifier?":</b> (1) split data, standardise features inside folds; (2) choose a model family appropriate to the output type; (3) write the objective and name the optimiser; (4) tune complexity by inner cross-validation; (5) report precision/recall/F1 or AUC, not accuracy alone if classes are imbalanced; (6) state the bias–variance diagnosis and the remediation. Six lines, six marks.</div>

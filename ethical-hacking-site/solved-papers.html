@@ -44,6 +44,16 @@
     </nav>
   </div>
 </header>
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><span aria-current="page">Ethical Hacking</span></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><a href="solved-papers.html" aria-current="page">Solved Papers</a></li>
+  </ol>
+</nav>
 <main id="main">
 
 <section class="hero">
@@ -83,7 +93,7 @@
 <p class="note">Paper structure: <strong>Part A</strong> — answer <em>all</em> ten questions, 3 marks each. <strong>Part B</strong> — answer <em>any one</em> full question from each of the five modules (Q11/12, Q13/14, Q15/16, Q17/18, Q19/20), 14 marks each. Both options of every Part B question are answered below.</p>
 <h2 id="sec-4">Part A — Answer all questions (3 marks each)</h2>
 <section class="q" id="a-q1">
-<div class="q-head"><span class="q-no">Q1</span><h3 class="q-title">Elements of information security</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q1</span><h3 class="q-title" id="sec-3-0">Elements of information security</h3><span class="marks">3 marks</span></div>
 <p class="q-text">List the elements of information security.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Information security</strong> (InfoSec) is the practice of protecting the confidentiality, integrity and availability of data and the systems that process it from unauthorised access, use, modification, disruption or destruction. It is conventionally described by the <strong>CIA triad</strong>, extended by several supporting properties.</p>
@@ -115,7 +125,7 @@
 
 </section>
 <section class="q" id="a-q2">
-<div class="q-head"><span class="q-no">Q2</span><h3 class="q-title">Role of a penetration tester</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q2</span><h3 class="q-title" id="sec-3-1">Role of a penetration tester</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Define the role of a penetration tester.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p>A <strong>penetration tester</strong> (ethical hacker) is an authorised security professional who legally simulates real-world attacks against an organisation's systems to discover exploitable weaknesses before malicious actors do. The role is bounded by a signed <strong>rules-of-engagement</strong> document that defines scope, timing, permitted techniques and emergency contacts.</p>
@@ -150,7 +160,7 @@ attacker can get.</p>
 
 </section>
 <section class="q" id="a-q3">
-<div class="q-head"><span class="q-no">Q3</span><h3 class="q-title">Two goals of social engineering</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q3</span><h3 class="q-title" id="sec-3-2">Two goals of social engineering</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What are two goals of social engineering?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Social engineering</strong> is the psychological manipulation of people into performing actions or divulging confidential information, exploiting trust, fear, curiosity, authority or urgency rather than technical flaws. Its two principal goals are:</p>
@@ -170,7 +180,7 @@ attacker can get.</p>
 
 </section>
 <section class="q" id="a-q4">
-<div class="q-head"><span class="q-no">Q4</span><h3 class="q-title">Preventive measures for dumpster diving</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q4</span><h3 class="q-title" id="sec-3-3">Preventive measures for dumpster diving</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Give the preventive measures for dumpster diving.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Dumpster diving</strong> is a physical social-engineering attack in which an attacker retrieves sensitive information from discarded trash — paper documents, CDs, USB drives or old hardware. Prevention combines physical, procedural and technical controls.</p>
@@ -202,7 +212,7 @@ sanitation workers or simply collect bins put out on collection night.</p>
 
 </section>
 <section class="q" id="a-q5">
-<div class="q-head"><span class="q-no">Q5</span><h3 class="q-title">Types of exploits with examples</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q5</span><h3 class="q-title" id="sec-3-4">Types of exploits with examples</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Illustrate the types of exploits with example</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p>An <strong>exploit</strong> is a piece of code, input or technique that takes advantage of a vulnerability to cause an unauthorised, unintended or harmful result. Exploits are commonly classified as follows.</p>
@@ -224,7 +234,7 @@ sanitation workers or simply collect bins put out on collection night.</p>
 
 </section>
 <section class="q" id="a-q6">
-<div class="q-head"><span class="q-no">Q6</span><h3 class="q-title">Detecting Man-in-the-Middle attacks</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q6</span><h3 class="q-title" id="sec-3-5">Detecting Man-in-the-Middle attacks</h3><span class="marks">3 marks</span></div>
 <p class="q-text">How to detect Man in the Middle Attacks.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p>A <strong>Man-in-the-Middle (MITM)</strong> attack secretly relays or alters communication between two parties who believe they are talking directly. Detection focuses on spotting the interception mechanism and its side effects.</p>
@@ -246,7 +256,7 @@ A <strong>Man-in-the-Middle (MITM) attack</strong> occurs when an attacker secre
 
 </section>
 <section class="q" id="a-q7">
-<div class="q-head"><span class="q-no">Q7</span><h3 class="q-title">Security challenges with routers</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q7</span><h3 class="q-title" id="sec-3-6">Security challenges with routers</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Define the security challenges with routers.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p>Routers are the traffic directors of a network, and their compromise can expose or disable an entire organisation. The main security challenges are:</p>
@@ -278,7 +288,7 @@ confidentiality, integrity and availability difficult in that environment.</p>
 
 </section>
 <section class="q" id="a-q8">
-<div class="q-head"><span class="q-no">Q8</span><h3 class="q-title">Generations of firewall</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q8</span><h3 class="q-title" id="sec-3-7">Generations of firewall</h3><span class="marks">3 marks</span></div>
 <p class="q-text">List the generations of firewall.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p>Firewall technology has evolved through five broad generations, each filtering at a higher level of the OSI model:</p>
@@ -298,7 +308,7 @@ confidentiality, integrity and availability difficult in that environment.</p>
 
 </section>
 <section class="q" id="a-q9">
-<div class="q-head"><span class="q-no">Q9</span><h3 class="q-title">Hiding evidence by altering logs</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q9</span><h3 class="q-title" id="sec-3-8">Hiding evidence by altering logs</h3><span class="marks">3 marks</span></div>
 <p class="q-text">How can we hide evidence by altering logs?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Log tampering</strong> is an anti-forensic technique in which an attacker modifies or removes the audit trail so an intrusion cannot be reconstructed. Common methods:</p>
@@ -332,7 +342,7 @@ forwarded logs may be intercepted before they reach the collector.</p>
 
 </section>
 <section class="q" id="a-q10">
-<div class="q-head"><span class="q-no">Q10</span><h3 class="q-title">Horizontal privilege escalation</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q10</span><h3 class="q-title" id="sec-3-9">Horizontal privilege escalation</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Define horizontal escalation technique.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Horizontal privilege escalation</strong> (horizontal movement) is an attack in which a user accesses the data or functions of another user who has the <em>same</em> privilege level, without elevating their own rights. It contrasts with <strong>vertical escalation</strong>, where a low-privilege user becomes an administrator or root.</p>
@@ -351,7 +361,7 @@ forwarded logs may be intercepted before they reach the collector.</p>
 <h2 id="sec-5">Part B — Answer any one full question from each module (14 marks each)</h2>
 <p class="note">Each module offers two options; both are answered below. Structure a 14-mark answer with the (a) part, the (b) part, a diagram or table where relevant, attack mechanism <em>and</em> countermeasures, and a concluding exam tip.</p>
 <section class="q" id="a-q11">
-<div class="q-head"><span class="q-no">Q11</span><h3 class="q-title">OSSTMM modules & OWASP risks (Module I)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q11</span><h3 class="q-title" id="sec-3-10">OSSTMM modules & OWASP risks (Module I)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">a) Explain the four modules in OSSTMM. b) Describe the security risk reported using OWASP.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) The four modules of OSSTMM — 6 marks</p>
@@ -386,7 +396,7 @@ forwarded logs may be intercepted before they reach the collector.</p>
 </div></details>
 </section>
 <section class="q" id="a-q12">
-<div class="q-head"><span class="q-no">Q12</span><h3 class="q-title">Security challenges & vulnerability assessment (Module I)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q12</span><h3 class="q-title" id="sec-3-11">Security challenges & vulnerability assessment (Module I)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">a) Illustrate the six security challenges in information security. b) Explain vulnerability assessment and its types.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Six security challenges — 6 marks</p>
@@ -432,7 +442,7 @@ forwarded logs may be intercepted before they reach the collector.</p>
 </div></details>
 </section>
 <section class="q" id="a-q13">
-<div class="q-head"><span class="q-no">Q13</span><h3 class="q-title">Viruses vs worms & DoS attacks (Module II)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q13</span><h3 class="q-title" id="sec-3-12">Viruses vs worms & DoS attacks (Module II)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">a) Compare virus and worms. b) Explain Denial-of-Service attacks and its types.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Virus versus worm — 8 marks</p>
@@ -469,7 +479,7 @@ Defence: CDN/Anycast → rate-limit → SYN cookies → WAF/IPS → scrub centre
 </div></details>
 </section>
 <section class="q" id="a-q14">
-<div class="q-head"><span class="q-no">Q14</span><h3 class="q-title">Proxy vs packet firewalls & footprinting scans (Module II)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q14</span><h3 class="q-title" id="sec-3-13">Proxy vs packet firewalls & footprinting scans (Module II)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">a) Differentiate proxy and packet firewalling. b) Explain scanning method in footprinting and its types.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Proxy versus packet-filtering firewall — 6 marks</p>
@@ -506,7 +516,7 @@ Defence: CDN/Anycast → rate-limit → SYN cookies → WAF/IPS → scrub centre
 </div></details>
 </section>
 <section class="q" id="a-q15">
-<div class="q-head"><span class="q-no">Q15</span><h3 class="q-title">Remote attack classifications & brute force (Module III)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q15</span><h3 class="q-title" id="sec-3-14">Remote attack classifications & brute force (Module III)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">a) Illustrate the classifications of remote attacks. b) Explain the method of brute force attack and its types.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Classifications of remote attacks — 6 marks</p>
@@ -545,7 +555,7 @@ Defence: CDN/Anycast → rate-limit → SYN cookies → WAF/IPS → scrub centre
 </div></details>
 </section>
 <section class="q" id="a-q16">
-<div class="q-head"><span class="q-no">Q16</span><h3 class="q-title">Network sniffers & SMTP confidentiality breach (Module III)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q16</span><h3 class="q-title" id="sec-3-15">Network sniffers & SMTP confidentiality breach (Module III)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">a) Describe the types of network sniffers. b) With an example, How an attacker breaks the confidentiality using SMTP.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Types of network sniffers — 6 marks</p>
@@ -579,7 +589,7 @@ Poisoned:    PC-A ──► Attacker ◄── Server   (B forwards &amp; captur
 </div></details>
 </section>
 <section class="q" id="a-q17">
-<div class="q-head"><span class="q-no">Q17</span><h3 class="q-title">Routers vs honeypots & web server operation (Module IV)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q17</span><h3 class="q-title" id="sec-3-16">Routers vs honeypots & web server operation (Module IV)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">a) Compare the advantages and disadvantages of Routers and Honeypots b) Describe the working of a Web Server.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Routers versus honeypots — 8 marks</p>
@@ -617,7 +627,7 @@ Poisoned:    PC-A ──► Attacker ◄── Server   (B forwards &amp; captur
 </div></details>
 </section>
 <section class="q" id="a-q18">
-<div class="q-head"><span class="q-no">Q18</span><h3 class="q-title">Cross-site scripting & compromised mobile phone (Module IV)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q18</span><h3 class="q-title" id="sec-3-17">Cross-site scripting & compromised mobile phone (Module IV)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">a) Explain the working of Cross-Site scripting technique. b) What happens when a mobile phone is hacked? How can we prevent it?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Working of Cross-Site Scripting (XSS) — 6 marks</p>
@@ -657,7 +667,7 @@ Poisoned:    PC-A ──► Attacker ◄── Server   (B forwards &amp; captur
 </div></details>
 </section>
 <section class="q" id="a-q19">
-<div class="q-head"><span class="q-no">Q19</span><h3 class="q-title">Hiding files & privilege escalation (Module V)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q19</span><h3 class="q-title" id="sec-3-18">Hiding files & privilege escalation (Module V)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">a) Describe the five primary methods used in hiding files. b) Explain the process of privilege escalation with figure.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Five primary methods of hiding files — 6 marks</p>
@@ -696,7 +706,7 @@ Poisoned:    PC-A ──► Attacker ◄── Server   (B forwards &amp; captur
 </div></details>
 </section>
 <section class="q" id="a-q20">
-<div class="q-head"><span class="q-no">Q20</span><h3 class="q-title">System hacking & hiding evidence on a network (Module V)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q20</span><h3 class="q-title" id="sec-3-19">System hacking & hiding evidence on a network (Module V)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">a) Explain about system hacking. b) Describe the methods used in hiding evidence on network.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) System hacking — 8 marks</p>
@@ -746,7 +756,7 @@ Investigator sees: noisy logs, no timestamps, unrelated source → trail lost</c
 <h2 id="sec-8">Part A — answer all (3 marks each)</h2>
 
 <section class="q" id="b-q1">
-<div class="q-head"><span class="q-no">Q1</span><h3 class="q-title">Steps in penetration testing</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q1</span><h3 class="q-title" id="sec-3-20">Steps in penetration testing</h3><span class="marks">3 marks</span></div>
 <p class="q-text">List the steps involved in penetration testing.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> Penetration testing (pen testing) is an <em>authorised, simulated attack</em> on a computer system, network or application, performed to discover security weaknesses before a real attacker does. Unlike a vulnerability scan, it actively exploits the weaknesses found.</p>
@@ -779,7 +789,7 @@ Investigator sees: noisy logs, no timestamps, unrelated source → trail lost</c
 
 </section>
 <section class="q" id="b-q2">
-<div class="q-head"><span class="q-no">Q2</span><h3 class="q-title">Dimensions of vulnerability assessment</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q2</span><h3 class="q-title" id="sec-3-21">Dimensions of vulnerability assessment</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Give the three dimensions in vulnerability assessment.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> Vulnerability assessment (VA) is the systematic process of discovering, classifying and prioritising weaknesses in a system, network or application. It answers three questions: <em>what assets do we have, what is wrong with them, and how much does each weakness matter?</em></p>
@@ -809,7 +819,7 @@ Investigator sees: noisy logs, no timestamps, unrelated source → trail lost</c
 
 </section>
 <section class="q" id="b-q3">
-<div class="q-head"><span class="q-no">Q3</span><h3 class="q-title">Social engineering attack cycle</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q3</span><h3 class="q-title" id="sec-3-22">Social engineering attack cycle</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Define the steps for the social engineering attack cycle.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> Social engineering is the psychological manipulation of people into performing actions or divulging confidential information. The attacker exploits human trust, curiosity, fear or helpfulness instead of a technical flaw. The <em>attack cycle</em> is the sequence of stages the attacker moves through.</p>
@@ -833,7 +843,7 @@ Investigator sees: noisy logs, no timestamps, unrelated source → trail lost</c
 
 </section>
 <section class="q" id="b-q4">
-<div class="q-head"><span class="q-no">Q4</span><h3 class="q-title">Preventing shoulder surfing</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q4</span><h3 class="q-title" id="sec-3-23">Preventing shoulder surfing</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What are the protective measures taken to avoid shoulder surfing?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> Shoulder surfing is a physical observation attack in which a nearby person watches the victim's screen or keyboard — over the shoulder, through a window or via a camera — to capture passwords, PINs or sensitive data. It is a low-tech but highly effective form of information disclosure.</p>
@@ -858,7 +868,7 @@ Investigator sees: noisy logs, no timestamps, unrelated source → trail lost</c
 
 </section>
 <section class="q" id="b-q5">
-<div class="q-head"><span class="q-no">Q5</span><h3 class="q-title">Types of network sniffing</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q5</span><h3 class="q-title" id="sec-3-24">Types of network sniffing</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Illustrate the types of network sniffing.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> Network sniffing (packet capture) is the interception and analysis of data packets as they cross a network. A sniffer places a network interface in <em>promiscuous mode</em> so it receives all frames on its segment, then a protocol analyser (Wireshark, tcpdump) decodes them.</p>
@@ -897,7 +907,7 @@ in promiscuous mode to accept every frame.</p>
 
 </section>
 <section class="q" id="b-q6">
-<div class="q-head"><span class="q-no">Q6</span><h3 class="q-title">Types of exploits</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q6</span><h3 class="q-title" id="sec-3-25">Types of exploits</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Illustrate the types of exploits.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> An exploit is a piece of code or a technique that takes advantage of a vulnerability (a software or configuration flaw) to cause unintended behaviour — code execution, privilege gain or denial of service. The vulnerability is the <em>weakness</em>; the exploit is the <em>means of using it</em>.</p>
@@ -921,7 +931,7 @@ in promiscuous mode to accept every frame.</p>
 
 </section>
 <section class="q" id="b-q7">
-<div class="q-head"><span class="q-no">Q7</span><h3 class="q-title">Architecture of a router</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q7</span><h3 class="q-title" id="sec-3-26">Architecture of a router</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Explain the architecture of a router.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> A router is a Layer-3 (network layer) device that connects different IP networks and forwards packets toward their destination by consulting a routing table. Its architecture is split into the <em>control plane</em> (which decides routes) and the <em>data plane</em> (which forwards packets).</p>
@@ -954,7 +964,7 @@ in promiscuous mode to accept every frame.</p>
 
 </section>
 <section class="q" id="b-q8">
-<div class="q-head"><span class="q-no">Q8</span><h3 class="q-title">Types of honeypots</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q8</span><h3 class="q-title" id="sec-3-27">Types of honeypots</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What are the two main types of honeypots?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> A honeypot is a deliberately vulnerable decoy system or service deployed to attract attackers. Its value is in <em>observation</em>: it logs attack methods, tools and behaviour while keeping real production assets untouched.</p>
@@ -980,7 +990,7 @@ in promiscuous mode to accept every frame.</p>
 
 </section>
 <section class="q" id="b-q9">
-<div class="q-head"><span class="q-no">Q9</span><h3 class="q-title">Examining encrypted files</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q9</span><h3 class="q-title" id="sec-3-28">Examining encrypted files</h3><span class="marks">3 marks</span></div>
 <p class="q-text">How can we examine encrypted files?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> Examining an encrypted file means recovering its plaintext contents (or at least useful information about it) without necessarily possessing the authorised decryption key. The approach depends on whether the key can be found, guessed or bypassed.</p>
@@ -1003,7 +1013,7 @@ in promiscuous mode to accept every frame.</p>
 
 </section>
 <section class="q" id="b-q10">
-<div class="q-head"><span class="q-no">Q10</span><h3 class="q-title">Vertical privilege escalation</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q10</span><h3 class="q-title" id="sec-3-29">Vertical privilege escalation</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Define vertical escalation technique.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> Vertical privilege escalation (vertical escalation) is an attack in which a user with low privileges gains the higher privileges of an administrator, root or SYSTEM on the <em>same</em> system. It contrasts with <em>horizontal</em> escalation, where the attacker assumes the rights of another ordinary user at the same level.</p>
@@ -1031,7 +1041,7 @@ in promiscuous mode to accept every frame.</p>
 <h2 id="sec-10">Module I — Security fundamentals &amp; penetration testing</h2>
 
 <section class="q" id="b-q11">
-<div class="q-head"><span class="q-no">Q11</span><h3 class="q-title">Hacker categories &amp; penetration testing types</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q11</span><h3 class="q-title" id="sec-3-30">Hacker categories &amp; penetration testing types</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) Explain the categories of hackers with examples. (b) Explain the types of penetration testing.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Categories of hackers with examples — 8 marks</p>
@@ -1066,7 +1076,7 @@ in promiscuous mode to accept every frame.</p>
 </div></details>
 </section>
 <section class="q" id="b-q12">
-<div class="q-head"><span class="q-no">Q12</span><h3 class="q-title">NIST functions &amp; effects of hacking</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q12</span><h3 class="q-title" id="sec-3-31">NIST functions &amp; effects of hacking</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) Describe the functions and their categories of NIST. (b) How does hacking affect our society?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) NIST functions and their categories — 8 marks</p>
@@ -1103,7 +1113,7 @@ in promiscuous mode to accept every frame.</p>
 <h2 id="sec-11">Module II — Reconnaissance, social engineering &amp; malware</h2>
 
 <section class="q" id="b-q13">
-<div class="q-head"><span class="q-no">Q13</span><h3 class="q-title">Footprinting and piggybacking</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q13</span><h3 class="q-title" id="sec-3-32">Footprinting and piggybacking</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) Explain footprinting and its types. (b) Describe piggybacking.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Footprinting and its types — 8 marks</p>
@@ -1139,7 +1149,7 @@ in promiscuous mode to accept every frame.</p>
 </div></details>
 </section>
 <section class="q" id="b-q14">
-<div class="q-head"><span class="q-no">Q14</span><h3 class="q-title">Trojans vs backdoors &amp; enumeration</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q14</span><h3 class="q-title" id="sec-3-33">Trojans vs backdoors &amp; enumeration</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) Compare trojan and backdoors. (b) Explain enumeration and its categories.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Compare Trojans and backdoors — 8 marks</p>
@@ -1175,7 +1185,7 @@ in promiscuous mode to accept every frame.</p>
 <h2 id="sec-12">Module III — Sniffing, MITM &amp; vulnerabilities</h2>
 
 <section class="q" id="b-q15">
-<div class="q-head"><span class="q-no">Q15</span><h3 class="q-title">MITM attacks &amp; DHCP/DNS spoofing</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q15</span><h3 class="q-title" id="sec-3-34">MITM attacks &amp; DHCP/DNS spoofing</h3><span class="marks">3 marks</span></div>
 <p class="q-text">(a) Explain the different types of Man-in-the-Middle attacks. (b) How can we manipulate DNS records using the DHCP spoofing technique?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Types of Man-in-the-Middle attacks — 8 marks</p>
@@ -1222,7 +1232,7 @@ in promiscuous mode to accept every frame.</p>
 </div></details>
 </section>
 <section class="q" id="b-q16">
-<div class="q-head"><span class="q-no">Q16</span><h3 class="q-title">Vulnerability databases &amp; session hijacking</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q16</span><h3 class="q-title" id="sec-3-35">Vulnerability databases &amp; session hijacking</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) Explain the top sources of vulnerability databases. (b) Describe the working of session hijacking.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Top sources of vulnerability databases — 8 marks</p>
@@ -1261,7 +1271,7 @@ in promiscuous mode to accept every frame.</p>
 <h2 id="sec-13">Module IV — Defences, incident response &amp; reverse engineering</h2>
 
 <section class="q" id="b-q17">
-<div class="q-head"><span class="q-no">Q17</span><h3 class="q-title">Incident response &amp; Bluetooth hacking</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q17</span><h3 class="q-title" id="sec-3-36">Incident response &amp; Bluetooth hacking</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) Describe the process of incident response with its steps. (b) Explain Bluetooth hacking and its types.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Incident response process with its steps — 8 marks</p>
@@ -1297,7 +1307,7 @@ in promiscuous mode to accept every frame.</p>
 </div></details>
 </section>
 <section class="q" id="b-q18">
-<div class="q-head"><span class="q-no">Q18</span><h3 class="q-title">Reverse engineering &amp; e-mail hacking</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q18</span><h3 class="q-title" id="sec-3-37">Reverse engineering &amp; e-mail hacking</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) Describe the process of reverse engineering with its stages and tools. (b) Explain the different techniques used in e-mail hacking.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Reverse engineering — stages and tools — 8 marks</p>
@@ -1339,7 +1349,7 @@ in promiscuous mode to accept every frame.</p>
 <h2 id="sec-14">Module V — System hacking, hiding &amp; log attacks</h2>
 
 <section class="q" id="b-q19">
-<div class="q-head"><span class="q-no">Q19</span><h3 class="q-title">Covering tracks &amp; event log categories</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q19</span><h3 class="q-title" id="sec-3-38">Covering tracks &amp; event log categories</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) Illustrate how one can cover tracks and hide them. (b) Explain the six default categories used to classify event logs.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Covering tracks and hiding them — 8 marks</p>
@@ -1377,7 +1387,7 @@ in promiscuous mode to accept every frame.</p>
 </div></details>
 </section>
 <section class="q" id="b-q20">
-<div class="q-head"><span class="q-no">Q20</span><h3 class="q-title">Password sniffing &amp; log-file defences</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q20</span><h3 class="q-title" id="sec-3-39">Password sniffing &amp; log-file defences</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) With a diagram, explain the password sniffing method. (b) What are the defences against logs and accounting file attacks?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p class="subhead">(a) Password sniffing method with diagram — 8 marks</p>
@@ -1420,7 +1430,7 @@ in promiscuous mode to accept every frame.</p>
 <p class="note">All 20 questions answered, including both options of every Part B question. Answers stay collapsed; use <kbd>Ctrl+F</kbd> or the module index below to jump to a topic.</p></section>
 <div class="page-head"><p class="eyebrow">APJ KTU · Seventh Semester · November 2024 · 2019 Scheme</p><h2 id="sec-20">Paper C — Expanded Answer Key</h2><p class="lede">Full, exam-grade solutions to CCT401 Ethical Hacking, November 2024 (Paper C). Part A covers Q1–Q10 (3 marks each); Part B covers Q11–Q20 (14 marks each, answer one full question from each module). Every answer gives definitions, mechanisms, worked examples, attack/countermeasure detail and exam pointers.</p><div class="meta"><span class="badge acc">100 Marks / 3 Hours</span><span class="badge">20 Questions</span><span class="badge">CEH-Aligned</span><span class="badge">Modules I–V</span></div></div>
 <section class="q" id="c-q1">
-<div class="q-head"><span class="q-no">Q1</span><h3 class="q-title">Definitions of Information Security Components</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q1</span><h3 class="q-title" id="sec-3-40">Definitions of Information Security Components</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Give definitions for the information security components.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <strong>Information security (InfoSec)</strong> is the practice and set of controls that protect data and information systems from unauthorised access, use, modification, disruption or destruction. The "components" examined are the properties we must preserve, known as the <strong>CIA triad</strong>, together with the supporting security services.
@@ -1449,7 +1459,7 @@ in promiscuous mode to accept every frame.</p>
 
 </section>
 <section class="q" id="c-q2">
-<div class="q-head"><span class="q-no">Q2</span><h3 class="q-title">Vulnerability Assessment in Penetration Testing</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q2</span><h3 class="q-title" id="sec-3-41">Vulnerability Assessment in Penetration Testing</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What is vulnerability assessment in penetration testing?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <strong>Vulnerability assessment (VA)</strong> is the systematic process of discovering, classifying and prioritising security weaknesses in a system, network or application. Unlike a full penetration test, it identifies and reports flaws but does not necessarily exploit them.
@@ -1477,7 +1487,7 @@ in promiscuous mode to accept every frame.</p>
 
 </section>
 <section class="q" id="c-q3">
-<div class="q-head"><span class="q-no">Q3</span><h3 class="q-title">Social Engineering and Example</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q3</span><h3 class="q-title" id="sec-3-42">Social Engineering and Example</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Define social engineering and give an example.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <strong>Social engineering</strong> is the psychological manipulation of people into performing actions or divulging confidential information. Instead of attacking software, the attacker exploits human traits such as trust, fear, curiosity, urgency, helpfulness and authority.
@@ -1501,7 +1511,7 @@ in promiscuous mode to accept every frame.</p>
 
 </section>
 <section class="q" id="c-q4">
-<div class="q-head"><span class="q-no">Q4</span><h3 class="q-title">Shoulder Surfing</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q4</span><h3 class="q-title" id="sec-3-43">Shoulder Surfing</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What is shoulder surfing in the context of social engineering attacks?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <strong>Shoulder surfing</strong> is a direct-observation social engineering technique in which an attacker secretly watches a victim to obtain sensitive information such as a PIN, password, OTP or confidential screen content.
@@ -1533,7 +1543,7 @@ sanitation workers or simply collect bins put out on collection night.</p>
 
 </section>
 <section class="q" id="c-q5">
-<div class="q-head"><span class="q-no">Q5</span><h3 class="q-title">ARP Spoofing</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q5</span><h3 class="q-title" id="sec-3-44">ARP Spoofing</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What is ARP spoofing, and how does it work?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <strong>ARP spoofing (ARP poisoning)</strong> is an attack in which an adversary sends forged Address Resolution Protocol messages over a local area network to associate their own MAC address with the IP address of another host — typically the default gateway.
@@ -1568,7 +1578,7 @@ credentials in clear text (Telnet, FTP, HTTP Basic).</p>
 
 </section>
 <section class="q" id="c-q6">
-<div class="q-head"><span class="q-no">Q6</span><h3 class="q-title">Man-in-the-Middle Attacks</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q6</span><h3 class="q-title" id="sec-3-45">Man-in-the-Middle Attacks</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Define Man-in-the-Middle (MITM) attacks.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 A <strong>Man-in-the-Middle (MITM) attack</strong> occurs when an attacker secretly inserts themselves into a communication channel between two parties who believe they are talking directly to each other. The attacker can listen to, capture, alter or inject the traffic, while both endpoints remain unaware.
@@ -1594,7 +1604,7 @@ Attacker can: eavesdrop ↓  modify ✎  inject +  replay ↻</div>
 
 </section>
 <section class="q" id="c-q7">
-<div class="q-head"><span class="q-no">Q7</span><h3 class="q-title">SQL Injection</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q7</span><h3 class="q-title" id="sec-3-46">SQL Injection</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What is SQL injection, and how does it affect web applications?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <strong>SQL injection (SQLi)</strong> is a web application vulnerability in which untrusted user input is concatenated into a SQL query and interpreted as code rather than as data. It arises when applications fail to validate or properly parameterise input.
@@ -1618,7 +1628,7 @@ Attacker can: eavesdrop ↓  modify ✎  inject +  replay ↻</div>
 
 </section>
 <section class="q" id="c-q8">
-<div class="q-head"><span class="q-no">Q8</span><h3 class="q-title">Session Hijacking</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q8</span><h3 class="q-title" id="sec-3-47">Session Hijacking</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What is session hijacking, and how does it threaten web applications?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <strong>Session hijacking</strong> is an attack in which an adversary takes over a legitimate user's active session by stealing or predicting the session identifier (session ID / token), thereby gaining the same access as the authenticated user without knowing the password.
@@ -1640,7 +1650,7 @@ Attacker can: eavesdrop ↓  modify ✎  inject +  replay ↻</div>
 
 </section>
 <section class="q" id="c-q9">
-<div class="q-head"><span class="q-no">Q9</span><h3 class="q-title">Event Logging</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q9</span><h3 class="q-title" id="sec-3-48">Event Logging</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What is event logging in the context of cybersecurity?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <strong>Event logging</strong> is the automatic recording of significant activities and events — login attempts, file access, process starts, configuration changes, errors and network connections — into a chronological log, so that the state and behaviour of a system can be reconstructed later.
@@ -1673,7 +1683,7 @@ forwarded logs may be intercepted before they reach the collector.</p>
 
 </section>
 <section class="q" id="c-q10">
-<div class="q-head"><span class="q-no">Q10</span><h3 class="q-title">Password Cracking</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q10</span><h3 class="q-title" id="sec-3-49">Password Cracking</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Explain the concept of password cracking.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <strong>Password cracking</strong> is the process of recovering a password from stored or transmitted data — usually a hash — without initially knowing it. It is the automated testing of candidate passwords against a target until the correct one is found.
@@ -1700,7 +1710,7 @@ claim "I never received it."</p>
 
 </section>
 <section class="q" id="c-q11">
-<div class="q-head"><span class="q-no">Q11</span><h3 class="q-title">Hacker Types & Penetration-Test Categories</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q11</span><h3 class="q-title" id="sec-3-50">Hacker Types & Penetration-Test Categories</h3><span class="marks">14 marks</span></div>
 <p class="q-text">Module I — Q11: (a) What are the main types of hackers, and how do they differ from ethical hackers? (b) Explain in detail the categories of penetration tests with relevant examples.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">Part (a) — Types of hackers and how they differ from ethical hackers (6 marks)</span>
@@ -1741,7 +1751,7 @@ claim "I never received it."</p>
 </div></details>
 </section>
 <section class="q" id="c-q12">
-<div class="q-head"><span class="q-no">Q12</span><h3 class="q-title">OSSTMM vs NIST & Effects of Hacking</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q12</span><h3 class="q-title" id="sec-3-51">OSSTMM vs NIST & Effects of Hacking</h3><span class="marks">14 marks</span></div>
 <p class="q-text">Module I — Q12: (a) Compare the OSSTMM and NIST penetration testing methodologies. (b) Discuss the effects of hacking on individuals, organizations, and society.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">Part (a) — OSSTMM vs NIST SP 800-115 comparison (6 marks)</span>
@@ -1779,7 +1789,7 @@ claim "I never received it."</p>
 </div></details>
 </section>
 <section class="q" id="c-q13">
-<div class="q-head"><span class="q-no">Q13</span><h3 class="q-title">Footprinting Tools & Piggybacking</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q13</span><h3 class="q-title" id="sec-3-52">Footprinting Tools & Piggybacking</h3><span class="marks">14 marks</span></div>
 <p class="q-text">Module II — Q13: (a) What are the key tools used for footprinting during reconnaissance? (b) Explain how social engineering attacks like piggybacking can compromise organizational security.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">Part (a) — Key footprinting / reconnaissance tools (6 marks)</span>
@@ -1824,7 +1834,7 @@ No credential of the attacker is ever verified.</div>
 </div></details>
 </section>
 <section class="q" id="c-q14">
-<div class="q-head"><span class="q-no">Q14</span><h3 class="q-title">DoS Attacks & Trojans vs Backdoors</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q14</span><h3 class="q-title" id="sec-3-53">DoS Attacks & Trojans vs Backdoors</h3><span class="marks">14 marks</span></div>
 <p class="q-text">Module II — Q14: (a) Explain the concept of denial-of-service (DoS) attacks. (b) What are the differences between Trojans and backdoors, and how do they affect network security?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">Part (a) — Denial-of-Service attacks (6 marks)</span>
@@ -1871,7 +1881,7 @@ No credential of the attacker is ever verified.</div>
 </div></details>
 </section>
 <section class="q" id="c-q15">
-<div class="q-head"><span class="q-no">Q15</span><h3 class="q-title">Remote Exploitation & MITM with Session Hijacking</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q15</span><h3 class="q-title" id="sec-3-54">Remote Exploitation & MITM with Session Hijacking</h3><span class="marks">14 marks</span></div>
 <p class="q-text">Module III — Q15: (a) Describe how remote exploitation works in the context of network attacks. (b) Explain the steps involved in conducting an MITM attack, including session hijacking.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">Part (a) — How remote exploitation works (6 marks)</span>
@@ -1912,7 +1922,7 @@ Attacker ──(3 replay cookie)──▶ Web server: "It's me, the victim!" →
 </div></details>
 </section>
 <section class="q" id="c-q16">
-<div class="q-head"><span class="q-no">Q16</span><h3 class="q-title">Brute Force & ARP Spoofing to DoS</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q16</span><h3 class="q-title" id="sec-3-55">Brute Force & ARP Spoofing to DoS</h3><span class="marks">14 marks</span></div>
 <p class="q-text">Module III — Q16: (a) What are brute force attacks, and how do they compromise system security? (b) How does ARP spoofing lead to denial-of-service attacks, and what are its countermeasures?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">Part (a) — Brute-force attacks (6 marks)</span>
@@ -1950,7 +1960,7 @@ Poisoned: Victim → attacker's MAC (claimed as gateway)
 </div></details>
 </section>
 <section class="q" id="c-q17">
-<div class="q-head"><span class="q-no">Q17</span><h3 class="q-title">Routers, Firewalls & Reverse Engineering</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q17</span><h3 class="q-title" id="sec-3-56">Routers, Firewalls & Reverse Engineering</h3><span class="marks">14 marks</span></div>
 <p class="q-text">Module IV — Q17: (a) Discuss the role of routers and firewalls in protecting a network. (b) Explain the process of reverse engineering and how it is used in identifying vulnerabilities.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">Part (a) — Role of routers and firewalls (6 marks)</span>
@@ -1990,7 +2000,7 @@ Poisoned: Victim → attacker's MAC (claimed as gateway)
 </div></details>
 </section>
 <section class="q" id="c-q18">
-<div class="q-head"><span class="q-no">Q18</span><h3 class="q-title">Buffer Overflow & Writing an Exploit</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q18</span><h3 class="q-title" id="sec-3-57">Buffer Overflow & Writing an Exploit</h3><span class="marks">14 marks</span></div>
 <p class="q-text">Module IV — Q18: (a) What is buffer overflow, and what are its implications in web security? (b) Describe the steps involved in writing an exploit and its potential risks.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">Part (a) — Buffer overflow and its web-security implications (6 marks)</span>
@@ -2026,7 +2036,7 @@ Poisoned: Victim → attacker's MAC (claimed as gateway)
 </div></details>
 </section>
 <section class="q" id="c-q19">
-<div class="q-head"><span class="q-no">Q19</span><h3 class="q-title">Hiding Files & Covering Tracks; Password Cracking</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q19</span><h3 class="q-title" id="sec-3-58">Hiding Files & Covering Tracks; Password Cracking</h3><span class="marks">14 marks</span></div>
 <p class="q-text">Module V — Q19: (a) Discuss the methods used to hide files and cover tracks in system hacking. (b) Explain the importance of password cracking techniques in system hacking and ways to mitigate such attacks.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">Part (a) — Hiding files and covering tracks (6 marks)</span>
@@ -2073,7 +2083,7 @@ Poisoned: Victim → attacker's MAC (claimed as gateway)
 </div></details>
 </section>
 <section class="q" id="c-q20">
-<div class="q-head"><span class="q-no">Q20</span><h3 class="q-title">Hiding Network Evidence & Covering Tracks</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q20</span><h3 class="q-title" id="sec-3-59">Hiding Network Evidence & Covering Tracks</h3><span class="marks">14 marks</span></div>
 <p class="q-text">Module V — Q20: (a) How can network evidence be hidden by attackers? (b) Describe the techniques used by attackers to cover their tracks after gaining access to a system.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">Part (a) — Hiding network evidence (6 marks)</span>
@@ -2115,7 +2125,7 @@ Poisoned: Victim → attacker's MAC (claimed as gateway)
 <p class="note">All 20 questions answered, including both options of every Part B question. Answers stay collapsed; use <kbd>Ctrl+F</kbd> or the module index below to jump to a topic.</p></section>
 <div class="page-head"><p class="eyebrow">APJ KTU · B.Tech 7th Semester (S/FE) · 2019 Scheme · CCT401</p><h2 id="sec-21">Paper D — Ethical Hacking (April 2025)</h2><p class="lede">Expanded, exam-grade answer key for the April 2025 CCT401 question paper. Part A carries ten compulsory 3-mark questions; Part B carries five modules with an OR choice in each (one 14-mark question per module, split 6 + 8). Every answer is written to fetch marks: definitions, mechanisms, numbered procedures, comparison tables, diagrams, countermeasures and exam tips.</p><div class="meta"><span class="badge acc">100 Marks</span><span class="badge">3 Hours</span><span class="badge">Part A: Q1–Q10 · 3 marks each</span><span class="badge acc">Part B: Q11–Q20 · 14 marks each</span><span class="badge">20 Questions</span></div></div>
 <section class="q" id="d-q1">
-<div class="q-head"><span class="q-no">Q1</span><h3 class="q-title">Hacker vs Ethical Hacker</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q1</span><h3 class="q-title" id="sec-3-60">Hacker vs Ethical Hacker</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What is the difference between a hacker and an ethical hacker?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> A <strong>hacker</strong> is anyone who uses technical skill to
@@ -2148,7 +2158,7 @@ and remediation. Mention black hat / white hat / grey hat terminology for full c
 
 </section>
 <section class="q" id="d-q2">
-<div class="q-head"><span class="q-no">Q2</span><h3 class="q-title">Non-repudiation</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q2</span><h3 class="q-title" id="sec-3-61">Non-repudiation</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Briefly explain the concept of non-repudiation in information security.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> Non-repudiation is the security service that
@@ -2178,7 +2188,7 @@ distinguished answer.</div>
 
 </section>
 <section class="q" id="d-q3">
-<div class="q-head"><span class="q-no">Q3</span><h3 class="q-title">Google Hacking</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q3</span><h3 class="q-title" id="sec-3-62">Google Hacking</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What is Google hacking, and how is it used in ethical hacking?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> Google hacking (Google dorking) is the use of
@@ -2210,7 +2220,7 @@ and noindex, monitor dork results) to round out the answer.</div>
 
 </section>
 <section class="q" id="d-q4">
-<div class="q-head"><span class="q-no">Q4</span><h3 class="q-title">Dumpster Diving</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q4</span><h3 class="q-title" id="sec-3-63">Dumpster Diving</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What is dumpster diving in social engineering attacks?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> Dumpster diving is a <strong>physical social-engineering
@@ -2240,7 +2250,7 @@ Note the legal wrinkle (trespass laws vary), which examiners like to see.</div>
 
 </section>
 <section class="q" id="d-q5">
-<div class="q-head"><span class="q-no">Q5</span><h3 class="q-title">Exploit Databases</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q5</span><h3 class="q-title" id="sec-3-64">Exploit Databases</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What are exploit databases, and why are they important for attackers and defenders?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> An <strong>exploit database</strong> is a searchable
@@ -2269,7 +2279,7 @@ CVSS and proof-of-concept code for full marks.</div>
 
 </section>
 <section class="q" id="d-q6">
-<div class="q-head"><span class="q-no">Q6</span><h3 class="q-title">Network Sniffing</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q6</span><h3 class="q-title" id="sec-3-65">Network Sniffing</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What is network sniffing, and what are its types?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> Network sniffing (packet capture) is the act of
@@ -2298,7 +2308,7 @@ switch port security, static ARP, IDS). That fills all three marks.</div>
 
 </section>
 <section class="q" id="d-q7">
-<div class="q-head"><span class="q-no">Q7</span><h3 class="q-title">Cross-Site Scripting (XSS)</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q7</span><h3 class="q-title" id="sec-3-66">Cross-Site Scripting (XSS)</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What is cross-site scripting (XSS)?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> Cross-site scripting (XSS) is a <strong>client-side
@@ -2328,7 +2338,7 @@ comfortably.</div>
 
 </section>
 <section class="q" id="d-q8">
-<div class="q-head"><span class="q-no">Q8</span><h3 class="q-title">IDS vs IPS</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q8</span><h3 class="q-title" id="sec-3-67">IDS vs IPS</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What is the difference between IDS and IPS in network security?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> An <strong>IDS (Intrusion Detection System)</strong> is a
@@ -2365,7 +2375,7 @@ to convert a 2-mark answer into a full 3.</div>
 
 </section>
 <section class="q" id="d-q9">
-<div class="q-head"><span class="q-no">Q9</span><h3 class="q-title">Log Tampering / Evidence Hiding</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q9</span><h3 class="q-title" id="sec-3-68">Log Tampering / Evidence Hiding</h3><span class="marks">3 marks</span></div>
 <p class="q-text">Define the process of hiding evidence by altering event logs.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> Hiding evidence by altering event logs — often called
@@ -2394,7 +2404,7 @@ complete 3-mark response.</div>
 
 </section>
 <section class="q" id="d-q10">
-<div class="q-head"><span class="q-no">Q10</span><h3 class="q-title">Privilege Escalation</h3><span class="marks">3 marks</span></div>
+<div class="q-head"><span class="q-no">Q10</span><h3 class="q-title" id="sec-3-69">Privilege Escalation</h3><span class="marks">3 marks</span></div>
 <p class="q-text">What is privilege escalation?</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <p><strong>Definition.</strong> Privilege escalation is an attack in which a user or
@@ -2421,7 +2431,7 @@ give one vector (unpatched kernel / misconfigured sudo / stolen token) and one c
 
 </section>
 <section class="q" id="d-q11">
-<div class="q-head"><span class="q-no">Q11</span><h3 class="q-title">Module I — Q11 (OR Q12)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q11</span><h3 class="q-title" id="sec-3-70">Module I — Q11 (OR Q12)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) Explain the role of security and penetration testers. (6) (b) Describe the OWASP methodology for penetration testing and its significance in web application security. (8) — OR — Q12: (a) Discuss the security challenges faced by organizations today. (6) (b) How does non-repudiation enhance security in online communication systems? (8)</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">(a) Role of security and penetration testers (6 marks)</span>
@@ -2501,7 +2511,7 @@ procedure → significance is exactly how the 6 + 8 marks are awarded.</div>
 </div></details>
 </section>
 <section class="q" id="d-q12">
-<div class="q-head"><span class="q-no">Q12</span><h3 class="q-title">Module I — Q12 (OR Q11)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q12</span><h3 class="q-title" id="sec-3-71">Module I — Q12 (OR Q11)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) Discuss the security challenges faced by organizations today. (6) (b) How does non-repudiation enhance security in online communication systems? (8)</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">(a) Security challenges faced by organizations today (6 marks)</span>
@@ -2575,7 +2585,7 @@ Always end on "accountability and dispute resolution."</div>
 </div></details>
 </section>
 <section class="q" id="d-q13">
-<div class="q-head"><span class="q-no">Q13</span><h3 class="q-title">Module II — Q13 (OR Q14)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q13</span><h3 class="q-title" id="sec-3-72">Module II — Q13 (OR Q14)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) Discuss the differences between viruses and worms. (6) (b) Discuss the importance of competitive intelligence in the reconnaissance phase of penetration testing. (8)</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">(a) Differences between viruses and worms (6 marks)</span>
@@ -2640,7 +2650,7 @@ in (a) and depth in (b).</div>
 </div></details>
 </section>
 <section class="q" id="d-q14">
-<div class="q-head"><span class="q-no">Q14</span><h3 class="q-title">Module II — Q14 (OR Q13)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q14</span><h3 class="q-title" id="sec-3-73">Module II — Q14 (OR Q13)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) What is the role of proxy and packet filtering in network security? (6) (b) Describe the process of scanning and enumeration in ethical hacking and their importance in gathering network information. (8)</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">(a) Role of proxy and packet filtering in network security (6 marks)</span>
@@ -2723,7 +2733,7 @@ two tool names in each relevant section.</div>
 </div></details>
 </section>
 <section class="q" id="d-q15">
-<div class="q-head"><span class="q-no">Q15</span><h3 class="q-title">Module III — Q15 (OR Q16)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q15</span><h3 class="q-title" id="sec-3-74">Module III — Q15 (OR Q16)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) Explain the concept of DNS spoofing and its consequences. (6) (b) Discuss the various types of sniffing techniques and their impact on network security. (8)</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">(a) DNS spoofing and its consequences (6 marks)</span>
@@ -2798,7 +2808,7 @@ gold), the numbered flow, the CIA impact and a countermeasure set. Tying sniffin
 </div></details>
 </section>
 <section class="q" id="d-q16">
-<div class="q-head"><span class="q-no">Q16</span><h3 class="q-title">Module III — Q16 (OR Q15)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q16</span><h3 class="q-title" id="sec-3-75">Module III — Q16 (OR Q15)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) Explain how weak authentication can lead to successful network attacks. (6) (b) How does ARP spoofing lead to denial-of-service attacks, and what are its countermeasures? (8)</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">(a) Weak authentication leading to successful network attacks (6 marks)</span>
@@ -2879,7 +2889,7 @@ countermeasures naming DAI + DHCP snooping and port security explicitly.</div>
 </div></details>
 </section>
 <section class="q" id="d-q17">
-<div class="q-head"><span class="q-no">Q17</span><h3 class="q-title">Module IV — Q17 (OR Q18)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q17</span><h3 class="q-title" id="sec-3-76">Module IV — Q17 (OR Q18)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) What is web filtering, and how does it enhance security? (6) (b) Discuss the techniques used in penetration testing for web servers and their impact on security. (8)</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">(a) Web filtering and how it enhances security (6 marks)</span>
@@ -2953,7 +2963,7 @@ impact. Reference OWASP to link modules.</div>
 </div></details>
 </section>
 <section class="q" id="d-q18">
-<div class="q-head"><span class="q-no">Q18</span><h3 class="q-title">Module IV — Q18 (OR Q17)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q18</span><h3 class="q-title" id="sec-3-77">Module IV — Q18 (OR Q17)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) What is buffer overflow, and what are its implications in web security? (6) (b) How can incident handling and response procedures mitigate the effects of a security breach? (8)</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">(a) Buffer overflow and its implications in web security (6 marks)</span>
@@ -3043,7 +3053,7 @@ For (b) draw the six-phase cycle, explain each phase in one or two lines, then l
 </div></details>
 </section>
 <section class="q" id="d-q19">
-<div class="q-head"><span class="q-no">Q19</span><h3 class="q-title">Module V — Q19 (OR Q20)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q19</span><h3 class="q-title" id="sec-3-78">Module V — Q19 (OR Q20)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) How can attackers manipulate event logs to avoid detection? (6) (b) Discuss the various methods used to escalate privileges in a compromised system. (8)</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">(a) Manipulating event logs to avoid detection (6 marks)</span>
@@ -3125,7 +3135,7 @@ set. Linking (a) and (b) as "cover tracks after escalation" shows the full attac
 </div></details>
 </section>
 <section class="q" id="d-q20">
-<div class="q-head"><span class="q-no">Q20</span><h3 class="q-title">Module V — Q20 (OR Q19)</h3><span class="marks">14 marks</span></div>
+<div class="q-head"><span class="q-no">Q20</span><h3 class="q-title" id="sec-3-79">Module V — Q20 (OR Q19)</h3><span class="marks">14 marks</span></div>
 <p class="q-text">(a) What are the defenses used to protect log and accounting files from tampering? (6) (b) How can incident responders detect and respond to log and event file manipulation during an investigation? (8)</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body">
 <span class="subhead">(a) Defences protecting log and accounting files from tampering (6 marks)</span>

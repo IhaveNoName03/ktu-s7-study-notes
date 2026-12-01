@@ -32,19 +32,26 @@
     <nav class="topnav">
       <a href="index.html">Home</a>
       <a href="../index.html">All subjects</a>
-      <a href="m1-1.html">M1 · Resources</a>
-      <a href="m1-2.html">M1 · Solar Thermal</a>
-      <a href="m1-3.html">M1 · Solar PV</a>
+      <a href="m1-1.html">M1 · Energy Resources</a>
       <a href="m2-1.html">M2 · OTEC</a>
-      <a href="m2-2.html">M2 · Tidal</a>
-      <a href="m3-1.html" class="active">M3 · Wind</a>
+      <a href="m3-1.html" class="active">M3 · Wind Energy</a>
       <a href="m4-1.html">M4 · Biomass</a>
-      <a href="m5-1.html">M5 · Hydro/Fuel</a>
+      <a href="m5-1.html">M5 · Hydro, Fuel Cells &amp; H2</a>
       <a href="m-t1.html">Exam Techniques</a>
-      <a href="papers.html">Papers</a>
+      <a href="papers.html">Question Bank</a>
     </nav>
   </div>
 </header>
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><span aria-current="page">Renewable Energy Systems</span></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><a href="m3-1.html" aria-current="page">Wind Energy</a></li>
+  </ol>
+</nav>
 <main id="main">
 
 <section class="hero">
@@ -79,15 +86,15 @@
   <div class="section">
     <div class="head"><span class="num">02</span><h2 id="sec-1">Major Parts of a Horizontal-Axis Wind Turbine</h2><span class="tag">Anatomy</span></div>
     <div class="stack">
-      <div class="card"><h3><span class="idx">T</span>Tower</h3><p>Supports everything and lifts the rotor to safe height + stronger wind. Height depends on power capacity. Must withstand max observed wind speed.</p></div>
-      <div class="card"><h3><span class="idx">N</span>Nacelle</h3><p>Box on top of tower housing generator, power converter, gearbox, controller, cables, yaw drive.</p></div>
-      <div class="card"><h3><span class="idx">B</span>Rotor blades</h3><p>Convert wind → mechanical energy. Must be strong (storms) yet light (smooth rotation). Wind on blades → rotation → shaft.</p></div>
-      <div class="card"><h3><span class="idx">S</span>Shaft</h3><p>Low-speed shaft from hub; coupled to generator directly (low-speed gen) or via gearbox.</p></div>
-      <div class="card"><h3><span class="idx">G</span>Gearbox</h3><p>Speed multiplier. e.g. ratio 1:80, 15 rpm in → 1200 rpm out for the generator.</p></div>
-      <div class="card"><h3><span class="idx">E</span>Generator</h3><p>Mechanical → electrical. Modern turbines use <b>induction generators</b>.</p></div>
-      <div class="card"><h3><span class="idx">P</span>Pitch drive</h3><p>Motors rotate blade angle to capture max wind as speed changes ("pitching").</p></div>
-      <div class="card"><h3><span class="idx">Y</span>Yaw drive</h3><p>Motor rotates the nacelle to face the wind direction for max energy capture.</p></div>
-      <div class="card"><h3><span class="idx">+</span>WECS types</h3><p>Classified by rotor axis (HAWT/VAWT), and by how they react to wind (lift/drag).</p></div>
+      <div class="card"><h3 id="sec-3-0"><span class="idx">T</span>Tower</h3><p>Supports everything and lifts the rotor to safe height + stronger wind. Height depends on power capacity. Must withstand max observed wind speed.</p></div>
+      <div class="card"><h3 id="sec-3-1"><span class="idx">N</span>Nacelle</h3><p>Box on top of tower housing generator, power converter, gearbox, controller, cables, yaw drive.</p></div>
+      <div class="card"><h3 id="sec-3-2"><span class="idx">B</span>Rotor blades</h3><p>Convert wind → mechanical energy. Must be strong (storms) yet light (smooth rotation). Wind on blades → rotation → shaft.</p></div>
+      <div class="card"><h3 id="sec-3-3"><span class="idx">S</span>Shaft</h3><p>Low-speed shaft from hub; coupled to generator directly (low-speed gen) or via gearbox.</p></div>
+      <div class="card"><h3 id="sec-3-4"><span class="idx">G</span>Gearbox</h3><p>Speed multiplier. e.g. ratio 1:80, 15 rpm in → 1200 rpm out for the generator.</p></div>
+      <div class="card"><h3 id="sec-3-5"><span class="idx">E</span>Generator</h3><p>Mechanical → electrical. Modern turbines use <b>induction generators</b>.</p></div>
+      <div class="card"><h3 id="sec-3-6"><span class="idx">P</span>Pitch drive</h3><p>Motors rotate blade angle to capture max wind as speed changes ("pitching").</p></div>
+      <div class="card"><h3 id="sec-3-7"><span class="idx">Y</span>Yaw drive</h3><p>Motor rotates the nacelle to face the wind direction for max energy capture.</p></div>
+      <div class="card"><h3 id="sec-3-8"><span class="idx">+</span>WECS types</h3><p>Classified by rotor axis (HAWT/VAWT), and by how they react to wind (lift/drag).</p></div>
     </div>
 
     <div class="diagram">
@@ -190,7 +197,7 @@
   <div class="section">
     <div class="head"><span class="num">08</span><h2 id="sec-8">Advantages &amp; Disadvantages</h2><span class="tag">Balanced</span></div>
     <div class="stack">
-      <div class="card"><h3>Advantages</h3><ul>
+      <div class="card"><h3 id="sec-3-9">Advantages</h3><ul>
         <li>Free, inexhaustible source</li>
         <li>Clean, non-polluting</li>
         <li>Low maintenance cost</li>
@@ -207,8 +214,8 @@
   </div>
 
   <nav class="pagenav">
-    <a class="prev" href="m2-2.html">Prev: Tidal</a>
-    <a class="next" href="m4-1.html">Next: Biomass</a>
+    <a class="prev" href="m2-1.html">&larr; M2 · OTEC</a>
+    <a class="next" href="m4-1.html">M4 · Biomass &rarr;</a>
   </nav>
 
 </div>

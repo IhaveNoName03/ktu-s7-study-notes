@@ -47,6 +47,16 @@
     </nav>
   </div>
 </header>
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><span aria-current="page">Ethical Hacking</span></li>
+    <li class="sep" aria-hidden="true">›</li>
+    <li><a href="module-1.html" aria-current="page">Information Security Foundations, Hackers &amp; Penetration Testing</a></li>
+  </ol>
+</nav>
 <main id="main">
 
 <section class="hero">
@@ -63,9 +73,9 @@
   <div class="section">
     <div class="head"><span class="num">01</span><h2 id="sec-0">The CIA Triad</h2><span class="tag">Core goals</span></div>
     <div class="stack">
-      <div class="card"><h3><span class="idx">C</span> Confidentiality</h3><p>Only authorized parties can <b>see</b> the data. Enforced by encryption, access control, least-privilege. Broken by disclosure, sniffing, shared creds.</p></div>
-      <div class="card"><h3><span class="idx">I</span> Integrity</h3><p>Data is accurate and unaltered by unauthorized parties. Enforced by hashing, checksums, signatures. Broken by tampering, MITM modification.</p></div>
-      <div class="card"><h3><span class="idx">A</span> Availability</h3><p>Authorized users can <b>access</b> data/systems when needed. Enforced by redundancy, patching, DDoS protection. Broken by DoS, ransomware, hardware failure.</p></div>
+      <div class="card"><h3 id="sec-3-0"><span class="idx">C</span> Confidentiality</h3><p>Only authorized parties can <b>see</b> the data. Enforced by encryption, access control, least-privilege. Broken by disclosure, sniffing, shared creds.</p></div>
+      <div class="card"><h3 id="sec-3-1"><span class="idx">I</span> Integrity</h3><p>Data is accurate and unaltered by unauthorized parties. Enforced by hashing, checksums, signatures. Broken by tampering, MITM modification.</p></div>
+      <div class="card"><h3 id="sec-3-2"><span class="idx">A</span> Availability</h3><p>Authorized users can <b>access</b> data/systems when needed. Enforced by redundancy, patching, DDoS protection. Broken by DoS, ransomware, hardware failure.</p></div>
     </div>
     <div class="tablewrap">
       <table>
@@ -100,10 +110,10 @@
   <div class="section">
     <div class="head"><span class="num">02</span><h2 id="sec-2">AAA &amp; Other Goals</h2><span class="tag">Access &amp; accountability</span></div>
     <div class="stack">
-      <div class="card"><h3><span class="idx">A</span> Authentication</h3><p>Proving <b>who you are</b> — password, token, biometric, MFA.</p></div>
-      <div class="card"><h3><span class="idx">A</span> Authorization</h3><p>What you are <b>allowed to do</b> once identified — permissions, roles, least privilege.</p></div>
-      <div class="card"><h3><span class="idx">A</span> Accounting</h3><p>Logging/auditing <b>what you did</b> — the basis for event logs (see <a href="module-5.html">Module 5</a>).</p></div>
-      <div class="card"><h3><span class="idx">N</span> Non-repudiation</h3><p>A party cannot <b>deny</b> an action — achieved with digital signatures and strong audit trails.</p></div>
+      <div class="card"><h3 id="sec-3-3"><span class="idx">A</span> Authentication</h3><p>Proving <b>who you are</b> — password, token, biometric, MFA.</p></div>
+      <div class="card"><h3 id="sec-3-4"><span class="idx">A</span> Authorization</h3><p>What you are <b>allowed to do</b> once identified — permissions, roles, least privilege.</p></div>
+      <div class="card"><h3 id="sec-3-5"><span class="idx">A</span> Accounting</h3><p>Logging/auditing <b>what you did</b> — the basis for event logs (see <a href="module-5.html">Module 5</a>).</p></div>
+      <div class="card"><h3 id="sec-3-6"><span class="idx">N</span> Non-repudiation</h3><p>A party cannot <b>deny</b> an action — achieved with digital signatures and strong audit trails.</p></div>
     </div>
     <div class="def">Other stated goals: <b>authenticity</b> (the subject is genuine), <b>possession</b> (control of a token/asset), <b>utility</b> (data is useful in its intended form), and <b>privacy</b> (personal data handled per expectation/law).</div>
   </div>
@@ -111,7 +121,7 @@
   <div class="section">
     <div class="head"><span class="num">03</span><h2 id="sec-3">Security Challenges &amp; Attacks</h2><span class="tag">The reality</span></div>
     <div class="stack">
-      <div class="card"><h3>Challenges</h3><ul>
+      <div class="card"><h3 id="sec-3-7">Challenges</h3><ul>
         <li><b>Complexity</b> — large attack surface, interdependencies.</li>
         <li><b>People</b> — the weakest link; social engineering.</li>
         <li><b>Legacy systems</b> — unpatched, unsupported.</li>
@@ -145,7 +155,7 @@
     <div class="head"><span class="num">04</span><h2 id="sec-4">Threat Modeling &amp; Risk</h2><span class="tag">Thinking like a defender</span></div>
     <div class="stack">
       <div class="card"><p>Security work is about managing <b>risk</b>, not eliminating it. <b>Risk = Likelihood &times; Impact</b>: how probable an attack is, times how bad it would be. You spend effort where the product is highest.</p></div>
-      <div class="card"><h3>Spoofing</h3><p>Impersonating a user/system (fake identity).</p></div>
+      <div class="card"><h3 id="sec-3-8">Spoofing</h3><p>Impersonating a user/system (fake identity).</p></div>
       <div class="card"><h4>Tampering</h4><p>Altering data/code (breaks Integrity).</p></div>
       <div class="card"><h4>Repudiation</h4><p>Denying an action was taken.</p></div>
       <div class="card"><h4>Info disclosure</h4><p>Leaking data (breaks Confidentiality).</p></div>
@@ -158,7 +168,7 @@
   <div class="section">
     <div class="head"><span class="num">05</span><h2 id="sec-5">Effects of Hacking</h2><span class="tag">Why it matters</span></div>
     <div class="stack">
-      <div class="card"><h3>Individuals</h3><ul>
+      <div class="card"><h3 id="sec-3-9">Individuals</h3><ul>
         <li>Identity theft, drained bank accounts, ruined credit</li>
         <li>Loss of private photos/messages, blackmail</li>
         <li>Device hijacked into a botnet (slow, used for attacks)</li>
@@ -194,14 +204,14 @@
     <div class="head"><span class="num">01</span><h2 id="sec-7">Hacker Classes</h2>
       <span class="tag">Who's who</span></div>
     <div class="stack">
-      <div class="card"><h3><span class="idx">W</span>White hat</h3><p>Ethical / authorized hacker — finds flaws to help defend. The role this course trains you for.</p></div>
-      <div class="card"><h3><span class="idx">B</span>Black hat</h3><p>Malicious — breaks in for personal gain, damage, or crime.</p></div>
-      <div class="card"><h3><span class="idx">G</span>Grey hat</h3><p>Neither fully good nor bad — may break in without permission but usually reports it.</p></div>
-      <div class="card"><h3><span class="idx">H</span>Hacktivist</h3><p>Hacks to push a political/social message (e.g. defacement for a cause).</p></div>
-      <div class="card"><h3><span class="idx">S</span>Script kiddie</h3><p>Uses ready-made tools/scripts without deep understanding.</p></div>
-      <div class="card"><h3><span class="idx">$</span>State-sponsored</h3><p>Funded by nations for espionage/sabotage; highly resourced.</p></div>
-      <div class="card"><h3><span class="idx">I</span>Insider / threat</h3><p>Trusted user who abuses access — employee, contractor, partner.</p></div>
-      <div class="card"><h3><span class="idx">!</span>Motivation</h3><p>Money, ideology, ego, entertainment, espionage, or simply the challenge.</p></div>
+      <div class="card"><h3 id="sec-3-10"><span class="idx">W</span>White hat</h3><p>Ethical / authorized hacker — finds flaws to help defend. The role this course trains you for.</p></div>
+      <div class="card"><h3 id="sec-3-11"><span class="idx">B</span>Black hat</h3><p>Malicious — breaks in for personal gain, damage, or crime.</p></div>
+      <div class="card"><h3 id="sec-3-12"><span class="idx">G</span>Grey hat</h3><p>Neither fully good nor bad — may break in without permission but usually reports it.</p></div>
+      <div class="card"><h3 id="sec-3-13"><span class="idx">H</span>Hacktivist</h3><p>Hacks to push a political/social message (e.g. defacement for a cause).</p></div>
+      <div class="card"><h3 id="sec-3-14"><span class="idx">S</span>Script kiddie</h3><p>Uses ready-made tools/scripts without deep understanding.</p></div>
+      <div class="card"><h3 id="sec-3-15"><span class="idx">$</span>State-sponsored</h3><p>Funded by nations for espionage/sabotage; highly resourced.</p></div>
+      <div class="card"><h3 id="sec-3-16"><span class="idx">I</span>Insider / threat</h3><p>Trusted user who abuses access — employee, contractor, partner.</p></div>
+      <div class="card"><h3 id="sec-3-17"><span class="idx">!</span>Motivation</h3><p>Money, ideology, ego, entertainment, espionage, or simply the challenge.</p></div>
     </div>
     <div class="tablewrap">
       <table>
@@ -224,12 +234,12 @@
       <span class="tag">Phases</span></div>
     <p class="dcap">This is the five-phase ethical-hacking cycle, not the seven-stage Lockheed Martin Cyber Kill Chain — know which one a question is asking for.</p>
     <div class="stack">
-      <div class="card"><h3><span class="idx">1</span>Reconnaissance</h3><p>Passive + active info gathering (footprinting, scanning) — map the target. See <a href="module-2.html">M2</a>.</p></div>
-      <div class="card"><h3><span class="idx">2</span>Scanning &amp; Enumeration</h3><p>Find live hosts, open ports, services, users. See <a href="module-2.html">M2</a>.</p></div>
-      <div class="card"><h3><span class="idx">3</span>Gaining access</h3><p>Exploit a vulnerability to get in (SQLi, buffer overflow, phishing). See <a href="module-3.html">M3</a>/<a href="module-4.html">M4</a>.</p></div>
-      <div class="card"><h3><span class="idx">4</span>Maintaining access</h3><p>Backdoors, rootkits, escalation — keep the door open. See <a href="module-5.html">M5</a>.</p></div>
-      <div class="card"><h3><span class="idx">5</span>Covering tracks</h3><p>Clear logs, hide files, wipe evidence. See <a href="module-5.html">M5</a>.</p></div>
-      <div class="card"><h3><span class="idx">+</span>Skills of a hacker</h3><p>Curiosity, scripting, networking, OS internals, patience, methodical note-taking.</p></div>
+      <div class="card"><h3 id="sec-3-18"><span class="idx">1</span>Reconnaissance</h3><p>Passive + active info gathering (footprinting, scanning) — map the target. See <a href="module-2.html">M2</a>.</p></div>
+      <div class="card"><h3 id="sec-3-19"><span class="idx">2</span>Scanning &amp; Enumeration</h3><p>Find live hosts, open ports, services, users. See <a href="module-2.html">M2</a>.</p></div>
+      <div class="card"><h3 id="sec-3-20"><span class="idx">3</span>Gaining access</h3><p>Exploit a vulnerability to get in (SQLi, buffer overflow, phishing). See <a href="module-3.html">M3</a>/<a href="module-4.html">M4</a>.</p></div>
+      <div class="card"><h3 id="sec-3-21"><span class="idx">4</span>Maintaining access</h3><p>Backdoors, rootkits, escalation — keep the door open. See <a href="module-5.html">M5</a>.</p></div>
+      <div class="card"><h3 id="sec-3-22"><span class="idx">5</span>Covering tracks</h3><p>Clear logs, hide files, wipe evidence. See <a href="module-5.html">M5</a>.</p></div>
+      <div class="card"><h3 id="sec-3-23"><span class="idx">+</span>Skills of a hacker</h3><p>Curiosity, scripting, networking, OS internals, patience, methodical note-taking.</p></div>
     </div>
     <div class="card full">
       <h4 style="margin:0 0 6px;font-size:14.5px">What happens at each phase (worked view)</h4>
@@ -250,7 +260,7 @@
     <div class="card full">
       <p>Before any exploit, an attacker maps the target. Two styles:</p>
       <div class="stack">
-        <div class="card"><h3>Passive (low risk of detection)</h3><ul>
+        <div class="card"><h3 id="sec-3-24">Passive (low risk of detection)</h3><ul>
           <li><b>OSINT</b> — WHOIS, DNS records, certificate transparency logs</li>
           <li>Social media, job postings (tech stack leaks), LinkedIn</li>
           <li>Search-engine dorking, archived sites (Wayback)</li>
@@ -270,7 +280,7 @@
     <div class="head"><span class="num">04</span><h2 id="sec-10">Gaining &amp; Keeping a Foothold</h2>
       <span class="tag">Phases 3–5</span></div>
     <div class="stack">
-      <div class="card"><h3>Initial access</h3><p>Phishing link, a public exploit (e.g. unpatched web app), or stolen creds. The weakest link decides.</p></div>
+      <div class="card"><h3 id="sec-3-25">Initial access</h3><p>Phishing link, a public exploit (e.g. unpatched web app), or stolen creds. The weakest link decides.</p></div>
       <div class="card"><h4>Privilege &amp; persistence</h4><p>Escalate to admin/root, then plant a backdoor / scheduled task so re-entry survives a reboot.</p></div>
     </div>
   </div>
@@ -284,7 +294,7 @@
       <p>A <b>penetration test (pen test)</b> is an authorized, simulated attack on a system to evaluate
       its security. Testers use the same tools/techniques as attackers to find and demonstrate the
       business impact of weaknesses.</p>
-      <h3 style="margin:12px 0 6px;font-size:14.5px">Types by knowledge of the target</h3>
+      <h3 style="margin:12px 0 6px;font-size:14.5px" id="sec-3-26">Types by knowledge of the target</h3>
       <div class="stack">
         <div class="card"><h4>Black-box</h4><p>No internal knowledge — simulates an external attacker. Most realistic, slowest.</p></div>
         <div class="card"><h4>White-box</h4><p>Full knowledge (source, arch, creds) — deepest coverage, fastest, highest assurance.</p></div>
@@ -298,9 +308,9 @@
     <div class="head"><span class="num">02</span><h2 id="sec-12">Frameworks &amp; Standards</h2>
       <span class="tag">Methodology</span></div>
     <div class="stack">
-      <div class="card"><h3><span class="idx">O</span>OSSTMM</h3><p>Open Source Security Testing Methodology Manual — covers five channels: Human, Physical, Wireless, Telecommunications and Data Networks.</p></div>
-      <div class="card"><h3><span class="idx">N</span>NIST SP 800-115</h3><p>Technical Guide to Information Security Testing and Assessment — planning, scanning, exploitation, reporting.</p></div>
-      <div class="card"><h3><span class="idx">W</span>OWASP</h3><p>Open Web Application Security Project — focuses on web app risk (the Top 10 below).</p></div>
+      <div class="card"><h3 id="sec-3-27"><span class="idx">O</span>OSSTMM</h3><p>Open Source Security Testing Methodology Manual — covers five channels: Human, Physical, Wireless, Telecommunications and Data Networks.</p></div>
+      <div class="card"><h3 id="sec-3-28"><span class="idx">N</span>NIST SP 800-115</h3><p>Technical Guide to Information Security Testing and Assessment — planning, scanning, exploitation, reporting.</p></div>
+      <div class="card"><h3 id="sec-3-29"><span class="idx">W</span>OWASP</h3><p>Open Web Application Security Project — focuses on web app risk (the Top 10 below).</p></div>
     </div>
   </div>
 
@@ -326,7 +336,7 @@
       </table>
     </div>
     <div class="card full">
-      <h3 style="margin:0 0 6px;font-size:14.5px">Worked mapping — kill chain to OWASP</h3>
+      <h3 style="margin:0 0 6px;font-size:14.5px" id="sec-3-30">Worked mapping — kill chain to OWASP</h3>
       <p>A pen test walks the same path an attacker would, and each step tends to trip specific OWASP risks:</p>
       <div class="tablewrap">
         <table>
@@ -348,7 +358,7 @@
     <div class="head"><span class="num">04</span><h2 id="sec-14">Phases &amp; Tools</h2>
       <span class="tag">Execution</span></div>
     <div class="stack">
-      <div class="card"><h3>Typical phases</h3><ol>
+      <div class="card"><h3 id="sec-3-31">Typical phases</h3><ol>
         <li>Planning &amp; scoping (rules of engagement)</li>
         <li>Reconnaissance (passive/active)</li>
         <li>Scanning &amp; enumeration</li>
@@ -448,7 +458,7 @@
       </table>
     </div>
     <div class="card full">
-      <h3>Attack and defence pair</h3>
+      <h3 id="sec-3-32">Attack and defence pair</h3>
       <p><b>Attack:</b> an attacker on the same wireless network runs a packet capture and reads a login form submitted over plain HTTP, recovering the password. <b>Defence:</b> force HTTPS with HSTS, encrypt the radio link with WPA3, and teach users to check the padlock. If the attacker still obtains the password, MFA means the stolen secret alone cannot open the account. Notice how the defences stack: encryption removes the easy win, MFA removes the payoff, and monitoring catches the attempt.</p>
       <p><b>Worked example.</b> A hospital laptop is stolen from a car. Because full-disk encryption is enabled, the thief sees only a login prompt; the patient records remain confidential. Because the device was also enrolled in a mobile-device-management system, it can be remotely wiped. If either control had been absent, the same theft would have become a reportable breach. This is why exam answers should name the control <i>and</i> the state of the data it protects.</p>
     </div>
@@ -535,7 +545,7 @@
       <p>Once risks are ranked, there are four standard treatments. <b>Avoid</b> the risk by not doing the activity, <b>reduce</b> or mitigate it with controls, <b>transfer</b> it to someone else through insurance or outsourcing, or <b>accept</b> it formally because the cost of treatment exceeds the loss. Acceptance must be a decision by the business owner, recorded and reviewed, not a silent hope that nothing happens. Residual risk is what remains after controls are applied, and it is the number that management should be asked to accept.</p>
     </div>
     <div class="card full">
-      <h3>Worked calculation</h3>
+      <h3 id="sec-3-33">Worked calculation</h3>
       <pre><code>Risk: warehouse server room floods
 SLE  = cost of hardware + rebuilding + lost orders = 40,000 currency units
 ARO  = one flood every 10 years = 0.1
@@ -696,7 +706,7 @@ Cost    = 900 per year  -> benefit exceeds cost, so the control is justified</co
       </table>
     </div>
     <div class="card full">
-      <h3>A finding, written properly</h3>
+      <h3 id="sec-3-34">A finding, written properly</h3>
       <pre><code>Title:     Broken object-level authorisation on /api/invoice/{id}
 Severity:  High (CVSS 8.1) - A01 Broken Access Control
 Evidence:  GET /api/invoice/1042 as user A returns user B's invoice
@@ -733,7 +743,7 @@ Retest:    Cross-account request now returns HTTP 403; closed 2026-02-14</code><
   <div class="section">
     <div class="head"><span class="num">E12</span><h2 id="sec-29">What to Write for 3 Marks and for 14 Marks</h2><span class="tag">Exam technique</span></div>
     <div class="card full">
-      <h3>Three-mark questions</h3>
+      <h3 id="sec-3-35">Three-mark questions</h3>
       <p>Three marks usually means three distinct points, so write three short labelled sentences. "The CIA triad is confidentiality, integrity, and availability" earns at most one mark; add the definition and one control for each component. Use the structure <i>term — meaning — control or failure mode</i>. Never spend more than four or five lines; the marks are for breadth, not depth.</p>
       <h4>Fourteen-mark questions</h4>
       <p>A long question rewards structure. Spend the first two lines defining the key terms, then give a table or numbered list covering at least six points, then add one worked example with concrete numbers or a named technology, then a short discussion of limitations or the defender's view, and finish with a conclusion that answers the exact wording of the question. Include at least one diagram or preformatted sketch if the topic is architectural. Markers award marks for accurate terminology, so use the precise words: <i>least privilege</i>, <i>non-repudiation</i>, <i>residual risk</i>, <i>defence in depth</i>.</p>
