@@ -99,29 +99,65 @@
   <div class="section">
     <div class="head"><span class="num">03</span><h2>Structure of HIRA</h2><span class="tag">Process</span></div>
     <div class="card full">
-      <p><b>Hazard Identification & Risk Assessment</b> steps:</p>
+      <p><b>Hazard Identification & Risk Assessment</b> is a proactive, continuous process. A major root cause of workplace injury is failure to identify hazards — an effective safety programme needs this process to catch hazards before they cause harm.</p>
+      <p><b>HIRA steps:</b></p>
       <ol>
-        <li>Identify hazards (inventory, walkthrough, what-if)</li>
-        <li>Analyze consequences & likelihood</li>
-        <li>Estimate risk (rank)</li>
-        <li>Evaluate against tolerability criteria</li>
-        <li>Control (eliminate → substitute → engineer → administrate → PPE)</li>
-        <li>Monitor & review</li>
+        <li>Collect and review information on hazards (equipment manuals, SDS, incident reports, injury records, JHA reports, external alerts)</li>
+        <li>Inspect the workplace (routine inspections of all operations, tools, facilities; involve workers; document with photos/video)</li>
+        <li>Identify health hazards — chemical (SDS, low-exposure-limit substances), physical (noise, heat, radiation), biological, ergonomic; do quantitative exposure assessments (air sampling, noise meters)</li>
+        <li>Conduct incident investigations (injuries, illnesses, near misses — find root causes by asking "why" several times)</li>
+        <li>Identify emergency and non-routine hazards (maintenance, start-up/shut-down, fires, chemical releases, structural collapse, weather emergencies)</li>
+        <li>Characterise hazards and prioritise — evaluate severity, likelihood and number of workers exposed; apply interim controls until permanent ones are feasible</li>
       </ol>
+      <h4 style="margin:12px 0 6px;font-size:14.5px">Risk assessment tools</h4>
+      <ul>
+        <li><b>Risk matrix:</b> classifies risks by probability and impact so the most important are handled first.</li>
+        <li><b>Failure Mode and Effects Analysis (FMEA):</b> identifies failures and their effects in design, process, product or service.</li>
+        <li><b>Decision tree:</b> visualises and calculates outcomes — each branch is a decision path (flowchart logic).</li>
+        <li><b>Bow-tie model:</b> shows causal links between sources of risk and consequences — left side = causes with preventive/detective controls, centre = risk event, right side = consequences with responsive/detective controls.</li>
+      </ul>
+      <div class="def"><b>Benefits:</b> create awareness of hazards and risks; identify people at risk; decide control measures; prevent injuries, fatalities and illness; ensure legal compliance; simplify complex assessments and help contingency plans.</div>
     </div>
   </div>
 
   <div class="section">
     <div class="head"><span class="num">04</span><h2>Dow Fire & Explosion Hazard Index</h2><span class="tag">Quantitative</span></div>
     <div class="card full">
-      <p>The <b>Dow Fire & Explosion Hazard Index (F&EI)</b> is a screening tool rating the relative fire/explosion risk of a process plant. It combines:</p>
-      <ul>
-        <li><b>Material factor</b> (energy of the material — based on flammability, reactivity, toxicity)</li>
-        <li><b>Process hazard factors</b> (temperature, pressure, oxidation, etc.)</li>
-        <li><b>Special hazard factors</b> (toxicity, nearby units)</li>
-      </ul>
-      <p>The resulting F&EI maps to a <b>radius of exposure</b> and a <b>unit hazard classification</b> (light → extreme), guiding layout, isolation, and mitigation. Used in the design/review of process plants.</p>
-      <div class="def"><b>Formula:</b> F&EI = Material Factor × Process Unit Hazard Factors.</div>
+      <p>The <b>Dow Fire & Explosion Hazard Index (F&EI)</b> is a quantitative screening tool developed by Dow Chemical and recognised by AIChE. It rates the relative fire/explosion risk of a process plant, suits storage/handling/processing of explosive or flammable materials, and is useful at design and audit stages. It can also estimate damage radius (Dow correlations) and financial loss (consequence analysis).</p>
+      <p><b>Objectives:</b> quantify expected damage potential; identify equipment likely to start or escalate incidents; communicate fire and explosion potential to design teams and plant personnel.</p>
+      <p><b>Calculation procedure:</b></p>
+      <ol>
+        <li>Identify process units with the greatest potential loss.</li>
+        <li>Determine the Material Factor (MF) from heat of combustion, reactivity and flammability.</li>
+        <li>Determine the General Process Hazards Factor <i>F₁</i> and the Special Process Hazards Factor <i>F₂</i>.</li>
+        <li>Unit Hazard Factor <i>F₃</i> = <i>F₁ × F₂</i>.</li>
+        <li>Final index: <b>F&EI = MF × F₃ = MF × F₁ × F₂</b>.</li>
+      </ol>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>F&EI range</th><th>Degree of hazard</th></tr></thead>
+          <tbody>
+            <tr><td>1–60</td><td>Light</td></tr>
+            <tr><td>61–96</td><td>Moderate</td></tr>
+            <tr><td>97–127</td><td>Intermediate</td></tr>
+            <tr><td>128–158</td><td>Heavy</td></tr>
+            <tr><td>≥ 159</td><td>Severe</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="def"><b>Material factor (MF):</b> intrinsic energy-release potential, from heat of combustion, flash point and reactivity.</div>
+      <table class="tablewrap" style="margin-top:8px">
+        <thead><tr><th>Substance</th><th>MF</th><th>Flash point (°C)</th><th>Heat of combustion (MJ/kg)</th></tr></thead>
+        <tbody>
+          <tr><td>Ammonia</td><td>8</td><td>11</td><td>18.2</td></tr>
+          <tr><td>Benzene</td><td>16</td><td>−11</td><td>40.2</td></tr>
+          <tr><td>Hydrogen</td><td>21</td><td>gas</td><td>120.0</td></tr>
+          <tr><td>Vinyl chloride</td><td>21</td><td>gas</td><td>18.6</td></tr>
+        </tbody>
+      </table>
+      <div class="def"><b>General process hazards (<i>F₁</i>):</b> magnitude of loss after an incident — exothermic reactions (penalty 0.3 mild/hydrogenation to 1.25 highly exothermic/nitration); endothermic processes; materials handling & transfer of flammables; enclosed/indoor units; emergency-equipment access; draining & spill control.</div>
+      <div class="def"><b>Special process hazards (<i>F₂</i>):</b> toxic materials (0 non-toxic to 0.8 lethal); sub-atmospheric pressure; operation near flammable range; dust explosion by particle size (0.25 for particles &gt; 175 µm; 2.0 for particles &lt; 75 µm); relief pressure.</div>
+      <div class="def"><b>Basic preventive & protective measures:</b> adequate fire-fighting water supply; pressure-relief devices; corrosion-resistant materials; segregation of reactive materials; earthing of electrical equipment; fail-safe instrumentation; emergency access & evacuation routes; block valves to isolate pipeline areas; safe design/location of control rooms.</div>
     </div>
   </div>
 
@@ -144,15 +180,18 @@
   <div class="section">
     <div class="head"><span class="num">06</span><h2>HAZOP (Hazard & Operability Study)</h2><span class="tag">CO5</span></div>
     <div class="card full">
-      <p><b>HAZOP</b> is a systematic, team-based risk analysis technique to find deviations from design intent and their causes/consequences. It prevents accidents and operability problems before they occur.</p>
+      <p><b>HAZOP</b> is a systematic assessment tool to identify and address potential hazards in industrial processes before an incident occurs — protecting people and assets while maintaining productivity. A multidisciplinary team follows an organised series of steps to find hazards and operability issues and suggest corrective actions.</p>
       <p><b>Guide-words:</b> No / More / Less / Reverse / Part-of / As-well-as / Other-than.</p>
-      <p><b>Methodology:</b></p>
+      <p><b>Methodology (8 steps):</b></p>
       <ol>
-        <li>Break the process into <b>nodes</b> (sections).</li>
-        <li>For each node, take a <b>parameter</b> (flow, pressure, temperature, level…).</li>
-        <li>Apply a <b>guide-word</b> (No / More / Less / Reverse / Part-of / As-well-as / Other-than) to get a <b>deviation</b> (e.g. No flow, More pressure).</li>
-        <li>Ask <b>causes → consequences → existing safeguards → recommendations</b>.</li>
-        <li>Document actions and owners.</li>
+        <li><b>Select the study system</b> — define the process or operation and its boundaries.</li>
+        <li><b>Constitute the HAZOP team</b> — process engineers, operators, maintenance personnel and safety experts.</li>
+        <li><b>Define process parameters</b> — temperature, pressure, flow rate, concentration, level, etc.</li>
+        <li><b>Create a deviation guide</b> with guide words (more than, less than, no, part of, reverse, other than).</li>
+        <li><b>Conduct HAZOP sessions</b> — structured brainstorming on each parameter with guide words; find deviations, causes and consequences.</li>
+        <li><b>Identify hazards and operability issues</b> — hazards can cause harm; operability issues hinder smooth operation even without immediate danger.</li>
+        <li><b>Recommend corrective actions</b> — equipment modification, procedure change, extra safety measures, process redesign.</li>
+        <li><b>Document the results</b> — discussions, findings and recommendations for rationale, future reviews and regulatory compliance.</li>
       </ol>
       <div class="def"><b>Example:</b> node = reactor feed; parameter = flow; guide-word = More → deviation = More flow → cause (valve stuck open) → consequence (overfill / reaction runaway) → safeguard (high-flow alarm) → action (add interlock).</div>
       <div class="def"><b>Relevance:</b> systematic, team-based method to find deviations from design intent and their causes/consequences; prevents accidents and operability problems.</div>
@@ -160,21 +199,81 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">07</span><h2>Criticality Analysis & Chemical Hazards</h2><span class="tag">Control</span></div>
-    <div class="stack">
-      <div class="card"><h4>Criticality analysis</h4><p>Ranks items/failure modes by severity × likelihood × detectability to prioritise corrective action and follow-up. Drives where to act first.</p></div>
-      <div class="card"><h4>Chemical hazards</h4><p>Flammability, toxicity, reactivity, corrosivity. Control via substitution, containment, ventilation, PPE, and procedure — informed by the MSDS.</p>
-      <div class="def" style="margin-top:8px"><b>Chemical hazard identification steps:</b> (1) identify chemical hazards; (2) identify physical hazards; (3) identify biological hazards; (4) identify ergonomic risk factors; (5) conduct quantitative exposure assessments; (6) review medical records.</div></div>
+    <div class="head"><span class="num">07</span><h2>Criticality Analysis</h2><span class="tag">HAZOP output</span></div>
+    <div class="card full">
+      <p>Assesses severity and impact of hazards and operability issues to prioritise them and guide resources and corrective action.</p>
+      <ol>
+        <li><b>Severity assessment</b> of each hazard (impact on personnel, environment, equipment, process).</li>
+        <li><b>Likelihood assessment</b> using historical data, expert judgement and safeguard effectiveness.</li>
+        <li><b>Consequence assessment</b> — immediate effects on safety, health, environment, equipment and production; extent of damage.</li>
+        <li><b>Risk calculation</b> — risk level from a scale or matrix combining severity × likelihood.</li>
+        <li><b>Prioritisation and ranking</b> — higher risk means higher priority.</li>
+        <li><b>Decision making & resource allocation</b> — what needs immediate attention and what can wait.</li>
+        <li><b>Continuous improvement</b> — repeat as systems change.</li>
+      </ol>
     </div>
-    <h4 style="margin:12px 0 6px;font-size:14.5px">Material Safety Data Sheet (MSDS / SDS)</h4>
-    <ul>
-      <li>Identity, hazards, composition</li>
-      <li>First-aid, firefighting, accidental-release measures</li>
-      <li>Handling/storage, exposure limits, PPE</li>
-      <li>Physical/chemical properties, stability/reactivity, toxicology</li>
-      <li>Disposal, transport, regulatory info</li>
-    </ul>
-    <div class="def"><b>MSDS vs product label:</b> MSDS = detailed 16-section document, kept at workplace, referenced during handling/emergency. Label = brief on-container warning (name, hazard symbols, first aid). <b>MSDS is mandatory</b> because it tells workers and emergency responders the hazards, PPE, first-aid, fire, and spill measures — required for safe handling and legal compliance (Factories Act).</div>
+  </div>
+
+  <div class="section">
+    <div class="head"><span class="num">08</span><h2>Corrective Action & Follow-up</h2><span class="tag">HAZOP close-out</span></div>
+    <div class="card full">
+      <ol>
+        <li><b>Implementation</b> by process engineers, maintenance teams, operators and management.</li>
+        <li><b>Monitoring & performance evaluation</b> — collect data and compare with success criteria for intended outcome, risk reduction and process performance.</li>
+        <li><b>Validation & verification</b> — confirm actions meet objectives and standards; independent assessment verifies risk reduction.</li>
+        <li><b>Adapting to change</b> in processes and environments.</li>
+        <li><b>Lessons learned</b> — effectiveness of measures, clear communication, comprehensive review.</li>
+        <li><b>Communication & reporting</b> to management, employees and regulators for transparency and accountability.</li>
+        <li><b>Continuous improvement</b> — an ongoing cycle embedded in the organisation.</li>
+        <li><b>Feedback loop to HAZOP</b> — lessons improve future HAZOP studies and prevent repeats.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="head"><span class="num">09</span><h2>Chemical Hazards & MSDS</h2><span class="tag">Chemical safety</span></div>
+    <div class="card full">
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Hazard</th><th>Symbol</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>Health hazard</td><td>Person with damage</td><td>Serious, long-term effects; e.g. carcinogens</td></tr>
+            <tr><td>Flammable</td><td>Flame</td><td>Catch fire or ignite easily in air or with ignition sources</td></tr>
+            <tr><td>Irritant / hazardous to ozone layer</td><td>Exclamation mark</td><td>Redness, rashes, inflammation; may harm ozone layer or public health</td></tr>
+            <tr><td>Gas under pressure</td><td>Gas cylinder</td><td>May explode or injure when heated</td></tr>
+            <tr><td>Corrosion</td><td>Corroding material</td><td>Skin burns or material damage on contact</td></tr>
+            <tr><td>Explosive</td><td>Exploding bomb</td><td>May explode or cause mass explosions</td></tr>
+            <tr><td>Oxidiser</td><td>Flame over circle</td><td>Cause fires or explosions with other chemicals</td></tr>
+            <tr><td>Hazardous to environment</td><td>Dead tree and fish</td><td>Long-term damage to ecosystems and aquatic life</td></tr>
+            <tr><td>Toxic</td><td>Skull and crossbones</td><td>DNA damage, mutation, organ damage or death even in low doses</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h4 style="margin:12px 0 6px;font-size:14.5px">Controlling chemical hazards (in order of effectiveness)</h4>
+      <ol>
+        <li><b>Elimination:</b> remove the hazard or process completely (e.g. fasteners instead of chemical adhesives; electric forklifts instead of LPG forklifts).</li>
+        <li><b>Substitution:</b> replace with a less hazardous chemical (safer cleaning agents).</li>
+        <li><b>Isolation:</b> enclose hazardous processes; vent contaminants outdoors; store chemicals in isolated, compliant areas.</li>
+        <li><b>Engineering controls:</b> fume hoods, local exhaust ventilation, compliant storage containers, process automation.</li>
+        <li><b>Administrative controls:</b> SOPs, caution signage, safe work practices, training, Just-In-Time inventory.</li>
+        <li><b>PPE:</b> last line of defence — chemical-resistant glasses, face shields, chemical-resistant gloves, protective clothing, shoe covers.</li>
+      </ol>
+      <h4 style="margin:12px 0 6px;font-size:14.5px">Hazardous properties of chemicals</h4>
+      <p>Toxic (poisonous — burns, vomiting, drowsiness, death); explosive (rapidly expanding gas — detonating/high explosives like TNT, or deflagrating/low explosives like black powder); flammable (burns or ignites easily — liquids, gases, vapours); self-reactive (thermally unstable, exothermic decomposition without oxygen); oxidising (release oxygen/promote combustion — peroxides, chlorates, nitrates); corrosive (damage living tissue — acids like hydrochloric/sulphuric/hydrofluoric, bases like ammonium/potassium/sodium hydroxide). Exposure by inhalation, skin absorption or ingestion.</p>
+      <h4 style="margin:12px 0 6px;font-size:14.5px">Material Safety Data Sheet (MSDS / SDS)</h4>
+      <p>An MSDS gives detailed information on the potential hazards (health, fire, reactivity, environmental) of a chemical product and its safe handling, storage and disposal. Prepared by the supplier/manufacturer with more detail than the label; its main purpose is quick reference for safe storage, handling and transport.</p>
+      <ul>
+        <li>Product information: identifier, manufacturer/supplier details, emergency contacts</li>
+        <li>Hazardous ingredients</li>
+        <li>Physical data: appearance, boiling/melting points, solubility, vapour pressure</li>
+        <li>Fire or explosion hazard data</li>
+        <li>Reactivity data: instability and incompatible substances</li>
+        <li>Toxicological properties: health effects and symptoms</li>
+        <li>Preventive measures: safe handling, use, storage</li>
+        <li>First aid measures</li>
+      </ul>
+      <div class="def"><b>MSDS vs product label:</b> MSDS = detailed document, kept at workplace, referenced during handling/emergency. Label = brief on-container warning (name, hazard symbols, first aid). <b>MSDS is mandatory</b> — tells workers and emergency responders the hazards, PPE, first-aid, fire and spill measures; required for safe handling and legal compliance (Factories Act).</div>
+    </div>
   </div>
 
   <nav class="pagenav">
