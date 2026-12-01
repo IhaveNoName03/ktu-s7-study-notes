@@ -6,7 +6,7 @@ Usage:
   python3 build_search_index.py --check    # verify committed file, never write
 
 The payload uses a lookup table for repeated subject/module metadata so the
-full (non-truncated) text stays under 1.5 MB. Run after any content edit.
+full (non-truncated) text stays under 1.55 MB. Run after any content edit.
 """
 import html
 import json
@@ -180,7 +180,7 @@ def main(argv=None):
         print("search-index.json up to date")
         return 0
     if len(text.encode("utf-8")) > MAX_BYTES:
-        print("search index over 1.5 MB; reduce CHUNK")
+        print("search index over 1.55 MB; reduce CHUNK")
         return 1
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(text)
