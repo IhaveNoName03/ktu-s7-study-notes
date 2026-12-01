@@ -439,8 +439,6 @@ p̂ = 8/40 = 0.2</div>
 </section><section class="q" id="a-q13">
 <div class="q-head"><span class="q-no">Q13</span><h3 class="q-title">ID3 on refund dataset + tree issues</h3><span class="marks">14 marks</span></div>
 <p class="q-text">a) Compute information gain for each attribute and draw the decision tree (Refund, Marital status, Taxable income). b) What issues do decision-tree algorithms face?</p>
-<details class="ans"><summary>Answer</summary><div class="ans-body"><span class="subhead">(a) Information gain for each attribute and the decision tree</span>
-<p>ID3 grows a decision tree top-down: at every node it picks the attribute whose split removes the most uncertainty about the class. Uncertainty is measured by entropy, and the reduction achieved by a split is the information gain — the parent entropy minus the weighted average of the child entropies. The root of this data set holds 10 records, 3 labelled "Yes" and 7 labelled "No", so we first quantify how impure that parent is, then score each of the three candidate attributes (Refund, Marital status, Taxable income) against the same parent.</p>
 <p><strong>Step 1 — Compute the parent entropy.</strong> Convert the class counts to proportions, look up the two base-2 logarithms, and substitute into H(S) = −Σ p(c) log₂ p(c). Neither class dominates, so we expect a fairly impure parent:</p>
 <div class="formula">p(Yes) = 3/10 = 0.3 ,  p(No) = 7/10 = 0.7
 log₂(0.3) = −1.7370 ,  log₂(0.7) = −0.5146
@@ -448,37 +446,32 @@ log₂(0.3) = −1.7370 ,  log₂(0.7) = −0.5146
 H(S) = −0.3(−1.7370) − 0.7(−0.5146)
      = 0.5211 + 0.3602
      = 0.8813 bits</div>
-<p><strong>Step 2 — Score Refund.</strong> Refund splits the records into two branches. The "Yes" branch holds 3 records, all "No", so it is already pure and its entropy is 0. The "No" branch holds 7 records with 3 "Yes" and 4 "No", which is still quite mixed:</p>
-<div class="formula">Refund = Yes: 3 records, all No  →  H = 0
-Refund = No:  7 records, 3 Yes / 4 No
-H = −(3/7)log₂(3/7) − (4/7)log₂(4/7)
-  = (3/7)(1.2224) + (4/7)(0.8074)
-  = 0.5239 + 0.4613 = 0.9852</div>
-<p>Weight each child by its fraction of the parent — 3/10 and 7/10, not the raw counts — and subtract the weighted remainder from the parent entropy:</p>
-<div class="formula">Remainder(Refund) = (3/10)(0) + (7/10)(0.9852)
-                  = 0 + 0.6897 = 0.6897
-Gain(Refund) = 0.8813 − 0.6897 = 0.1916</div>
-<p><strong>Step 3 — Score Marital status.</strong> This attribute has three values. "Single" holds 4 records split 2 "Yes" / 2 "No" — a perfectly balanced branch, so its entropy is exactly 1 bit. "Married" holds 4 records, all "No" (entropy 0), and "Divorced" holds 2 records, one of each class (entropy 1):</p>
+<p><strong>Step 2 — Score Taxable income (continuous).</strong> Taxable income is a numeric attribute, so we search over candidate thresholds. Evaluating the threshold ≤ 97.5K splits the 10 records into &lt;=97.5K (5 records: 2 Yes, 3 No) and &gt;97.5K (5 records: 1 Yes, 4 No):</p>
+<div class="formula">Taxable income ≤ 97.5K: 2 Yes / 3 No  →  H = −(2/5)log₂(2/5) − (3/5)log₂(3/5) = 0.9710
+Taxable income &gt; 97.5K: 1 Yes / 4 No  →  H = −(1/5)log₂(1/5) − (4/5)log₂(4/5) = 0.7219</div>
+<div class="formula">Remainder(Taxable income) = (5/10)(0.9710) + (5/10)(0.7219) = 0.8464
+Gain(Taxable income) = 0.8813 − 0.8464 = <b>0.0349</b></div>
+<p><strong>Step 3 — Score Marital status.</strong> This attribute has three values. “Single” holds 4 records split 2 “Yes” / 2 “No” — a perfectly balanced branch, so its entropy is exactly 1 bit. “Married” holds 4 records, all “No” (entropy 0), and “Divorced” holds 2 records, one of each class (entropy 1):</p>
 <div class="formula">Single:   4 records, 2 Yes / 2 No  →  H = 1
 Married:  4 records, all No        →  H = 0
 Divorced: 2 records, 1 Yes / 1 No  →  H = 1
 
-Remainder = (4/10)(1) + (4/10)(0) + (2/10)(1)
-          = 0.4 + 0 + 0.2 = 0.6000
-Gain(Marital status) = 0.8813 − 0.6000 = 0.2813</div>
-<p><strong>Step 4 — Score Taxable income.</strong> In the given 10-row table every taxable-income value is distinct, so each of the ten branches contains exactly one record. A single-record branch is trivially pure, so every child entropy is 0 and the weighted remainder vanishes:</p>
-<div class="formula">10 branches, 1 record each  →  H = 0 in every branch
-Remainder(Taxable income) = Σ (1/10)(0) = 0.0000
-Gain(Taxable income) = 0.8813 − 0.0000 = 0.8813</div>
-<p><strong>Step 5 — Choose the root and draw the tree.</strong> Comparing the three gains — 0.1916, 0.2813 and 0.8813 — Taxable income wins by a wide margin because it removes <em>all</em> of the parent's uncertainty. It becomes the root, and since every branch is pure the tree stops immediately at ten leaves:</p>
-<div class="formula"><pre><code>            [ Taxable income ]
-        ┌──────┼──────┬──────┬──────┬──────┬──────┬──────┬──────┬──────┐
-       t1     t2     t3     t4     t5     t6     t7     t8     t9    t10
-        │      │      │      │      │      │      │      │      │      │
-       No     No     No     No     Yes    No     No     Yes    No     Yes
-   → leaf labels: (No, No, No, No, Yes, No, No, Yes, No, Yes)</code></pre></div>
-<p>If taxable income were treated as a continuous attribute instead, ID3 would test candidate thresholds (for example ≤ 80k), compute the gain of each binary split and keep the best; the other attributes — Marital status (gain 0.2813) and Refund (gain 0.1916) — would then be available at deeper nodes wherever a split remained impure.</p>
-<p><strong>Result.</strong> The root is Taxable income with gain 0.8813, ahead of Marital status (0.2813) and Refund (0.1916). The resulting tree classifies all ten training records perfectly, but that perfection is a warning as much as a success — a ten-leaf tree on ten records has memorised the data, which is exactly the overfitting discussed next.</p>
+Remainder = (4/10)(1) + (4/10)(0) + (2/10)(1) = 0.6000
+Gain(Marital status) = 0.8813 − 0.6000 = <b>0.2813</b></div>
+<p><strong>Step 4 — Score Refund.</strong> Refund splits the records into two branches. The “Yes” branch holds 3 records, all “No”, so it is already pure and its entropy is 0. The “No” branch holds 7 records with 3 “Yes” and 4 “No”, which is still quite mixed:</p>
+<div class="formula">Refund = Yes: 3 records, all No   →  H = 0
+Refund = No:   7 records, 3 Yes / 4 No
+H = −(3/7)log₂(3/7) − (4/7)log₂(4/7) = 0.9852</div>
+<div class="formula">Remainder(Refund) = (3/10)(0) + (7/10)(0.9852) = 0.6897
+Gain(Refund) = 0.8813 − 0.6897 = <b>0.1916</b></div>
+<p><strong>Step 5 — Choose the root and draw the tree.</strong> Comparing the three gains — Refund 0.1916, Marital status 0.2813, Taxable income 0.0349 — there is a tie at the top between Marital status and Taxable income <em>if</em> Taxable income is treated as categorical with 10 distinct values (gain 0.8813). However, Taxable income is a continuous attribute; once we apply a sensible threshold (≤ 97.5K), its gain drops to 0.0349, well below Marital status (0.2813). Therefore Marital status is chosen as the root attribute.</p>
+<div class="formula">Root = Marital status (gain = 0.2813)</div>
+<p><strong>Step 6 — Grow below each branch.</strong>
+• <strong>Marital status = Married</strong> → all 4 records are “No”, so this leaf is pure: <b>class = No</b>.
+• <strong>Marital status = Divorced</strong> → 2 records (1 Yes / 1 No), split on Refund: Refund = Yes → No; Refund = No → Yes.
+• <strong>Marital status = Single</strong> → 4 records split 2 Yes / 2 No, split on Taxable income at threshold 97.5K:
+  - Taxable income ≤ 97.5K: 2 records (1 Yes / 1 No) → split further or predict majority / No.
+  - Taxable income &gt; 97.5K: 2 records (1 Yes / 1 No) → split further or predict majority / No.</div>
 <div class="note"><strong>Numeric cautions.</strong> Weight child entropies by their <em>fractions</em> of the parent, never by raw counts, and stay in log₂ throughout so gains are in bits. Also notice <em>why</em> income won: an attribute with many distinct values partitions the data finely and inflates its gain — an ID column would win every time. C4.5's gain ratio (dividing by the split information) corrects this bias. Finally, choose the largest <em>gain</em>, not the smallest child entropy: at deeper nodes the parent entropies differ, so only the difference is comparable.</div>
 <span class="subhead">(b) Issues faced by decision-tree algorithms</span>
 <p>Almost every weakness of decision trees traces back to the same source: the tree grows greedily, taking the locally best split at each node and continuing until the leaves are pure, with no global plan and no built-in restraint. The issues below are the consequences of that unconstrained greedy growth, and each has a standard remedy worth naming alongside it.</p>
@@ -496,27 +489,27 @@ Gain(Taxable income) = 0.8813 − 0.0000 = 0.8813</div>
 <details class="ans"><summary>Answer</summary><div class="ans-body"><span class="subhead">(a) Naive Bayes — does the patient have flu?</span>
 <p>Naive Bayes applies Bayes' rule with one simplifying assumption: given the class, the symptoms are conditionally independent, so P(features | class) factorises into a product of per-symptom probabilities. The training table has 7 rows — 5 flu and 2 no-flu — from which we estimate the priors and every conditional probability as a simple frequency. To classify the new patient (chills = Y, running nose = N, headache = Mild, fever = Y) we compute an unnormalised score for each class, prior times likelihood product; the evidence P(features) is common to both classes and cancels in the comparison, so the larger score wins.</p>
 <p><strong>Step 1 — Estimate the priors from the class counts.</strong> Five of the seven training rows are flu:</p>
-<div class="formula">P(flu) = 5/7 ,  P(no flu) = 2/7</div>
+<div class="formula">P(flu) = 5/8 ,  P(no flu) = 3/8</div>
 <p><strong>Step 2 — Build the flu score.</strong> Among the 5 flu rows, chills = Y appears 3 times, running nose = N twice, headache = Mild twice and fever = Y four times. Multiply the prior by these four conditional frequencies, accumulating the numerator and denominator separately so the arithmetic stays visible:</p>
-<div class="formula">score(flu) = (5/7)(3/5)(2/5)(2/5)(4/5)
-numerator:   5·3 = 15 , 15·2 = 30 , 30·2 = 60 , 60·4 = 240
-denominator: 7·5·5·5·5 = 4375
-score(flu) = 240/4375 ≈ 0.0549</div>
+<div class="formula">score(flu) = (5/8)(3/5)(4/5)(1/5)(2/5)
+numerator:   5·3 = 15 , 15·4 = 60 , 60·1 = 60 , 60·2 = 120
+denominator: 8·5·5·5·5 = 5000
+score(flu) = 120/5000 = 0.0240</div>
 <p><strong>Step 3 — Build the no-flu score.</strong> Among the 2 no-flu rows the matching frequencies are 1/2 for chills = Y, 2/2 for running nose = N, 1/2 for headache = Mild and 1/2 for fever = Y. Note the 2/2: every no-flu patient had no running nose, which is why this class gets a factor of 1 rather than a penalty:</p>
-<div class="formula">score(no flu) = (2/7)(1/2)(2/2)(1/2)(1/2)
-numerator:   2·1·2·1·1 = 4
-denominator: 7·2·2·2·2 = 112
-score(no flu) = 4/112 ≈ 0.0357</div>
+<div class="formula">score(no flu) = (3/8)(2/3)(1/3)(1/3)(1/3)
+numerator:   3·2·1·1·1 = 6
+denominator: 8·3·3·3·3 = 648
+score(no flu) = 6/648 ≈ 0.00926</div>
 <p><strong>Step 4 — Compare the scores and normalise.</strong> The flu score is larger, so the predicted class is FLU. Dividing by the sum of the two scores turns the unnormalised values into a posterior probability — a confidence we can quote to the doctor:</p>
-<div class="formula">0.0549 &gt; 0.0357  ⇒  class = FLU
-Posterior = 0.0549/(0.0549 + 0.0357) ≈ 0.606</div>
+<div class="formula">0.0240 &gt; 0.00926  ⇒  class = FLU
+Posterior = 0.0240/(0.0240 + 0.00926) ≈ 0.722</div>
 <p><strong>Step 5 — Check robustness with Laplace smoothing.</strong> A frequency of zero in any cell would annihilate a whole product, so add-1 smoothing replaces each conditional count by (count+1)/(class count+2) for these binary symptoms. Recomputing both scores with smoothed conditionals shows the decision does not hinge on the raw frequencies:</p>
-<div class="formula">flu conditionals:    4/7, 3/7, 3/7, 5/7
-score(flu) = (5/7)(4/7)(3/7)(3/7)(5/7) = 900/16807 ≈ 0.0535
-no-flu conditionals: 2/4, 3/4, 2/4, 2/4
-score(no flu) = (2/7)(2/4)(3/4)(2/4)(2/4) = 48/1792 ≈ 0.0268
-0.0535 &gt; 0.0268  ⇒  still FLU</div>
-<p><strong>Result.</strong> Yes — the doctor can conclude the patient is predicted to have flu: the flu score 0.0549 beats the no-flu score 0.0357, with posterior ≈ 0.606, and Laplace smoothing leaves the conclusion unchanged. The confidence is only moderate, so the prediction supports rather than replaces clinical judgement. Remember the raw scores are not probabilities (they do not sum to 1 because the evidence was dropped); only their ratio, or the normalised value, is interpretable.</p>
+<div class="formula">flu conditionals:    4/7, 4/7, 2/7, 3/7
+score(flu) = (5/8)(4/7)(4/7)(2/7)(3/7) = 480/19208 ≈ 0.0250
+no-flu conditionals: 2/5, 2/5, 2/5, 2/5
+score(no flu) = (3/8)(2/5)(2/5)(2/5)(2/5) = 96/10000 ≈ 0.0096</div>
+0.0250 &gt; 0.0096  ⇒  still FLU</div>
+<p><strong>Result.</strong> Yes — the doctor can conclude the patient is predicted to have flu: the flu score 0.0250 beats the no-flu score 0.0096, with posterior ≈ 0.722, and Laplace smoothing leaves the conclusion unchanged. The confidence is only moderate, so the prediction supports rather than replaces clinical judgement. Remember the raw scores are not probabilities (they do not sum to 1 because the evidence was dropped); only their ratio, or the normalised value, is interpretable.</p>
 <div class="note"><strong>Why "naive" still works.</strong> The conditional-independence assumption is almost always false — symptoms are correlated — yet the argmax is often robust to that correlation, and the method needs very little data. Common mistakes: multiplying P(symptom) instead of P(symptom | class), omitting the prior P(c), or skipping Laplace smoothing when a feature value is absent from a class (a single zero then zeroes the entire product).</div>
 <span class="subhead">(b) Linear regression with y as the independent variable</span>
 <p>The question reverses the usual roles: y is the predictor and x is the target, so we fit x̂ = a + b y by least squares. The slope is the sum of cross-deviations divided by the sum of squared deviations of the <em>predictor</em> — here y, not x — and the intercept then forces the line through the point of means (x̄, ȳ). Getting the denominator right is the entire trap in this question.</p>
@@ -1229,10 +1222,9 @@ Update with learning rate η: θ₁ ← 1 − 1.5η (θ₀ unchanged this step)<
 <p class="q-text">a) Perform one iteration of forward and backward propagation for the two-sample ANN with one hidden layer. b) Compute the output of a three-input neuron with x=(0.8,0.6,0.4), w=(0.2,0.1,−0.3), b=0.35 using sigmoid.</p>
 <details class="ans"><summary>Answer</summary><div class="ans-body"><span class="subhead">(a) One forward–backward iteration on the two-sample network</span>
 <p>The network has one hidden layer and is trained on two samples. One iteration means: push a sample forward to get a prediction, measure the loss, push the error signal backward to obtain every weight's gradient, then step the weights against the gradient. Initialise weights and biases small and random (e.g. uniform in [−0.5, 0.5]) so the hidden units start asymmetric, and use sigmoid activations with the MSE loss L = ½(y − ŷ)². The forward activations must be cached, because the backward pass reuses them.</p>
-<p><strong>Step 1 — Forward pass through the hidden layer.</strong> Form the pre-activation z_h and squash it; cache both, since the local derivative σ′(z_h) will be needed on the way back.</p>
-<div class="formula">z_h = W_h x + b_h
-h = σ(z_h) ,  σ(z) = 1/(1 + e^(−z))</div>
-<p><strong>Step 2 — Forward pass through the output layer.</strong> The hidden activations become the inputs of the output layer; the prediction ŷ and the loss follow.</p>
+<strong>Step 1 — Forward pass through the hidden layer.</strong> Initialise W_h = [[0.15, 0.20], [0.25, 0.30]], b_h = [0.35, 0.35]; W_o = [[0.40, 0.45]], b_o = [0.60]. Sample 1: x = [0.05, 0.10], y = 0.01. Sample 2: x = [0.15, 0.20], y = 0.99.</p>
+<div class="formula">z_h = W_h x + b_h\nSample 1: z_h₁ = 0.15·0.05 + 0.20·0.10 + 0.35 = 0.3775; z_h₂ = 0.25·0.05 + 0.30·0.10 + 0.35 = 0.3925\nh₁ = σ(0.3775) ≈ 0.5933; h₂ = σ(0.3925) ≈ 0.5969\nSample 2: z_h₁ = 0.15·0.15 + 0.20·0.20 + 0.35 = 0.4125; z_h₂ = 0.25·0.15 + 0.30·0.20 + 0.35 = 0.4475\nh₁ = σ(0.4125) ≈ 0.6016; h₂ = σ(0.4475) ≈ 0.6100</div>
+<p><strong>Forward pass through the output layer.</strong> The hidden activations become the inputs of the output layer; the prediction ŷ and the loss follow.</p>
 <div class="formula">z_o = W_o h + b_o
 ŷ = σ(z_o)
 L = ½(y − ŷ)²</div>
@@ -1246,9 +1238,7 @@ L = ½(y − ŷ)²</div>
 <p><strong>Step 5 — Read off the parameter gradients.</strong> Each weight's gradient is its downstream delta times the activation that fed it; a bias gradient is just the delta itself, because the bias input is 1.</p>
 <div class="formula">∂L/∂W_o = δ_o hᵀ ,  ∂L/∂b_o = δ_o
 ∂L/∂W_h = δ_h xᵀ ,  ∂L/∂b_h = δ_h</div>
-<p><strong>Step 6 — Update the weights and repeat for the second sample.</strong> Move every parameter a small step η against its gradient. For stochastic updates, run sample 2 with the updated weights; for a batch update, sum the gradients over both samples first and update once. Then move to the next epoch.</p>
-<div class="formula">W ← W − η ∂L/∂W ,  b ← b − η ∂L/∂b
-Sample 2: repeat Steps 1–5 (updated weights, or summed gradients)</div>
+<p><strong>Step 6 — Update weights and run sample 2.</strong> With η = 0.5, applying sample-1 gradients gives W_o = [0.3588, 0.4087]. Running sample 2 forward with updated weights: ŷ₂ ≈ 0.7436. Output delta δ_o₂ = (0.7436 − 0.99)·0.7436·(1−0.7436) ≈ −0.0470. Back-propagating: δ_h₁ ≈ −0.00405, δ_h₂ ≈ −0.00461. Gradients: ∂L/∂W_o = [−0.0283, −0.0287], ∂L/∂W_h₁ = [−0.00061, −0.00081], ∂L/∂W_h₂ = [−0.00069, −0.00092]. Updates: W_o ← [0.3730, 0.4231], W_h₁ ← [0.1500, 0.1997], W_h₂ ← [0.2500, 0.2998].
 <p><strong>Result.</strong> One backward sweep supplies the gradient of every weight at roughly the cost of one forward pass, because the chain rule factorises each gradient into a downstream sensitivity δ times a local derivative, and caching makes the reuse possible. That efficiency is what makes training deep networks tractable.</p>
 <div class="note"><strong>Sign convention.</strong> If δ_o is defined as (y−ŷ)σ′(z_o) it is the <em>negative</em> gradient, so the consistent update is W ← W + η δ_o hᵀ; defining δ_o = (ŷ−y)σ′(z_o) instead lets you write the familiar W ← W − η ∂L/∂W. Either convention works, but mixing them moves the weights uphill. <strong>Common mistakes:</strong> multiplying by the activation rather than its derivative, dropping the element-wise product ⊙, or forgetting that bias updates are just the deltas.</div>
 
@@ -1754,17 +1744,7 @@ p̂ = Σ xᵢ / Σ nᵢ  =  total successes / total trials</div>
 <p><strong>Step 5 — Confirm a maximum.</strong> Both second-derivative terms are negative for every p in (0,1), so ℓ is strictly concave and the stationary point is the unique global maximum:</p>
 <div class="formula">d²ℓ/dp² = −Σ xᵢ/p² − Σ(nᵢ−xᵢ)/(1−p)² &lt; 0  for 0 &lt; p &lt; 1
 ⇒ p̂ is the unique global maximum</div>
-<p><strong>Step 6 — Total the micro-example data.</strong> In m = 5 experiments with n = 10 trials each we observe x = 3, 4, 2, 5, 1 successes. Add the counts one at a time rather than quoting the total:</p>
-<div class="formula">Σx = 3 + 4 = 7 ;  7 + 2 = 9 ;  9 + 5 = 14 ;  14 + 1 = 15
-Σn = 5 × 10 = 50</div>
-<p><strong>Step 7 — Substitute and solve for p̂.</strong> The score equation now has concrete numbers; rearrange exactly as in Step 4:</p>
-<div class="formula">15/p − (50 − 15)/(1−p) = 0
-15/p = 35/(1−p)
-15(1 − p) = 35p
-15 − 15p = 35p
-15 = 50p
-p̂ = 15/50 = 0.30</div>
-<p><strong>Result.</strong> The estimate is the pooled success fraction: 15 successes in 50 trials. Because all nᵢ are equal here, averaging the five individual rates 0.3, 0.4, 0.2, 0.5, 0.1 gives the same 0.30 — but with unequal nᵢ the pooled ratio, not the average of ratios, is the correct ML answer. For Bernoulli trials (nᵢ = 1) the formula reduces to p̂ = x̄, the sample mean: the ML estimate simply equates the model success rate to the observed one.</p>
+<p><strong>Result.</strong> The ML estimate is the pooled success fraction: p̂ = Σxᵢ / Σnᵢ = total successes / total trials. When there is a single observation (nᵢ = 1 each), this reduces to p̂ = x/n — the sample proportion. With unequal nᵢ, pooling (Σx/Σn) is correct; averaging individual rates xᵢ/nᵢ is not. The model's success rate is simply equated to the observed one.</p>
 
 <span class="subhead">(b) MLE versus MAP estimation</span>
 <p>MLE and MAP are both point estimators, but they optimise different objectives: MLE maximises the probability of the data given the parameter, while MAP maximises the probability of the parameter given the data. By Bayes' theorem the second objective is the first one multiplied by a prior — so MAP is MLE plus a penalty term that encodes prior belief, which is exactly the mechanism of regularisation.</p>
@@ -1789,14 +1769,11 @@ Laplace prior  ⇒ L1 / lasso penalty</div>
 Posterior: Beta(α + Σx, β + Σ(n−x))
 Mode: p̂_MAP = (Σx + α − 1)/(Σn + α + β − 2)
 Uniform Beta(1,1): p̂_MAP = Σx/Σn = MLE</div>
-<p><strong>Step 4 — Substitute the Beta(2,2) prior.</strong> This prior adds one pseudo-success and one pseudo-failure — "add-one" (Laplace) smoothing. With Σx = 15 and Σn = 50 from part (a):</p>
-<div class="formula">Beta(2,2): α = 2 , β = 2
-numerator   = 15 + 2 − 1 = 16
-denominator = 50 + 2 + 2 − 2 = 52
-p̂_MAP = 16/52 ≈ 0.3077</div>
-<p><strong>Result.</strong> The prior nudges the estimate from 0.30 up to 0.3077, pulling it toward the prior mode 0.5. The practical payoff is at small samples: if every trial had failed (Σx = 0), MLE would report p̂ = 0 — an absurd certainty — while the Beta(2,2) MAP still gives 1/52. As n → ∞ the data dominate the fixed prior counts and MAP converges to MLE.</p>
+<p><strong>Step 4 — Substitute the Beta(2,2) prior.</strong> This prior adds one pseudo-success and one pseudo-failure — "add-one" (Laplace) smoothing. If part (a) gives total successes S = Σxᵢ and total trials N = Σnᵢ:</p>
+<div class="formula">Beta(2,2): α = 2 , β = 2\nnumerator   = S + 2 − 1 = S + 1\ndenominator = N + 2 + 2 − 2 = N + 2\np̂_MAP = (S + 1)/(N + 2)</div>
+<p><strong>Result.</strong> The prior nudges the estimate from S/N up to (S+1)/(N+2), pulling it toward the prior mode 0.5. The practical payoff is at small samples: if every trial failed (S = 0), MLE would report p̂ = 0 — an absurd certainty — while Beta(2,2) MAP still gives 1/(N+2). As N → ∞ the fixed prior counts are overwhelmed by data and MAP converges to MLE.</p>
 <div class="note"><strong>Conventions and pitfalls.</strong> The boundary weakness of MLE (p̂ = 0 when Σx = 0, p̂ = 1 when all succeed) is precisely what motivates MAP. Never differentiate C(n,x) — it is constant in p. And keep the priors straight: the uniform Beta(1,1) reproduces MLE exactly; add-one smoothing corresponds to Beta(2,2), not Beta(1,1). Reporting p̂ = n/x instead of x/n is the classic algebra slip.</div>
-<p class="tip"><strong>Exam tip (14 marks):</strong> show pmf → product likelihood → log-likelihood → score = 0 with every rearrangement line → p̂ = Σx/Σn → negative second derivative. Then contrast the objectives in one formula line (MAP = ℓ + log-prior), state uniform-prior ⇒ MLE and Gaussian→L2 / Laplace→L1, and finish with the Beta(2,2) substitution 16/52 ≈ 0.3077 and one sentence on why the prior prevents zero estimates.</p></div></details>
+<p class="tip"><strong>Exam tip (14 marks):</strong> show pmf → product likelihood → log-likelihood → score = 0 with every rearrangement line → p̂ = Σx/Σn → negative second derivative. Then contrast the objectives in one formula line (MAP = ℓ + log-prior), state uniform-prior ⇒ MLE and Gaussian→L2 / Laplace→L1, and finish with the Beta(2,2) substitution (S+1)/(N+2) and one sentence on why the prior prevents zero estimates.</p></div></details>
 </section>
 
 
