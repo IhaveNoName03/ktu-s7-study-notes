@@ -10,10 +10,6 @@
 <meta name="theme-color" content="#0E0F12">
 <link rel="stylesheet" href="assets/styles.css">
 <link rel="stylesheet" href="assets/layout.css">
-<script>(function(){try{var B={"swiss":{"light":"#f4f5f7","dark":"#0E0F12","amoled":"#000000"},"catppuccin":{"light":"#eff1f5","dark":"#1e1e2e","amoled":"#000000"},"gruvbox":{"light":"#fbf1c7","dark":"#282828","amoled":"#000000"},"nord":{"light":"#ECEFF4","dark":"#2E3440","amoled":"#000000"},"solarized":{"light":"#fdf6e3","dark":"#002b36","amoled":"#000000"},"tokyo":{"light":"#d5d6db","dark":"#1a1b26","amoled":"#000000"},"slate":{"light":"#f8fafc","dark":"#0f172a","amoled":"#000000"},"teal":{"light":"#f5f7f6","dark":"#101716","amoled":"#000000"}};var h=location.hash||"";var T=(h.match(/[#&]t=([a-z]+)/)||[])[1];var M=(h.match(/[#&]m=([a-z]+)/)||[])[1];function S(k){try{return sessionStorage.getItem(k)}catch(e){return null}}function L(k){try{return localStorage.getItem(k)}catch(e){return null}}T=T||S("theme-name")||L("theme-name")||(document.cookie.match(/(?:^|; )theme-name=([^;]*)/)||[])[1];M=M||S("theme-mode")||L("theme-mode")||(document.cookie.match(/(?:^|; )theme-mode=([^;]*)/)||[])[1];if((!T||!M)&&window.name&&window.name.indexOf("s7theme:")===0){var o=JSON.parse(window.name.slice(8));T=T||o.t;M=M||o.m;}if(!B[T])T="swiss";if(["light","dark","amoled"].indexOf(M)<0)M=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";try{sessionStorage.setItem("theme-name",T);sessionStorage.setItem("theme-mode",M);localStorage.setItem("theme-name",T);localStorage.setItem("theme-mode",M);}catch(e){}var BGC=B[T][M];var r=document.documentElement;r.style.setProperty("--bg",BGC);r.setAttribute("data-mode",M);r.setAttribute("data-theme",T);r.style.background=BGC;}catch(e){}})();</script>
-<script src="assets/theme-bridge.js"></script>
-<script src="assets/theme-config.js"></script>
-<script src="assets/theme-handler.js"></script>
 <style>
   /* Formula / worked-example utility classes (.eq / .qbox) */
   .eq{display:block;background:var(--ink);color:var(--bg);
@@ -26,16 +22,8 @@
       font-size:14.5px;color:var(--ink-2);line-height:1.62}
   .qbox b{color:var(--ink)}
 </style>
-<link rel="stylesheet" href="../assets/editorial.css?v=53">
-  <meta name="description" content="Personal protective equipment — its types (respiratory and non-respiratory), the standards that govern it, the safety-performance rates used to…">
-  <link rel="canonical" href="https://ihavenoname03.github.io/ktu-s7-study-notes/industrial-safety-site/m2-1.html">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Module 2 · Personal Protection">
-  <meta property="og:description" content="Personal protective equipment — its types (respiratory and non-respiratory), the standards that govern it, the safety-performance rates used to…">
-  <meta property="og:url" content="https://ihavenoname03.github.io/ktu-s7-study-notes/industrial-safety-site/m2-1.html">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">
   <div class="topbar-inner">
@@ -54,7 +42,6 @@
     </nav>
   </div>
 </header>
-<main id="main">
 
 <section class="hero">
   <span class="kicker">Module 2 · Industrial Safety Engineering</span>
@@ -76,7 +63,7 @@
 <div class="wrap">
 
   <div class="section">
-    <div class="head"><span class="num">01</span><h2 id="sec-0">Types of PPE</h2><span class="tag">CO2</span></div>
+    <div class="head"><span class="num">01</span><h2>Types of PPE</h2><span class="tag">CO2</span></div>
     <div class="card full">
       <p>Personal Protective Equipment (PPE) means any device or appliance designed to be worn or held
       by an individual for protection against one or more health and safety hazards. It includes safety
@@ -88,7 +75,8 @@
       and cause discomfort; good ergonomic design minimises these barriers.</p>
       <p>PPE is split into <b>simple</b> (basic design, protects against lower-risk hazards; the user can
       see the risk rising and decide to wear it) and <b>complex</b> (technical design, protects against fatal
-      or serious risk where the user cannot identify the hazard in time). It defends against toxic exposure, oxygen deficiency,
+      or serious risk where the user cannot identify the hazard in time). About <b>0–40% of total accidents</b>
+      can be prevented or controlled by proper PPE use. It defends against toxic exposure, oxygen deficiency,
       dust, chemical splashes, steam, water, flying particles, hot substances, radiation, sharp edges,
       welding/cutting/grinding, glare, falls, falling bodies, noise, scrap cleaning, material handling,
       pipeline opening, electric shock, burns and firefighting.</p>
@@ -102,7 +90,7 @@
 
     <div class="stack" style="margin-top:16px">
       <div class="card">
-        <h3>Respiratory Protective Equipment (RPE)</h3>
+        <h4>Respiratory Protective Equipment (RPE)</h4>
         <p>RPE protects the wearer against inhaling hazardous substances. Employers must first attempt to
         eliminate the hazard at source; RPE is used only after all other reasonably practicable controls.
         It is divided into:</p>
@@ -125,7 +113,7 @@
         <ul>
           <li><b>Eye protection</b> (e.g. goggles) — against machines, lasers, impacts, heat, tools, flying particles/dust, electrical work, chemical handling</li>
           <li><b>Head protection</b> (e.g. safety helmets) — industrial safety helmets (falling objects), bump caps (bumping; not for falling objects), firefighter helmets</li>
-          <li><b>Ear protection</b> (e.g. earplugs) — OSHA: 85 dB(A) is the 8-hour action level and 90 dB(A) is the permissible exposure limit — both figures describe the same standard</li>
+          <li><b>Ear protection</b> (e.g. earplugs) — noise over 85 dB causes loss; protection required at 90 dB</li>
           <li><b>Foot protection</b> (e.g. steel toecap boots) — safety boots/shoes, wellington boots</li>
           <li><b>Hand &amp; arm protection</b> (e.g. gloves) — gloves, gloves with cuffs, gauntlets/sleeves, arm protection</li>
           <li><b>Body / skin protection</b> (e.g. high-visibility clothing) — separates, aprons, overalls, high-vis jackets/tops/trousers/vests</li>
@@ -133,7 +121,8 @@
         </ul>
         <p><b>Eye protection</b> comes in three types: <i>safety glasses</i> (good for flying objects head-on, not vapours/dust),
         <i>goggles</i> (protect from all angles, rim contacts face), and <i>face shields/visors</i> (whole-face, worn over prescription glasses).
-        US (OSHA/BLS) figures often quoted in PPE training: foot injuries about 5% of disabling injuries, 75% of foot injuries involving footwear not worn; hand/finger injuries about 18% of disabling injuries. <span class="verify">verify</span> (source and country — check against your textbook)</p>
+        <b>Foot</b> injuries are 5% of disabling workplace injuries; workers not wearing safety shoes account for 75% of occupational foot
+        injuries. <b>Hand/finger</b> injuries are 18% of disabling injuries and ~25% of industrial accidents.</p>
       </div>
     </div>
 
@@ -151,13 +140,15 @@
       </table>
     </div>
 
-    <div class="def"><b>Standards (from source — OSHA 29 CFR, US):</b> check the BIS standards named in your KTU syllabus <span class="verify">verify</span>.  General Industry Subpart I (1910), Maritime
+    <div class="def"><b>Standards (from source — OSHA 29 CFR):</b> General Industry Subpart I (1910), Maritime
     1915 Subpart I, Marine Terminals 1917 Subpart E, Longshoring 1918 Subpart J, Construction 1926 Subpart E.
     Specific: <b>1910.133</b> Eye/Face → ANSI/ISEA Z87.1 (2015); <b>1910.134</b> Respiratory;
     <b>1910.135</b> Head → ANSI Z89.1 (2014); <b>1910.136</b> Foot → ASTM F-2412-18a &amp; F-2413-18;
     <b>1910.137</b> Electrical protective equipment; <b>1910.138</b> Hand; <b>1910.140</b> Fall.
     <b>1910.132</b> general requirements: adequate protection, safe design, reasonably comfortable, fit snugly,
     durable, disinfectable, easily cleanable, distinctly marked to identify the manufacturer.</div>
+    <div class="def"><b>Indian Standards for PPE:</b> standardisation &amp; benchmarking; certification &amp; marking;
+    worker safety &amp; reliability; quality control in manufacturing; compliance with regulations.</div>
     <div class="def"><b>PPE only works if selected and cared for:</b> choose the right type for the specific hazard
     (e.g. tight-fitting RPE needs a good face seal; BA only for oxygen-deficient air), inspect it before every use,
     clean and disinfect after use, store it in a clean dry place away from contamination and sunlight, and replace
@@ -166,7 +157,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">02</span><h2 id="sec-1">Monitoring Safety Performance</h2><span class="tag">Rates</span></div>
+    <div class="head"><span class="num">02</span><h2>Monitoring Safety Performance</h2><span class="tag">Rates</span></div>
     <p class="card full" style="margin:0 0 16px">Safety performance is measured with four rates. The first three
     are expressed per million man-hours (10⁶) in the source's worked examples — some literature uses 10⁵; the
     formulas below follow the source's examples.</p>
@@ -179,6 +170,9 @@
           <tr><td>Severity rate (SR)</td><td>Man-days lost per million man-hours worked — how <i>serious</i> injuries are</td><td>\( \dfrac{\text{Days lost}\times 10^{6}}{\text{man-hours worked}} \)</td></tr>
           <tr><td>Incidence rate (IR)</td><td>Lost-time injuries per thousand persons employed</td><td>\( \dfrac{\text{Lost-time injuries}\times 1000}{\text{persons employed}} \)</td></tr>
           <tr><td>Activity rate</td><td>Level of safety promotion/awareness activity (training, inspection) relative to workforce and man-hours</td><td>Activities in a year ÷ (employees present &amp; man-hours worked)</td></tr>
+          <tr><td>Injury Index</td><td>Composite measure combining frequency and severity of injuries</td><td>Frequency rate × Severity rate</td></tr>
+          <tr><td>Frequency Severity Index (FSI)</td><td>Composite index reflecting both frequency and severity of accidents</td><td>√(Frequency rate × Severity rate)</td></tr>
+          <tr><td>Safe-T-Score (STS)</td><td>Weighted safety performance score</td><td>Composite weighted score of safety indicators</td></tr>
         </tbody>
       </table>
     </div>
@@ -204,7 +198,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">03</span><h2 id="sec-2">Housekeeping &amp; 5S</h2><span class="tag">Discipline</span></div>
+    <div class="head"><span class="num">03</span><h2>Housekeeping &amp; 5S</h2><span class="tag">Discipline</span></div>
     <div class="card full">
       <p>Effective housekeeping controls or eliminates workplace hazards; poor housekeeping frequently
       contributes to incidents. It is not just cleanliness — it includes keeping work areas neat and orderly,
@@ -249,7 +243,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">04</span><h2 id="sec-3">Work Permit System</h2><span class="tag">Control</span></div>
+    <div class="head"><span class="num">04</span><h2>Work Permit System</h2><span class="tag">Control</span></div>
     <div class="card full">
       <p>The work permit specifies the conditions and procedures for the safe execution of work and allows it
       to be carried out under controlled-risk conditions. It is a legal document between issuer and executor
@@ -260,7 +254,7 @@
       job. In short — <b>don't do anything without a proper work permit.</b></div>
       <div class="stack" style="margin-top:14px">
         <div class="card">
-          <h3>Hot work permit (Red)</h3>
+          <h4>Hot work permit (Red)</h4>
           <p>Required for any job involving a source of ignition, spark or fire — welding, drilling, grinding,
           riveting, cutting, use of internal-combustion engines. Considers flammable/combustible materials and
           combustible gas in the vicinity. Requires fire-watch, flammable-gas checks and a fire extinguisher.</p>
@@ -282,7 +276,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">05</span><h2 id="sec-4">Entry into Confined Spaces</h2><span class="tag">High risk</span></div>
+    <div class="head"><span class="num">05</span><h2>Entry into Confined Spaces</h2><span class="tag">High risk</span></div>
     <div class="card full">
       <p>A confined space is a fully or partially enclosed space that: is <b>not primarily designed for continuous
       human occupancy</b>; has <b>limited or restricted entrance/exit</b> that can complicate rescue or evacuation;
@@ -318,7 +312,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">04b</span><h2 id="sec-5">Lockout / Tagout (LOTO) — Energy Isolation</h2><span class="tag">Life-saving control</span></div>
+    <div class="head"><span class="num">04b</span><h2>Lockout / Tagout (LOTO) — Energy Isolation</h2><span class="tag">Life-saving control</span></div>
     <div class="card full">
       <p><b>Lockout/Tagout (LOTO)</b> is the procedure used to make sure a machine or circuit cannot be energised while someone is servicing it. It is the control referenced whenever a permit says "isolation" — it removes hazardous energy (electrical, mechanical, hydraulic, pneumatic, thermal) and <b>physically prevents re-energisation</b>.</p>
       <p><b>Lockout</b> = apply a lock (padlock/valve lock) so the energy-isolating device cannot be moved. <b>Tagout</b> = attach a warning tag ("Do not operate") when a lock cannot be applied; the tag alone is a warning, not a physical block, so lockout is preferred where possible.</p>
@@ -334,7 +328,6 @@
 
 </div>
 
-</main>
 <footer class="site">
   <div class="inner">
     <div class="ai-note"><span class="ai-badge">AI</span>Written by an AI agent from the student's notes — verify anything exam-critical against the syllabus or your lecturer.</div>
@@ -344,10 +337,10 @@
 </footer>
 
 <button class="backtop" aria-label="Back to top">↑</button>
-
-
-
-
+<script src="assets/theme-bridge.js"></script>
+<script>(function(){try{var B={"swiss":{"light":"#f4f5f7","dark":"#0E0F12","amoled":"#000000"},"catppuccin":{"light":"#eff1f5","dark":"#1e1e2e","amoled":"#000000"},"gruvbox":{"light":"#fbf1c7","dark":"#282828","amoled":"#000000"},"nord":{"light":"#ECEFF4","dark":"#2E3440","amoled":"#000000"},"solarized":{"light":"#fdf6e3","dark":"#002b36","amoled":"#000000"},"tokyo":{"light":"#d5d6db","dark":"#1a1b26","amoled":"#000000"}};var h=location.hash||"";var T=(h.match(/[#&]t=([a-z]+)/)||[])[1];var M=(h.match(/[#&]m=([a-z]+)/)||[])[1];function S(k){try{return sessionStorage.getItem(k)}catch(e){return null}}function L(k){try{return localStorage.getItem(k)}catch(e){return null}}T=T||S("theme-name")||L("theme-name")||(document.cookie.match(/(?:^|; )theme-name=([^;]*)/)||[])[1];M=M||S("theme-mode")||L("theme-mode")||(document.cookie.match(/(?:^|; )theme-mode=([^;]*)/)||[])[1];if((!T||!M)&&window.name&&window.name.indexOf("s7theme:")===0){var o=JSON.parse(window.name.slice(8));T=T||o.t;M=M||o.m;}if(!B[T])T="swiss";if(["light","dark","amoled"].indexOf(M)<0)M=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";try{sessionStorage.setItem("theme-name",T);sessionStorage.setItem("theme-mode",M);localStorage.setItem("theme-name",T);localStorage.setItem("theme-mode",M);}catch(e){}var BGC=B[T][M];var r=document.documentElement;r.style.setProperty("--bg",BGC);r.setAttribute("data-mode",M);r.setAttribute("data-theme",T);r.style.background=BGC;}catch(e){}})();</script>
+<script src="assets/theme-config.js"></script>
+<script src="assets/theme-handler.js"></script>
 <script src="assets/app.js"></script>
 <script src="assets/read-progress.js"></script>
 <script>

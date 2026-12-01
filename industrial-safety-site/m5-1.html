@@ -10,20 +10,8 @@
 <meta name="theme-color" content="#0E0F12">
 <link rel="stylesheet" href="assets/styles.css">
 <link rel="stylesheet" href="assets/layout.css">
-<script>(function(){try{var B={"swiss":{"light":"#f4f5f7","dark":"#0E0F12","amoled":"#000000"},"catppuccin":{"light":"#eff1f5","dark":"#1e1e2e","amoled":"#000000"},"gruvbox":{"light":"#fbf1c7","dark":"#282828","amoled":"#000000"},"nord":{"light":"#ECEFF4","dark":"#2E3440","amoled":"#000000"},"solarized":{"light":"#fdf6e3","dark":"#002b36","amoled":"#000000"},"tokyo":{"light":"#d5d6db","dark":"#1a1b26","amoled":"#000000"},"slate":{"light":"#f8fafc","dark":"#0f172a","amoled":"#000000"},"teal":{"light":"#f5f7f6","dark":"#101716","amoled":"#000000"}};var h=location.hash||"";var T=(h.match(/[#&]t=([a-z]+)/)||[])[1];var M=(h.match(/[#&]m=([a-z]+)/)||[])[1];function S(k){try{return sessionStorage.getItem(k)}catch(e){return null}}function L(k){try{return localStorage.getItem(k)}catch(e){return null}}T=T||S("theme-name")||L("theme-name")||(document.cookie.match(/(?:^|; )theme-name=([^;]*)/)||[])[1];M=M||S("theme-mode")||L("theme-mode")||(document.cookie.match(/(?:^|; )theme-mode=([^;]*)/)||[])[1];if((!T||!M)&&window.name&&window.name.indexOf("s7theme:")===0){var o=JSON.parse(window.name.slice(8));T=T||o.t;M=M||o.m;}if(!B[T])T="swiss";if(["light","dark","amoled"].indexOf(M)<0)M=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";try{sessionStorage.setItem("theme-name",T);sessionStorage.setItem("theme-mode",M);localStorage.setItem("theme-name",T);localStorage.setItem("theme-mode",M);}catch(e){}var BGC=B[T][M];var r=document.documentElement;r.style.setProperty("--bg",BGC);r.setAttribute("data-mode",M);r.setAttribute("data-theme",T);r.style.background=BGC;}catch(e){}})();</script>
-<script src="assets/theme-bridge.js"></script>
-<script src="assets/theme-config.js"></script>
-<script src="assets/theme-handler.js"></script>
-<link rel="stylesheet" href="../assets/editorial.css?v=53">
-  <meta name="description" content="Hazard vs risk, fire classes & extinguishers, fire/explosion/toxic release, the structure of hazard identification & risk assessment, the Dow Fire &…">
-  <link rel="canonical" href="https://ihavenoname03.github.io/ktu-s7-study-notes/industrial-safety-site/m5-1.html">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Module 5 · Hazard Identification &amp; Analysis">
-  <meta property="og:description" content="Hazard vs risk, fire classes & extinguishers, fire/explosion/toxic release, the structure of hazard identification & risk assessment, the Dow Fire &…">
-  <meta property="og:url" content="https://ihavenoname03.github.io/ktu-s7-study-notes/industrial-safety-site/m5-1.html">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">
   <div class="topbar-inner">
@@ -42,7 +30,6 @@
     </nav>
   </div>
 </header>
-<main id="main">
 
 <section class="hero">
   <span class="kicker">Module 5 · Industrial Safety Engineering</span>
@@ -61,11 +48,11 @@
 <div class="wrap">
 
   <div class="section">
-    <div class="head"><span class="num">01</span><h2 id="sec-0">Hazard, Risk &amp; Types of Hazards</h2><span class="tag">Basics</span></div>
+    <div class="head"><span class="num">01</span><h2>Hazard, Risk &amp; Types of Hazards</h2><span class="tag">Basics</span></div>
     <div class="card full">
       <p><b>Hazard:</b> a source with potential to cause harm. <b>Risk:</b> the likelihood × severity of that harm. You identify hazards, then assess/control risk.</p>
       <div class="stack">
-        <div class="card"><h3>Common hazard types</h3><ul>
+        <div class="card"><h4>Common hazard types</h4><ul>
           <li>Mechanical, electrical, thermal</li>
           <li>Chemical, biological</li>
           <li>Ergonomic, psychological</li>
@@ -77,7 +64,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">02</span><h2 id="sec-1">Fire Classes &amp; Extinguishers</h2><span class="tag">CO5</span></div>
+    <div class="head"><span class="num">02</span><h2>Fire Classes &amp; Extinguishers</h2><span class="tag">CO5</span></div>
     <div class="tablewrap">
       <table>
         <thead><tr><th>Class</th><th>Fuel</th><th>Extinguisher / method</th></tr></thead>
@@ -92,6 +79,9 @@
       </table>
     </div>
     <div class="def"><b>Remember:</b> match extinguisher to class. Water on B/D/electrical can spread fire or shock. Selection depends on the fire's fuel type.</div>
+    <div class="def"><b>Additional extinguisher types:</b> <b>Film-forming foam (AFFF/FFFP)</b> for flammable liquids;
+    <b>halogenated agent</b> for clean electrical/electronics fires; <b>dry powder (special)</b> for combustible metal
+    (Class D) fires; <b>wet chemical</b> for cooking oil/fat (Class F) fires.</div>
     <div class="def"><b>The fire triangle (and tetrahedron):</b> a fire needs three things — <b>fuel</b>, <b>heat</b> (ignition/energy) and <b>oxygen</b>. Remove any one and the fire goes out. Adding the <b>chemical chain reaction</b> gives the fire <b>tetrahedron</b>. Extinguishers act by taking away one side: water/foam <i>cool</i> (remove heat) and blanket (exclude oxygen); dry powder <i>smothers</i> by cutting oxygen and <i>inhibits the chain reaction</i>; CO₂ <i>displaces oxygen</i> (clean agent, good for electronics, not for class A); wet-chemical cools and forms a foam blanket on burning oils (class F).</div>
     </div>
 
@@ -127,7 +117,7 @@
     </div>
 
   <div class="section">
-    <div class="head"><span class="num">03</span><h2 id="sec-2">Structure of HIRA</h2><span class="tag">Process</span></div>
+    <div class="head"><span class="num">03</span><h2>Structure of HIRA</h2><span class="tag">Process</span></div>
     <div class="card full">
       <p><b>Hazard Identification &amp; Risk Assessment</b> steps:</p>
       <ol>
@@ -142,7 +132,7 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">04</span><h2 id="sec-3">Dow Fire &amp; Explosion Hazard Index</h2><span class="tag">Quantitative</span></div>
+    <div class="head"><span class="num">04</span><h2>Dow Fire &amp; Explosion Hazard Index</h2><span class="tag">Quantitative</span></div>
     <div class="card full">
       <p>The <b>Dow Fire &amp; Explosion Hazard Index (F&amp;EI)</b> is a screening tool rating the relative fire/explosion risk of a process plant. It combines:</p>
       <ul>
@@ -155,9 +145,9 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">05</span><h2 id="sec-4">Preliminary Hazard Analysis (PHA) &amp; HAZOP</h2><span class="tag">CO5</span></div>
+    <div class="head"><span class="num">05</span><h2>Preliminary Hazard Analysis (PHA) &amp; HAZOP</h2><span class="tag">CO5</span></div>
     <div class="stack">
-      <div class="card"><h3>PHA</h3><p>Early, broad study to identify hazards and rank them before detailed design — what could go wrong and its severity.</p></div>
+      <div class="card"><h4>PHA</h4><p>Early, broad study to identify hazards and rank them before detailed design — what could go wrong and its severity.</p></div>
       <div class="card"><h4>HAZOP (Hazard &amp; Operability Study)</h4><p>Structured team review of a design/process using <b>guide-words</b> applied to parameters to find deviations from intent.</p></div>
     </div>
     <h4 style="margin:12px 0 6px;font-size:14.5px">HAZOP methodology</h4>
@@ -198,10 +188,13 @@
   </div>
 
   <div class="section">
-    <div class="head"><span class="num">06</span><h2 id="sec-5">Criticality Analysis &amp; Chemical Hazards</h2><span class="tag">Control</span></div>
+    <div class="head"><span class="num">06</span><h2>Criticality Analysis &amp; Chemical Hazards</h2><span class="tag">Control</span></div>
     <div class="stack">
-      <div class="card"><h3>Criticality analysis</h3><p>Ranks items/failure modes by severity × likelihood × detectability to prioritise corrective action and follow-up. Drives where to act first.</p></div>
-      <div class="card"><h4>Chemical hazards</h4><p>Flammability, toxicity, reactivity, corrosivity. Control via substitution, containment, ventilation, PPE, and procedure — informed by the MSDS.</p></div>
+      <div class="card"><h4>Criticality analysis</h4><p>Ranks items/failure modes by severity × likelihood × detectability to prioritise corrective action and follow-up. Drives where to act first.</p></div>
+      <div class="card"><h4>Chemical hazards</h4><p>Flammability, toxicity, reactivity, corrosivity. Control via substitution, containment, ventilation, PPE, and procedure — informed by the MSDS.</p>
+      <div class="def" style="margin-top:8px"><b>Chemical hazard identification steps:</b> (1) identify chemical hazards;
+      (2) identify physical hazards; (3) identify biological hazards; (4) identify ergonomic risk factors;
+      (5) conduct quantitative exposure assessments; (6) review medical records.</div></div>
     </div>
     <h4 style="margin:12px 0 6px;font-size:14.5px">Material Safety Data Sheet (MSDS / SDS)</h4>
     <ul>
@@ -221,7 +214,6 @@
 
 </div>
 
-</main>
 <footer class="site">
   <div class="inner">
     <div class="ai-note"><span class="ai-badge">AI</span>Written by an AI agent from the student's notes — verify anything exam-critical against the syllabus or your lecturer.</div>
@@ -230,10 +222,10 @@
   </div>
 </footer>
 
-
-
-
-
+<script src="assets/theme-bridge.js"></script>
+<script>(function(){try{var B={"swiss":{"light":"#f4f5f7","dark":"#0E0F12","amoled":"#000000"},"catppuccin":{"light":"#eff1f5","dark":"#1e1e2e","amoled":"#000000"},"gruvbox":{"light":"#fbf1c7","dark":"#282828","amoled":"#000000"},"nord":{"light":"#ECEFF4","dark":"#2E3440","amoled":"#000000"},"solarized":{"light":"#fdf6e3","dark":"#002b36","amoled":"#000000"},"tokyo":{"light":"#d5d6db","dark":"#1a1b26","amoled":"#000000"}};var h=location.hash||"";var T=(h.match(/[#&]t=([a-z]+)/)||[])[1];var M=(h.match(/[#&]m=([a-z]+)/)||[])[1];function S(k){try{return sessionStorage.getItem(k)}catch(e){return null}}function L(k){try{return localStorage.getItem(k)}catch(e){return null}}T=T||S("theme-name")||L("theme-name")||(document.cookie.match(/(?:^|; )theme-name=([^;]*)/)||[])[1];M=M||S("theme-mode")||L("theme-mode")||(document.cookie.match(/(?:^|; )theme-mode=([^;]*)/)||[])[1];if((!T||!M)&&window.name&&window.name.indexOf("s7theme:")===0){var o=JSON.parse(window.name.slice(8));T=T||o.t;M=M||o.m;}if(!B[T])T="swiss";if(["light","dark","amoled"].indexOf(M)<0)M=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";try{sessionStorage.setItem("theme-name",T);sessionStorage.setItem("theme-mode",M);localStorage.setItem("theme-name",T);localStorage.setItem("theme-mode",M);}catch(e){}var BGC=B[T][M];var r=document.documentElement;r.style.setProperty("--bg",BGC);r.setAttribute("data-mode",M);r.setAttribute("data-theme",T);r.style.background=BGC;}catch(e){}})();</script>
+<script src="assets/theme-config.js"></script>
+<script src="assets/theme-handler.js"></script>
 <script src="assets/app.js"></script>
 <script src="assets/read-progress.js"></script>
 <script>
