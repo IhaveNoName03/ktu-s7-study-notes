@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import build_search_index as bsi  # noqa: E402
 
-QUESTION_PAGES = ("question-bank.html", "solved-papers.html")
+QUESTION_PAGES = ("question-bank.html", "solved-papers.html", "papers.html")
 
 
 def strip(markup):
@@ -81,6 +81,52 @@ class SearchIndexTests(unittest.TestCase):
         result = subprocess.run([sys.executable, os.path.join(ROOT, "build_search_index.py"), "--check"],
                                 cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def test_legacy_ise_questions_indexed(self):
+        """Legacy Industrial Safety papers.html questions are indexed."""
+        urls = [r["u"] for r in self.records]
+        for qid in ("iq1", "iq2", "iq3", "iq4"):
+            self.assertIn(f"industrial-safety-site/papers.html#{qid}", urls,
+                          f"legacy ISE question {qid} not indexed")
+
+    def test_legacy_res_questions_indexed(self):
+        """Legacy Renewable Energy papers.html questions are indexed."""
+        urls = [r["u"] for r in self.records]
+        for qid in ("rq1", "rq2", "rq3", "rq4"):
+            self.assertIn(f"renewable-energy-site/papers.html#{qid}", urls,
+                          f"legacy RES question {qid} not indexed")
+
+    def test_legacy_ise_question_text_searchable(self):
+        """ISE legacy question text is searchable."""
+        corpus = "\n".join(r["x"] for r in self.records)
+        self.assertIn("Differentiate unsafe act", corpus,
+                      "ISE iq1 question text not searchable")
+        self.assertIn("safety committee", corpus,
+                      "ISE iq2 question text not searchable")
+
+    def test_legacy_res_question_text_searchable(self):
+        """RES legacy question text is searchable."""
+        corpus = "\n".join(r["x"] for r in self.records)
+        self.assertIn("non-conventional energy sources", corpus,
+                      "RES rq1 question text not searchable")
+        self.assertIn("flat plate collectors", corpus,
+                      "RES rq2 question text not searchable")
+
+    def test_legacy_ise_answer_text_searchable(self):
+        """ISE legacy answer text is searchable."""
+        corpus = "\n".join(r["x"] for r in self.records)
+        self.assertIn("Unsafe act", corpus,
+                      "ISE iq1 answer text not searchable")
+        self.assertIn("Unsafe condition", corpus,
+                      "ISE iq2 answer text not searchable")
+
+    def test_legacy_res_answer_text_searchable(self):
+        """RES legacy answer text is searchable."""
+        corpus = "\n".join(r["x"] for r in self.records)
+        self.assertIn("Solar", corpus,
+                      "RES rq1 answer text not searchable")
+        self.assertIn("concentrator", corpus,
+                      "RES rq2 answer text not searchable")
 
 
 if __name__ == "__main__":

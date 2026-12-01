@@ -56,7 +56,76 @@ for hf in html_files:
 print("\nWELL-FORMED ALL OK:" , all_ok)
 
 print("\n=== DEAD-LINK + COUNT CHECK ===")
-# For each folder, count html and validate index links
+# Scan every HTML file for all local asset references: href, src, and fragment IDs
+dead_links = []
+fragment_errors = []
+
+for hf in html_files:
+    d = os.path.dirname(hf)
+    with open(hf, encoding='utf-8') as f:
+        data = f.read()
+    rel = os.path.relpath(hf, ROOT)
+
+    def clean_url(u):
+        """Strip query params and fragments for file-existence checks."""
+        u = u.split("?", 1)[0]  # drop ?v=53 etc.
+        u = u.split("#", 1)[0]  # drop #fragment for file check
+        return u
+
+    # 1. href attributes (links, stylesheets, manifests, icons, etc.)
+    for href in re.findall(r'href="([^"#][^"]*)"', data):
+        if href.startswith(('http', 'mailto', 'tel')) or "'+" in href or "${" in href:
+            continue
+        target = os.path.normpath(os.path.join(d, clean_url(href)))
+        if not os.path.exists(target):
+            dead_links.append(f"{rel}: {href}")
+
+    # 2. src attributes (scripts, images, fonts, etc.)
+    for src_attr in re.findall(r'src="([^"#][^"]*)"', data):
+        if src_attr.startswith(('http', 'mailto', 'tel')) or "'+" in src_attr or "${" in src_attr:
+            continue
+        target = os.path.normpath(os.path.join(d, clean_url(src_attr)))
+        if not os.path.exists(target):
+            dead_links.append(f"{rel}: {src_attr}")
+
+    # 3. Internal fragment IDs — check that #anchor targets exist in the target file
+    for m in re.finditer(r'href="([^"]*#([A-Za-z0-9_-]+))"', data):
+        full_href = m.group(1)
+        anchor = m.group(2)
+        # Skip theme query params and common pseudo-anchors
+        if anchor not in ('top', 'main') and not anchor.startswith(('t=', 'm=')):
+            base_file = full_href.split("#", 1)[0]
+            base_file = base_file.split("?", 1)[0]
+            if base_file:
+                # Cross-file reference: check fragment exists in target
+                target_path = os.path.normpath(os.path.join(d, base_file))
+                if os.path.exists(target_path):
+                    target_data = open(target_path, encoding='utf-8').read()
+                    if f'id="{anchor}"' not in target_data and f"id='{anchor}'" not in target_data:
+                        fragment_errors.append(f"{rel}: #{anchor} (in {base_file})")
+                else:
+                    dead_links.append(f"{rel}: {base_file} (fragment target missing)")
+            else:
+                # Same-file fragment
+                if f'id="{anchor}"' not in data and f"id='{anchor}'" not in data:
+                    fragment_errors.append(f"{rel}: #{anchor}")
+
+# Report results
+if dead_links:
+    print(f"DEAD LINKS ({len(dead_links)}):")
+    for dl in dead_links:
+        print(f"  [DEAD] {dl}")
+else:
+    print("All local href/src targets resolve: OK")
+
+if fragment_errors:
+    print(f"MISSING FRAGMENT IDS ({len(fragment_errors)}):")
+    for fe in fragment_errors:
+        print(f"  [FRAGMENT] {fe}")
+else:
+    print("All internal fragment IDs resolve: OK")
+
+# Also validate index page link counts (keep original behavior)
 folders = {}
 for hf in html_files:
     d = os.path.dirname(hf)
@@ -64,7 +133,7 @@ for hf in html_files:
 
 for d, files in folders.items():
     idx = os.path.join(d, 'index.html')
-    if not os.path.exists(idx): 
+    if not os.path.exists(idx):
         continue
     with open(idx, encoding='utf-8') as f:
         data = f.read()

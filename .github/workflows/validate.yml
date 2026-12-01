@@ -30,4 +30,4 @@ jobs:
       - name: Run regression tests
         run: npm test
       - name: Fail on generated-file drift
-        run: git diff --exit-code -- search-index.json stats.json sw.js
+        run: git diff --exit-code -- search-index.json stats.json sw.js index.html ethical-hacking-site/index.html machine-learning-site/index.html renewable-energy-site/index.html industrial-safety-site/index.html

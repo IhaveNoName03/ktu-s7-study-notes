@@ -90,11 +90,18 @@ function buildList() {
 self.addEventListener("install", (e) => {
   e.waitUntil((async () => {
     const cache = await caches.open(CORE);
-    /* addAll() rejects the whole batch if ONE request 404s, which would leave
-       the site with no cache at all. Add individually and tolerate misses. */
-    await Promise.all(buildList().map((u) =>
-      cache.add(new Request(u, { cache: "reload" })).catch(() => {})
+    const urls = buildList();
+    const results = await Promise.all(urls.map((u) =>
+      cache.add(new Request(u, { cache: "reload" })).then(
+        () => null,
+        (err) => { console.warn("[sw] precache failed: " + u); return u; }
+      )
     ));
+    const failed = results.filter((r) => r !== null);
+    if (failed.length) {
+      console.warn("[sw] " + failed.length + " of " + urls.length +
+        " precache URLs failed: " + failed.join(", "));
+    }
     self.skipWaiting();
   })());
 });
